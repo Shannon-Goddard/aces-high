@@ -1899,7 +1899,8 @@
         "mbti_adjustment": null,
         "coach_compatibility": null,
         "relationship_web": null
-      }
+      },
+      "closing_spread": 14.5
     },
     {
       "game_id": "69a1dbe9de3d3212c3a7a55be5d204ab",
@@ -1978,7 +1979,8 @@
         "mbti_adjustment": null,
         "coach_compatibility": null,
         "relationship_web": null
-      }
+      },
+      "closing_spread": 6.8
     },
     {
       "game_id": "d68dced0b26726890b9c79bd19a5ffe5",
@@ -2051,7 +2053,8 @@
         "mbti_adjustment": null,
         "coach_compatibility": null,
         "relationship_web": null
-      }
+      },
+      "closing_spread": 5.8
     },
     {
       "game_id": "eaa993c3d62d6b5aeb6142cdd7862fd5",
@@ -2124,7 +2127,8 @@
         "mbti_adjustment": null,
         "coach_compatibility": null,
         "relationship_web": null
-      }
+      },
+      "closing_spread": -6.2
     },
     {
       "game_id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
@@ -2197,7 +2201,8 @@
         "mbti_adjustment": null,
         "coach_compatibility": null,
         "relationship_web": null
-      }
+      },
+      "closing_spread": -3.0
     },
     {
       "game_id": "06e52a676b516186989e3b181a37c8a7",
@@ -2301,7 +2306,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": 1.5
     },
     {
       "game_id": "c94419ba8fb818fc36a5b21b526aab75",
@@ -2405,7 +2411,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": 4.0
     },
     {
       "game_id": "0236f9aa68d65ea03bd1ca025b749c20",
@@ -2515,7 +2522,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": -3.2
     },
     {
       "game_id": "b447fab53534af892f98a74eae26c1c6",
@@ -2625,7 +2633,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": 6.0
     },
     {
       "game_id": "1ccb61b811b7aae4270df22a67e6459f",
@@ -2729,7 +2738,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": 6.0
     },
     {
       "game_id": "f8a92363386bd337975650879086cca6",
@@ -3369,6 +3379,226 @@
         "mbti_adjustment": {
           "compat_mult": 1.0126,
           "role_fit_mult": 1.0248
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      }
+    },
+    {
+      "game_id": "9a55467e1cd6310ae2af20d8154612e1",
+      "week": 14,
+      "home_team": "Denver Broncos",
+      "away_team": "Miami Dolphins",
+      "home_slug": "den",
+      "away_slug": "mia",
+      "game_time": "2026-12-06T18:00:00Z",
+      "spread": -15.5,
+      "total": 39.5,
+      "pick": "Denver Broncos",
+      "pick_type": "favorite",
+      "confidence": 48,
+      "edge_score": -1.7,
+      "home_score": 33.5,
+      "away_score": 18.5,
+      "home_breakdown": {
+        "composite": 33.5,
+        "raw": 38.4,
+        "body": 81.6,
+        "skill": 64.3,
+        "momentum": 50.0,
+        "adjusted_skill": 64.3,
+        "hunger": 58.6,
+        "compat": 54.4,
+        "compat_mult": 1.0088,
+        "role_fit_mult": 1.0142,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 55.9,
+        "joint_penalty": 0.0,
+        "silence_bonus": true,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "temp 31\u00b0F \u2192 chronic joint flag active"
+        ],
+        "player_count": 83
+      },
+      "away_breakdown": {
+        "composite": 18.5,
+        "raw": 30.2,
+        "body": 74.9,
+        "skill": 63.1,
+        "momentum": 50.0,
+        "adjusted_skill": 63.1,
+        "hunger": 57.2,
+        "compat": 53.5,
+        "compat_mult": 1.007,
+        "role_fit_mult": 1.0133,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": true,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "temp 31\u00b0F \u2192 chronic joint flag active"
+        ],
+        "player_count": 107
+      },
+      "divisional_game": false,
+      "rematch": false,
+      "divisional_notes": [],
+      "snapshot_type": "closing",
+      "line_movement": null,
+      "status": "open",
+      "result": null,
+      "lesson": null,
+      "predicted_at": "2026-11-29 22:26 UTC",
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": true,
+          "conditions": {
+            "temp_f": 31.4,
+            "wind_mph": 0.5,
+            "precip_in": 0.0,
+            "condition": "partly_cloudy",
+            "wmo_code": 3
+          },
+          "notes": [
+            "temp 31\u00b0F \u2192 chronic joint flag active"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0088,
+          "role_fit_mult": 1.0142
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      }
+    },
+    {
+      "game_id": "26bf8e165d2d273ed0772a355f07ab16",
+      "week": 14,
+      "home_team": "Pittsburgh Steelers",
+      "away_team": "Houston Texans",
+      "home_slug": "pit",
+      "away_slug": "hou",
+      "game_time": "2026-12-07T01:20:00Z",
+      "spread": 3.0,
+      "total": 41.5,
+      "pick": "Pittsburgh Steelers",
+      "pick_type": "underdog",
+      "confidence": 60,
+      "edge_score": 10.0,
+      "home_score": 0.0,
+      "away_score": 0.0,
+      "home_breakdown": {
+        "composite": 0.0,
+        "raw": 17.0,
+        "body": 73.7,
+        "skill": 58.2,
+        "momentum": 50.0,
+        "adjusted_skill": 49.5,
+        "hunger": 55.3,
+        "compat": 55.6,
+        "compat_mult": 1.0112,
+        "role_fit_mult": 1.0185,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": false,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "rain \u2192 passing \u00d70.85"
+        ],
+        "player_count": 115
+      },
+      "away_breakdown": {
+        "composite": 0.0,
+        "raw": 17.5,
+        "body": 77.1,
+        "skill": 60.1,
+        "momentum": 50.0,
+        "adjusted_skill": 51.1,
+        "hunger": 54.6,
+        "compat": 54.7,
+        "compat_mult": 1.0094,
+        "role_fit_mult": 1.0056,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": false,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "rain \u2192 passing \u00d70.85"
+        ],
+        "player_count": 91
+      },
+      "divisional_game": false,
+      "rematch": false,
+      "divisional_notes": [],
+      "snapshot_type": "closing",
+      "line_movement": null,
+      "status": "open",
+      "result": null,
+      "lesson": null,
+      "predicted_at": "2026-11-29 22:26 UTC",
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 0.85,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": true,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": {
+            "temp_f": 44.0,
+            "wind_mph": 9.8,
+            "precip_in": 0.0,
+            "condition": "rain",
+            "wmo_code": 51
+          },
+          "notes": [
+            "rain \u2192 passing \u00d70.85"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0112,
+          "role_fit_mult": 1.0185
         },
         "coach_compatibility": null,
         "relationship_web": {
