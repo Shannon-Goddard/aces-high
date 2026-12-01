@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29 21:37:19 UTC",
+  "last_updated": "2026-12-01 04:32:19 UTC",
   "news": [
     {
       "team_slug": "buf",
@@ -13937,6 +13937,1217 @@
       "silence_reason": "no_headlines",
       "flags": {
         "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "buf",
+      "team_name": "Buffalo Bills",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "mia",
+      "team_name": "Miami Dolphins",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Dolphins 3rd-year WR Malik Washington suffered torn ACL in loss to Jets",
+          "description": "Dolphins wide receiver Malik Washington tore an ACL in Sunday's 23-12 loss to the Jets, coach Jeff Hafley announced Monday.",
+          "published": "2026-11-30T17:34:13Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ne",
+      "team_name": "New England Patriots",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyj",
+      "team_name": "New York Jets",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Sources: MRI on Jets star rookie OLB David Bailey's knee comes back fine",
+          "description": "Jets standout rookie edge rusher David Bailey checked out fine after his MRI on his knee, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+          "published": "2026-12-01T00:44:01Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Dolphins 3rd-year WR Malik Washington suffered torn ACL in loss to Jets",
+          "description": "Dolphins wide receiver Malik Washington tore an ACL in Sunday's 23-12 loss to the Jets, coach Jeff Hafley announced Monday.",
+          "published": "2026-11-30T17:34:13Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Sources: Jets star rookie pass rusher Bailey gets good news after MRI on knee",
+          "description": "Jets standout rookie edge rusher David Bailey checked out fine after his MRI on his knee, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+          "published": "Mon, 30 Nov 2026 21:24:55 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "knee",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "bal",
+      "team_name": "Baltimore Ravens",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "Former Ravens Pro Bowl DT Haloti Ngata dies at 42",
+          "description": "Haloti Ngata, one of the most dominant defensive tackles of his era, has died, according to his agent.",
+          "published": "2026-12-01T04:11:04Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Ravens GM Eric DeCosta: 'I have a lot of faith' in coach Jesse Minter",
+          "description": "Amid the Ravens' seven-game losing streak, general manager Eric DeCosta gave a strong vote of confidence in first-year head coach Jesse Minter.",
+          "published": "2026-11-30T23:26:35Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Former Ravens Pro Bowl DT Ngata dies at 42",
+          "description": "Haloti Ngata, one of the most dominant defensive tackles of his era, has died, according to his agent.",
+          "published": "Mon, 30 Nov 2026 21:24:55 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Ravens GM gives coach Minter vote of confidence amid 7-game losing streak",
+          "description": "Amid the Ravens' seven-game losing streak, general manager Eric DeCosta gave a strong vote of confidence in first-year head coach Jesse Minter.",
+          "published": "Mon, 30 Nov 2026 21:24:55 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "positive": [
+          "dominant",
+          "pro bowl"
+        ],
+        "coach": [
+          "vote of confidence"
+        ]
+      },
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": true,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "cin",
+      "team_name": "Cincinnati Bengals",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Bengals' Joe Burrow (ankle) in line to face Browns, coach Zac Taylor says",
+          "description": "Zac Taylor said there isn't any concern from his end about whether Joe Burrow will be able to play against the Browns in Cleveland this weekend.",
+          "published": "2026-11-30T21:50:00Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "ankle"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cle",
+      "team_name": "Cleveland Browns",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 7,
+      "headlines": [
+        {
+          "headline": "Bengals' Joe Burrow (ankle) in line to face Browns, coach Zac Taylor says",
+          "description": "Zac Taylor said there isn't any concern from his end about whether Joe Burrow will be able to play against the Browns in Cleveland this weekend.",
+          "published": "2026-11-30T21:50:00Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Can Shedeur Sanders dissuade Browns from adding another QB this offseason?",
+          "description": "With Deshaun Watson out for the year, the second-year QB will have a six-game runway to present a convincing body of work to Cleveland's brass.",
+          "published": "2026-11-30T21:44:14Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Browns QB Deshaun Watson has tibial fracture, ligament damage, team says",
+          "description": "Browns quarterback Deshaun Watson suffered a fractured left tibial plateau and ligament damage to his knee during Sunday night's loss.",
+          "published": "2026-11-30T20:59:25Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Stephen A. doubts Shedeur Sanders can carry the Browns to the postseason",
+          "description": "Stephen A. doubts Shedeur Sanders can carry the Browns to the postseason",
+          "published": "2026-11-30T16:48:52Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury",
+          "description": "Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury ",
+          "published": "2026-11-30T13:54:13Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Browns say Watson needs multiple surgeries, name Shedeur QB1 amid playoff push",
+          "description": "Browns quarterback Deshaun Watson suffered a fractured left tibial plateau and ligament damage to his knee during Sunday night's loss.",
+          "published": "Mon, 30 Nov 2026 21:24:55 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Can Shedeur Sanders dissuade Browns from adding another QB this offseason?",
+          "description": "With Deshaun Watson out for the year, the second-year QB will have a six-game runway to present a convincing body of work to Cleveland's brass.",
+          "published": "Mon, 30 Nov 2026 17:56:03 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out",
+          "fracture",
+          "knee",
+          "ankle",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "pit",
+      "team_name": "Pittsburgh Steelers",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 7,
+      "headlines": [
+        {
+          "headline": "Mike McCarthy says he's not worried about losing Steelers' locker room",
+          "description": "Mike McCarthy said he didn't have any concerns about losing the Steelers' locker room in the wake of Aaron Rodgers' explosive allegations.",
+          "published": "2026-12-01T00:47:13Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Texans 'optimistic' DE Anderson will play vs. Steelers",
+          "description": "Texans coach DeMeco Ryans is \"optimistic\" that All-Pro defensive end Will Anderson Jr. will be available to play against the Steelers.",
+          "published": "2026-11-30T19:01:12Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why Stephen A.'s takeaway for Steelers is misery after win vs. Broncos",
+          "description": "Why Stephen A.'s takeaway for Steelers is misery after win vs. Broncos",
+          "published": "2026-11-30T16:47:58Z",
+          "source": "espn"
+        },
+        {
+          "headline": "11 NFL teams that might need a new QB in 2027: Seahawks? Steelers? Falcons?",
+          "description": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
+          "published": "2026-11-30T17:10:03Z",
+          "source": "espn"
+        },
+        {
+          "headline": "McCarthy not worried about losing Steelers' locker room after Rodgers' rant",
+          "description": "Mike McCarthy said he didn't have any concerns about losing the Steelers' locker room in the wake of Aaron Rodgers' explosive allegations.",
+          "published": "Mon, 30 Nov 2026 21:24:55 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Should Seattle pivot from Sam Darnold? What to make of 11 uncertain quarterback situations",
+          "description": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
+          "published": "Mon, 30 Nov 2026 17:55:38 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Steelers' confidence in Mason Rudolph born from experience, history",
+          "description": "The Pittsburgh backup-turned-starter has had to step up in the past, and after the Aaron Rodgers chaos, he's doing it again.",
+          "published": "Mon, 30 Nov 2026 20:07:50 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "hou",
+      "team_name": "Houston Texans",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Texans 'optimistic' DE Anderson will play vs. Steelers",
+          "description": "Texans coach DeMeco Ryans is \"optimistic\" that All-Pro defensive end Will Anderson Jr. will be available to play against the Steelers.",
+          "published": "2026-11-30T19:01:12Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Let's overreact to NFL Week 12: Texans on playoff path?",
+          "description": "Are the Texans finally on course to make the playoffs? The Pats still OK? We're judging overreactions.",
+          "published": "Mon, 30 Nov 2026 17:58:30 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ind",
+      "team_name": "Indianapolis Colts",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Daniel Jones signs with Atlanta Falcons",
+          "description": "Ian Rapoport details Jones move to the Falcons' practice squad ten days after his release from the Colts.",
+          "published": "2026-11-30T19:52:48Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Former Colts QB Daniel Jones signing with Falcons, sources say",
+          "description": "The Falcons are signing free agent quarterback Daniel Jones, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+          "published": "2026-11-30T22:22:40Z",
+          "source": "espn"
+        },
+        {
+          "headline": "'Took over Indy': Giants' jabs at Colts headline Week 12 NFL trolls",
+          "description": "NFL teams around the league stayed petty during the holiday week, led by the Carolina Panthers.",
+          "published": "Sun, 29 Nov 2026 18:55:29 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ],
+        "trade": [
+          "free agent"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "jax",
+      "team_name": "Jacksonville Jaguars",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Jaguars LT Walker Little, CB Jarrian Jones to miss remainder of season",
+          "description": "Jaguars left tackle Walker Little and cornerback Jarrian Jones will miss the remainder of the season due to knee injuries they suffered in Sunday's win over the Titans.",
+          "published": "2026-11-30T19:29:48Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Tracking Jaguars CB/WR Travis Hunter's 2026 season",
+          "description": "Every week, we will look at how many snaps the two-way corner/receiver plays on offense and defense.",
+          "published": "Mon, 30 Nov 2026 20:06:37 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "knee",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ten",
+      "team_name": "Tennessee Titans",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Jaguars LT Walker Little, CB Jarrian Jones to miss remainder of season",
+          "description": "Jaguars left tackle Walker Little and cornerback Jarrian Jones will miss the remainder of the season due to knee injuries they suffered in Sunday's win over the Titans.",
+          "published": "2026-11-30T19:29:48Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "knee",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "den",
+      "team_name": "Denver Broncos",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "Broncos defensive line coach Jamar Cain dies at 46",
+          "description": "Denver Broncos defensive line coach Jamar Cain has died, the team announced Monday. He was 46 years old.",
+          "published": "2026-11-30T21:10:30Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why Stephen A.'s takeaway for Steelers is misery after win vs. Broncos",
+          "description": "Why Stephen A.'s takeaway for Steelers is misery after win vs. Broncos",
+          "published": "2026-11-30T16:47:58Z",
+          "source": "espn"
+        },
+        {
+          "headline": "11 NFL teams that might need a new QB in 2027: Seahawks? Steelers? Falcons?",
+          "description": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
+          "published": "2026-11-30T17:10:03Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Should Seattle pivot from Sam Darnold? What to make of 11 uncertain quarterback situations",
+          "description": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
+          "published": "Mon, 30 Nov 2026 17:55:38 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "kc",
+      "team_name": "Kansas City Chiefs",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lv",
+      "team_name": "Las Vegas Raiders",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "What to make of NFL Week 12 -- including wild wins for the Raiders and 49ers: Our reporters on every game",
+          "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 12.",
+          "published": "Mon, 30 Nov 2026 17:58:30 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lac",
+      "team_name": "Los Angeles Chargers",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "dal",
+      "team_name": "Dallas Cowboys",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 7,
+      "headlines": [
+        {
+          "headline": "Seahawks decide to stick with QB Darnold next week vs. Cowboys",
+          "description": "The Seattle Seahawks will start quarterback Sam Darnold in next week's \"Monday Night Football\" game against the Dallas Cowboys.",
+          "published": "2026-12-01T00:52:37Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Michael Irvin's Cowboys' loyalty has him seeking help in skit on Stephen A.'s couch",
+          "description": "Michael Irvin's Cowboys' loyalty has him seeking help in skit on Stephen A.'s couch",
+          "published": "2026-11-30T17:23:37Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Early bets for Week 13: Vikings stay in NFC North hunt, Cowboys hang with Seahawks?",
+          "description": "Which Week 13 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
+          "published": "2026-11-30T18:02:27Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Dak Prescott's red-hot November goes to waste for Cowboys",
+          "description": "Dallas exits November at 2-3 despite Prescott leading the offense to some lofty scoring.",
+          "published": "2026-11-30T11:00:01Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Seahawks to stick with QB Darnold; 'gives us the best chance to win'",
+          "description": "The Seattle Seahawks will start quarterback Sam Darnold in next week's \"Monday Night Football\" game against the Dallas Cowboys.",
+          "published": "Mon, 30 Nov 2026 21:24:55 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Dak Prescott's red-hot November goes to waste for Cowboys",
+          "description": "Dallas exits November at 2-3 despite Prescott leading the offense to some lofty scoring.",
+          "published": "Mon, 30 Nov 2026 20:08:58 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Early betting tips for NFL Week 13: Will Cowboys keep it competitive in Seattle?",
+          "description": "Which Week 13 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
+          "published": "Mon, 30 Nov 2026 10:50:34 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyg",
+      "team_name": "New York Giants",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Do the Giants have a chance to win the NFC East?",
+          "description": "Do the Giants have a chance to win the NFC East?",
+          "published": "2026-11-30T14:49:57Z",
+          "source": "espn"
+        },
+        {
+          "headline": "'Took over Indy': Giants' jabs at Colts headline Week 12 NFL trolls",
+          "description": "NFL teams around the league stayed petty during the holiday week, led by the Carolina Panthers.",
+          "published": "Sun, 29 Nov 2026 18:55:29 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "phi",
+      "team_name": "Philadelphia Eagles",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "wsh",
+      "team_name": "Washington Commanders",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Commanders rookie WR Antonio Williams to have surgery on meniscus",
+          "description": "Commanders rookie wide receiver Antonio Williams is expected to have surgery on his meniscus in his right knee in the coming days.",
+          "published": "2026-11-30T21:27:51Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Dolphins 3rd-year WR Malik Washington suffered torn ACL in loss to Jets",
+          "description": "Dolphins wide receiver Malik Washington tore an ACL in Sunday's 23-12 loss to the Jets, coach Jeff Hafley announced Monday.",
+          "published": "2026-11-30T17:34:13Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "surgery",
+          "knee"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "chi",
+      "team_name": "Chicago Bears",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "det",
+      "team_name": "Detroit Lions",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "gb",
+      "team_name": "Green Bay Packers",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "min",
+      "team_name": "Minnesota Vikings",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Vikings waive WR Jauan Jennings, claim WR Cody White",
+          "description": "The Vikings waived Jauan Jennings on Monday, weeks after he expressed his desire remain with Minnesota after the 49ers tried to reacquire him in a trade.",
+          "published": "2026-11-30T23:12:27Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Early bets for Week 13: Vikings stay in NFC North hunt, Cowboys hang with Seahawks?",
+          "description": "Which Week 13 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
+          "published": "2026-11-30T18:02:27Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Vikings waive WR Jennings weeks after trade talks with 49ers",
+          "description": "The Vikings waived Jauan Jennings on Monday, weeks after he expressed his desire remain with Minnesota after the 49ers tried to reacquire him in a trade.",
+          "published": "Mon, 30 Nov 2026 21:24:55 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ],
+        "trade": [
+          "trade",
+          "waived"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "atl",
+      "team_name": "Atlanta Falcons",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 7,
+      "headlines": [
+        {
+          "headline": "Daniel Jones signs with Atlanta Falcons",
+          "description": "Ian Rapoport details Jones move to the Falcons' practice squad ten days after his release from the Colts.",
+          "published": "2026-11-30T19:52:48Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why Schefter considers Daniel Jones to Falcons an interesting move",
+          "description": "Why Schefter considers Daniel Jones to Falcons an interesting move",
+          "published": "2026-11-30T19:54:27Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Former Colts QB Daniel Jones signing with Falcons, sources say",
+          "description": "The Falcons are signing free agent quarterback Daniel Jones, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+          "published": "2026-11-30T22:22:40Z",
+          "source": "espn"
+        },
+        {
+          "headline": "11 NFL teams that might need a new QB in 2027: Seahawks? Steelers? Falcons?",
+          "description": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
+          "published": "2026-11-30T17:10:03Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Sources: Falcons signing QB Jones; Penix expected to remain QB1, per Stefanski",
+          "description": "The Falcons are signing free agent quarterback Daniel Jones, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+          "published": "Mon, 30 Nov 2026 21:24:55 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "\ud83c\udf70 A sweet reunion: Falcons gift Kirk Cousins his favorite cake",
+          "description": "Cousins' reunion with his former team came with a sweet surprise from the Falcons' equipment staff.",
+          "published": "Mon, 30 Nov 2026 21:24:55 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Should Seattle pivot from Sam Darnold? What to make of 11 uncertain quarterback situations",
+          "description": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
+          "published": "Mon, 30 Nov 2026 17:55:38 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ],
+        "trade": [
+          "free agent"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "car",
+      "team_name": "Carolina Panthers",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 5,
+      "headlines": [
+        {
+          "headline": "Chuba Hubbard runs for 198 yards and 3 touchdowns, leading the Panthers to a 38-20 rout of the Bucs",
+          "description": "\u2014 Chuba Hubbard ran for a career-high 198 yards and three touchdowns, and the Carolina Panthers beat the Tampa Bay Buccaneers 38-20 Monday night to gain a stranglehold in the NFC South.",
+          "published": "2026-12-01T04:27:34Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Panthers poke fun at Buccaneers after big 'MNF' victory to lead NFL trolls",
+          "description": "NFL teams around the league stayed petty during the holiday week, led by the Carolina Panthers.",
+          "published": "2026-12-01T04:29:35Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Chuba Hubbard rushes for 3 scores as Panthers take down Bucs",
+          "description": "Chuba Hubbard rushes for 3 scores as Panthers take down Bucs ",
+          "published": "2026-12-01T04:16:06Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Panthers-Buccaneers betting: Give edge to Tampa Bay defense in NFC South tilt?",
+          "description": "Odds, analysis and recommended plays to help you bet the Panthers-Buccaneers matchup Monday night.",
+          "published": "2026-12-01T01:06:53Z",
+          "source": "espn"
+        },
+        {
+          "headline": "'Took over Indy': Giants' jabs at Colts headline Week 12 NFL trolls",
+          "description": "NFL teams around the league stayed petty during the holiday week, led by the Carolina Panthers.",
+          "published": "Sun, 29 Nov 2026 18:55:29 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "no",
+      "team_name": "New Orleans Saints",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "11 NFL teams that might need a new QB in 2027: Seahawks? Steelers? Falcons?",
+          "description": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
+          "published": "2026-11-30T17:10:03Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Should Seattle pivot from Sam Darnold? What to make of 11 uncertain quarterback situations",
+          "description": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
+          "published": "Mon, 30 Nov 2026 17:55:38 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "tb",
+      "team_name": "Tampa Bay Buccaneers",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 5,
+      "headlines": [
+        {
+          "headline": "Chuba Hubbard runs for 198 yards and 3 touchdowns, leading the Panthers to a 38-20 rout of the Bucs",
+          "description": "\u2014 Chuba Hubbard ran for a career-high 198 yards and three touchdowns, and the Carolina Panthers beat the Tampa Bay Buccaneers 38-20 Monday night to gain a stranglehold in the NFC South.",
+          "published": "2026-12-01T04:27:34Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Panthers poke fun at Buccaneers after big 'MNF' victory to lead NFL trolls",
+          "description": "NFL teams around the league stayed petty during the holiday week, led by the Carolina Panthers.",
+          "published": "2026-12-01T04:29:35Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Chuba Hubbard rushes for 3 scores as Panthers take down Bucs",
+          "description": "Chuba Hubbard rushes for 3 scores as Panthers take down Bucs ",
+          "published": "2026-12-01T04:16:06Z",
+          "source": "espn"
+        },
+        {
+          "headline": "'My Wish': Thatcher Severin joins the Bucs for a day with Baker Mayfield",
+          "description": "'My Wish': Thatcher Severin joins the Bucs for a day with Baker Mayfield",
+          "published": "2026-12-01T00:22:03Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Panthers-Buccaneers betting: Give edge to Tampa Bay defense in NFC South tilt?",
+          "description": "Odds, analysis and recommended plays to help you bet the Panthers-Buccaneers matchup Monday night.",
+          "published": "2026-12-01T01:06:53Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ari",
+      "team_name": "Arizona Cardinals",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Cardinals to start Kedon Slovis at QB if Carson Beck is out",
+          "description": "Cardinals quarterback Carson Beck is expected to start Sunday after missing the past two games with back spasms. If Beck can't go, Kedon Slovis would start.",
+          "published": "2026-12-01T04:23:37Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Mike LaFleur: If Beck can't go, Slovis will start for Cardinals",
+          "description": "Mike LaFleur: If Beck can't go, Slovis will start for Cardinals",
+          "published": "2026-11-30T22:27:45Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lar",
+      "team_name": "Los Angeles Rams",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sf",
+      "team_name": "San Francisco 49ers",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "Vikings waive WR Jauan Jennings, claim WR Cody White",
+          "description": "The Vikings waived Jauan Jennings on Monday, weeks after he expressed his desire remain with Minnesota after the 49ers tried to reacquire him in a trade.",
+          "published": "2026-11-30T23:12:27Z",
+          "source": "espn"
+        },
+        {
+          "headline": "49ers optimistic QB Purdy will return to practice this week",
+          "description": "49ers quarterback Brock Purdy could return to practice as early as Wednesday this week, Kyle Shanahan said Monday.",
+          "published": "2026-11-30T22:30:01Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Vikings waive WR Jennings weeks after trade talks with 49ers",
+          "description": "The Vikings waived Jauan Jennings on Monday, weeks after he expressed his desire remain with Minnesota after the 49ers tried to reacquire him in a trade.",
+          "published": "Mon, 30 Nov 2026 21:24:55 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "What to make of NFL Week 12 -- including wild wins for the Raiders and 49ers: Our reporters on every game",
+          "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 12.",
+          "published": "Mon, 30 Nov 2026 17:58:30 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ],
+        "trade": [
+          "trade",
+          "waived"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sea",
+      "team_name": "Seattle Seahawks",
+      "scanned_at": "2026-12-01 04:32:19 UTC",
+      "headline_count": 8,
+      "headlines": [
+        {
+          "headline": "Seahawks decide to stick with QB Darnold next week vs. Cowboys",
+          "description": "The Seattle Seahawks will start quarterback Sam Darnold in next week's \"Monday Night Football\" game against the Dallas Cowboys.",
+          "published": "2026-12-01T00:52:37Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Seahawks' Macdonald not ready to make call on QB but says OC Fleury's job safe",
+          "description": "Seahawks coach Mike Macdonald says he's not ready to make a decision about whether to stick with QB Sam Darnold but he's sure he's not firing OC Brian Fleury.",
+          "published": "2026-11-30T20:29:13Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Early bets for Week 13: Vikings stay in NFC North hunt, Cowboys hang with Seahawks?",
+          "description": "Which Week 13 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
+          "published": "2026-11-30T18:02:27Z",
+          "source": "espn"
+        },
+        {
+          "headline": "11 NFL teams that might need a new QB in 2027: Seahawks? Steelers? Falcons?",
+          "description": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
+          "published": "2026-11-30T17:10:03Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Could the Seahawks really bench Sam Darnold?",
+          "description": "Could the Seahawks really bench Sam Darnold? ",
+          "published": "2026-11-30T13:32:19Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Seahawks to stick with QB Darnold; 'gives us the best chance to win'",
+          "description": "The Seattle Seahawks will start quarterback Sam Darnold in next week's \"Monday Night Football\" game against the Dallas Cowboys.",
+          "published": "Mon, 30 Nov 2026 21:24:55 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Should Seattle pivot from Sam Darnold? What to make of 11 uncertain quarterback situations",
+          "description": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
+          "published": "Mon, 30 Nov 2026 17:55:38 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Early betting tips for NFL Week 13: Will Cowboys keep it competitive in Seattle?",
+          "description": "Which Week 13 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
+          "published": "Mon, 30 Nov 2026 10:50:34 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
         "distraction": false,
         "trade": false,
         "coach": false,
