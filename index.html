@@ -154,7 +154,7 @@ function renderSummary(ledger) {
       <div class="tile-label">Weighted ROI</div>
     </div>
     <div class="summary-tile">
-      <div class="tile-value text-gold">${s.delta.which_outperforms || '—'}</div>
+      <div class="tile-value text-gold">${{confidence_weighted:'Weighted',flat:'Flat',tied:'Tied'}[s.delta.which_outperforms] || '—'}</div>
       <div class="tile-label">Outperforming</div>
     </div>
     <div class="summary-tile">
