@@ -108,7 +108,7 @@ def update_summary(ledger):
             result = bet.get(f'{bet_type}_result')
             if result is None:
                 continue
-            result_key = 'pushes' if result == 'push' else f'{result}s'
+            result_key = {'win': 'wins', 'loss': 'losses', 'push': 'pushes'}[result]
             flat['total_bets']     += 1
             flat['total_wagered']  += FLAT_BET
             flat[result_key]       += 1
