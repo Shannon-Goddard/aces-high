@@ -108,20 +108,21 @@ def update_summary(ledger):
             result = bet.get(f'{bet_type}_result')
             if result is None:
                 continue
+            result_key = 'pushes' if result == 'push' else f'{result}s'
             flat['total_bets']     += 1
             flat['total_wagered']  += FLAT_BET
-            flat[f'{result}s']     += 1
+            flat[result_key]       += 1
             flat['total_returned'] += bet.get(f'flat_{bet_type}_returned', 0)
 
             wager = bet.get('confidence_wager', 0)
             if wager > 0:
                 weighted['total_bets']     += 1
                 weighted['total_wagered']  += wager
-                weighted[f'{result}s']     += 1
+                weighted[result_key]       += 1
                 weighted['total_returned'] += bet.get(f'weighted_{bet_type}_returned', 0)
 
             if bet_type in by_type and result in by_type[bet_type]:
-                by_type[bet_type][f'{result}s'] += 1
+                by_type[bet_type][result_key] += 1
 
             if bucket in calibration:
                 calibration[bucket]['bets'] += 1
