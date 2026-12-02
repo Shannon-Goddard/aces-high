@@ -101,6 +101,9 @@
 - pages/backtest.html — season tabs, week filter, confidence tier breakdown, game-by-game results
 - components/nav.js — Backtest added between Stats and Findings
 
+## v2.0 — Bug Fix: UnboundLocalError in update_ratings.py
+- scripts/update_ratings.py: fixed `UnboundLocalError: cannot access local variable 'draft'` — draft profile build was placed after `build_layer2()` call that required it as a parameter; moved combine + draft profile blocks to before `build_layer2()` in the player loop
+
 ## v1.9 — Live Season + Bug Fixes
 - record_outcome.py: fixed `f'{result}s'` pluralization bug (`pushs`, `losss`) — replaced with explicit dict `{'win':'wins','loss':'losses','push':'pushes'}[result]`
 - predict.py: fixed `snap_pct` None comparison crash during backtest — `(p.get('layer1_body') or {}).get('snap_pct') or 0`

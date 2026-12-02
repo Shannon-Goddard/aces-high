@@ -693,6 +693,17 @@ def main():
             'years_exp':  roster_row.get('years_exp') or bio.get('years_of_experience')
         }, snap_pcts, age)
 
+        # Combine profile
+        combine_row = combine_by_name.get(name.lower())
+        combine     = build_combine_profile(combine_row)
+
+        # Draft profile + hunger seed (must be before layer2)
+        draft_row = draft_by_id.get(gsis_id) or {
+            'draft_round': bio.get('draft_round'),
+            'draft_pick':  bio.get('draft_pick')
+        }
+        draft = build_draft_profile(draft_row)
+
         # Layer 2 — Skill
         stats_row   = stats_by_id.get(gsis_id, {})
         peer_stats  = peer_stats_by_pos.get(position, [])
@@ -716,17 +727,6 @@ def main():
             momentum_score, momentum_direction = compute_momentum(snap_pcts)
             layer2['momentum_score']     = momentum_score
             layer2['momentum_direction'] = momentum_direction
-
-        # Combine profile
-        combine_row = combine_by_name.get(name.lower())
-        combine     = build_combine_profile(combine_row)
-
-        # Draft profile + hunger seed
-        draft_row = draft_by_id.get(gsis_id) or {
-            'draft_round': bio.get('draft_round'),
-            'draft_pick':  bio.get('draft_pick')
-        }
-        draft = build_draft_profile(draft_row)
 
         # Injury / practice status
         injury = build_injury_profile(injuries_by_id.get(gsis_id))
