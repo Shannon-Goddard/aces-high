@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01 15:00:52 UTC",
+  "last_updated": "2026-12-02 00:50:59 UTC",
   "posts": [
     {
       "id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
@@ -34,7 +34,7 @@
       "lesson": "Tampa Bay Buccaneers failed to cover (conf 80). Final: Carolina Panthers 38 @ Tampa Bay Buccaneers 20. Score delta: predicted home +25.9, actual home -18 (overestimated home, off by 43.9 pts). Modifiers fired: injury flag, silence bonus. HIGH CONFIDENCE MISS \u2014 review what the system didn't see.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-01 15:00 UTC"
+      "generated_at": "2026-12-02 00:50 UTC"
     },
     {
       "id": "6a05021bdb6bab24b9bb381ffff10f0c",
@@ -69,7 +69,7 @@
       "lesson": "Minnesota Vikings covered as predicted (conf 69). Final: Atlanta Falcons 14 @ Minnesota Vikings 28. Score delta: predicted home -2.0, actual home +14 (underestimated home, off by 16.0 pts). Modifiers fired: injury flag, silence bonus.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-01 15:00 UTC"
+      "generated_at": "2026-12-02 00:50 UTC"
     },
     {
       "id": "e9da808e36e1b7475698a57465ad4519",
@@ -103,7 +103,7 @@
       "lesson": "Push on the spread (conf 61). Final: New York Giants 34 @ Indianapolis Colts 30. Score delta: predicted home -19.4, actual home -4 (underestimated home, off by 15.4 pts). Modifiers fired: injury flag.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-01 15:00 UTC"
+      "generated_at": "2026-12-02 00:50 UTC"
     },
     {
       "id": "81a8fee5b649a3ad5ad59e9528f2f376",
@@ -138,7 +138,7 @@
       "lesson": "Jacksonville Jaguars covered as predicted (conf 73). Final: Tennessee Titans 20 @ Jacksonville Jaguars 37. Score delta: predicted home +21.5, actual home +17 (overestimated home, off by 4.5 pts). Modifiers fired: injury flag, silence bonus.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-01 15:00 UTC"
+      "generated_at": "2026-12-02 00:50 UTC"
     },
     {
       "id": "c64ceba13ede564e8658693e3171e7f9",
@@ -173,7 +173,7 @@
       "lesson": "Los Angeles Chargers failed to cover (conf 61). Final: New England Patriots 35 @ Los Angeles Chargers 10. Score delta: predicted home +7.9, actual home -25 (overestimated home, off by 32.9 pts). Modifiers fired: injury flag, silence bonus. Moderate confidence miss \u2014 check if a modifier was absent or misfired.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-01 15:00 UTC"
+      "generated_at": "2026-12-02 00:50 UTC"
     },
     {
       "id": "69a1dbe9de3d3212c3a7a55be5d204ab",
@@ -208,7 +208,7 @@
       "lesson": "Arizona Cardinals failed to cover (conf 80). Final: Washington Commanders 27 @ Arizona Cardinals 17. Score delta: predicted home +21.3, actual home -10 (overestimated home, off by 31.3 pts). Modifiers fired: injury flag, silence bonus. HIGH CONFIDENCE MISS \u2014 review what the system didn't see.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-01 15:00 UTC"
+      "generated_at": "2026-12-02 00:50 UTC"
     },
     {
       "id": "f36f518585aec40e8cb40e071c0844aa",
@@ -243,7 +243,7 @@
       "lesson": "Buffalo Bills covered as predicted (conf 75). Final: Kansas City Chiefs 10 @ Buffalo Bills 13. Score delta: predicted home -4.0, actual home +3 (underestimated home, off by 7.0 pts). Modifiers fired: injury flag, silence bonus.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-01 15:00 UTC"
+      "generated_at": "2026-12-02 00:50 UTC"
     },
     {
       "id": "9b825e6518156008da499be041975fdd",
@@ -277,7 +277,7 @@
       "lesson": "Detroit Lions failed to cover (conf 63). Final: Chicago Bears 39 @ Detroit Lions 35. Score delta: predicted home +2.0, actual home -4 (overestimated home, off by 6.0 pts). Modifiers fired: injury flag. Moderate confidence miss \u2014 check if a modifier was absent or misfired.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-01 15:00 UTC"
+      "generated_at": "2026-12-02 00:50 UTC"
     }
   ]
 }
