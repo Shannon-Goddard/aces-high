@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 12:20:12 UTC",
+  "last_updated": "2026-12-03 16:23:02 UTC",
   "news": [
     {
       "team_slug": "buf",
@@ -16103,6 +16103,1150 @@
         "injury": [
           "injured",
           "injury",
+          "out",
+          "back"
+        ],
+        "trade": [
+          "free agent"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "buf",
+      "team_name": "Buffalo Bills",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "NFL survivor power rankings: Why this is the week to use the Broncos or Bills",
+          "description": "ESPN NFL survivor pool strategy, predictions and ranking the top seven options for Week 13.",
+          "published": "2026-12-02T19:58:42Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "mia",
+      "team_name": "Miami Dolphins",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ne",
+      "team_name": "New England Patriots",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyj",
+      "team_name": "New York Jets",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "bal",
+      "team_name": "Baltimore Ravens",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cin",
+      "team_name": "Cincinnati Bengals",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Bengals' Joe Burrow tapes up ankle, limited in practice",
+          "description": "Joe Burrow's left ankle was noticeably covered in black tape as he was a limited participant at Wednesday's practice, but the Bengals QB said he \"felt great.\"",
+          "published": "2026-12-02T22:58:02Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Bengals' Burrow tapes up ankle, limited in practice",
+          "description": "Joe Burrow's left ankle was noticeably covered in black tape as he was a limited participant at Wednesday's practice, but the Bengals QB said he \"felt great.\"",
+          "published": "Thu, 3 Dec 2026 09:16:14 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "limited",
+          "ankle"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cle",
+      "team_name": "Cleveland Browns",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Latest Week 13 buzz: What now for Browns, Seahawks? Which QBs could get paid in 2027?",
+          "description": "Here's what we're hearing on Shedeur Sanders' outlook as QB1, Sam Darnold's future in Seattle, Caleb Williams' next contract and Mac Jones' free agent potential.",
+          "published": "Thu, 3 Dec 2026 09:34:41 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ],
+        "trade": [
+          "free agent"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "pit",
+      "team_name": "Pittsburgh Steelers",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "Steelers extending stadium lease through 2045",
+          "description": "The Steelers' current lease at Acrisure Stadium expires in 2031. The team would spend $305 million on the renovation while the state would cover $150 million.",
+          "published": "2026-12-02T23:56:09Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Texans star DE Will Anderson Jr. to play vs. Steelers after serious eye injury",
+          "description": "Houston's Will Anderson will play on Sunday night against Pittsburgh after recovering from an eye injury that caused double vision.",
+          "published": "2026-12-02T21:57:57Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Steelers HC Mike McCarthy's ice cream sandwich assistant rumors debunked",
+          "description": "The allegation against the Pittsburgh Steelers coach was a significant exaggeration, according to multiple sources.",
+          "published": "2026-12-02T18:28:07Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Should Seattle pivot from Sam Darnold? What to make of 11 uncertain quarterback situations",
+          "description": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
+          "published": "Tue, 1 Dec 2026 20:00:49 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "hou",
+      "team_name": "Houston Texans",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Texans star DE Will Anderson Jr. to play vs. Steelers after serious eye injury",
+          "description": "Houston's Will Anderson will play on Sunday night against Pittsburgh after recovering from an eye injury that caused double vision.",
+          "published": "2026-12-02T21:57:57Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ind",
+      "team_name": "Indianapolis Colts",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "jax",
+      "team_name": "Jacksonville Jaguars",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Tracking Jaguars CB/WR Travis Hunter's 2026 season",
+          "description": "Every week, we will look at how many snaps the two-way corner/receiver plays on offense and defense.",
+          "published": "Mon, 30 Nov 2026 20:06:37 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ten",
+      "team_name": "Tennessee Titans",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Titans no-huddle offense seems to be working for Tennessee",
+          "description": "After a rocky start to the season, the Tennessee Titans offense has hit a groove over the last six games.",
+          "published": "2026-12-03T11:00:02Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "den",
+      "team_name": "Denver Broncos",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 6,
+      "headlines": [
+        {
+          "headline": "Back at work, Broncos lean on one another as they mourn, honor Jamar Cain",
+          "description": "Tributes to defensive line coach Jamar Cain could be seen throughout the Broncos' team complex Wednesday, when players spoke openly about how much he meant to them.",
+          "published": "2026-12-03T04:50:28Z",
+          "source": "espn"
+        },
+        {
+          "headline": "'The Pat McAfee Show' reacts to Broncos parting ways with Dobbins",
+          "description": "'The Pat McAfee Show' reacts to Broncos parting ways with Dobbins",
+          "published": "2026-12-02T20:21:14Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL survivor power rankings: Why this is the week to use the Broncos or Bills",
+          "description": "ESPN NFL survivor pool strategy, predictions and ranking the top seven options for Week 13.",
+          "published": "2026-12-02T19:58:42Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Broncos waive RB J.K. Dobbins a week after suspending him",
+          "description": "The Broncos waived running back J.K. Dobbins following his suspension last week for \"conduct detrimental.\" He is now subject to waivers.",
+          "published": "2026-12-03T00:23:02Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Back at work, Broncos lean on one another as they mourn, pay tribute to Cain",
+          "description": "Tributes to defensive line coach Jamar Cain could be seen throughout the Broncos' team complex Wednesday, when players spoke openly about how much he meant to them.",
+          "published": "Thu, 3 Dec 2026 09:16:14 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Should Seattle pivot from Sam Darnold? What to make of 11 uncertain quarterback situations",
+          "description": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
+          "published": "Tue, 1 Dec 2026 20:00:49 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "distraction": [
+          "suspension"
+        ],
+        "injury": [
+          "out",
+          "back"
+        ],
+        "trade": [
+          "waived"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": true,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "kc",
+      "team_name": "Kansas City Chiefs",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 8,
+      "headlines": [
+        {
+          "headline": "Chiefs-Rams betting preview: Give edge to defenses in Walker's return?",
+          "description": "Odds, analysis and recommended plays to help you bet Thursday's Chiefs-Rams game.",
+          "published": "2026-12-03T16:10:23Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why Will Compton isn\u2019t sleeping on the Rams ahead of Chiefs showdown",
+          "description": "Why Will Compton isn\u2019t sleeping on the Rams ahead of Chiefs showdown",
+          "published": "2026-12-03T13:54:08Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Inside the Kansas City Chiefs' 2022 draft class that built a dynasty",
+          "description": "Thursday's game against the Rams marks the first time KC will face a member of its historic 2022 draft class.",
+          "published": "2026-12-03T13:38:05Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Rams host Chiefs on Thursday night for the first time since their epic 54-51 showdown in 2018",
+          "description": "\u2014 When the Kansas City Chiefs last visited the Los Angeles Rams eight years ago, two rising NFL contenders put on a spectacular show featuring 1,001 total yards, 14 touchdowns and a whirlwind of drama that ended in ",
+          "published": "2026-12-02T20:26:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Are the Chiefs as good as their record suggests?",
+          "description": "Are the Chiefs as good as their record suggests?",
+          "published": "2026-12-02T20:24:04Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Chiefs RB Kenneth Walker to return against Rams after missing past three games",
+          "description": "Chiefs running back Kenneth Walker doesn't have an injury status for Thursday night's game against the Rams and is set to return after missing the past 3 games.",
+          "published": "2026-12-03T11:47:17Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Chiefs RB Walker to return against Rams after missing past three games",
+          "description": "Chiefs running back Kenneth Walker doesn't have an injury status for Thursday night's game against the Rams and is set to return after missing the past 3 games.",
+          "published": "Thu, 3 Dec 2026 09:16:14 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "How Chiefs' $340M 2022 draft class helped build a dynasty -- and why George Karlaftis is the last man standing",
+          "description": "Thursday's game against the Rams marks the first time KC will face a member of its historic 2022 draft class.",
+          "published": "Thu, 3 Dec 2026 10:17:28 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "back"
+        ],
+        "positive": [
+          "record"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "lv",
+      "team_name": "Las Vegas Raiders",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lac",
+      "team_name": "Los Angeles Chargers",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Chargers QB Justin Herbert returns to practice on limited basis",
+          "description": "Chargers quarterback Justin Herbert returned to practice on a limited basis on Wednesday but still hasn't cleared concussion protocol.",
+          "published": "2026-12-03T02:27:46Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "limited",
+          "concussion",
+          "back"
+        ],
+        "positive": [
+          "cleared"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "dal",
+      "team_name": "Dallas Cowboys",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 5,
+      "headlines": [
+        {
+          "headline": "Pass rusher Von Miller staying in NFC East after Giants claim him off waivers",
+          "description": "Pass rusher Von Miller was claimed off waivers by the Giants on Wednesday, a day after he was waived by the Cowboys.",
+          "published": "2026-12-03T05:57:40Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Sources: Eagles TE Dallas Goedert out vs. Cardinals with shoulder injury",
+          "description": "Eagles tight end Dallas Goedert will miss Sunday's game against the Cardinals because of a right shoulder injury, sources told NFL Network's Ian Rapoport.",
+          "published": "2026-12-02T19:36:03Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Pass rusher Miller staying in NFC East after Giants claim him off waivers",
+          "description": "Pass rusher Von Miller was claimed off waivers by the Giants on Wednesday, a day after he was waived by the Cowboys.",
+          "published": "Thu, 3 Dec 2026 09:16:14 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Cowboys' Jones commits to Schottenheimer for rest of season, not beyond",
+          "description": "Cowboys owner and general manager Jerry Jones backed Brian Schottenheimer but stopped short of saying the head coach definitively would be back in 2027.",
+          "published": "Thu, 3 Dec 2026 09:16:14 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Early betting tips for NFL Week 13: Will Cowboys keep it competitive in Seattle?",
+          "description": "Which Week 13 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
+          "published": "Mon, 30 Nov 2026 10:50:34 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out",
+          "shoulder",
+          "back"
+        ],
+        "trade": [
+          "waived"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyg",
+      "team_name": "New York Giants",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "Kayvon Thibodeaux: Kyle Juszczyk 'put a target on his back' after Seahawks game",
+          "description": "Giants linebacker Kayvon Thibodeaux says Kyle Juszczyk didn't follow the code by going public with what happened at the end of the Seahawks-49ers game.",
+          "published": "2026-12-03T16:09:07Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Pass rusher Von Miller staying in NFC East after Giants claim him off waivers",
+          "description": "Pass rusher Von Miller was claimed off waivers by the Giants on Wednesday, a day after he was waived by the Cowboys.",
+          "published": "2026-12-03T05:57:40Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Giants' Thibodeaux: Juszczyk broke 'code' by airing trash talk",
+          "description": "Giants linebacker Kayvon Thibodeaux says Kyle Juszczyk didn't follow the code by going public with what happened at the end of the Seahawks-49ers game.",
+          "published": "Thu, 3 Dec 2026 10:48:44 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Pass rusher Miller staying in NFC East after Giants claim him off waivers",
+          "description": "Pass rusher Von Miller was claimed off waivers by the Giants on Wednesday, a day after he was waived by the Cowboys.",
+          "published": "Thu, 3 Dec 2026 09:16:14 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ],
+        "trade": [
+          "waived"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "phi",
+      "team_name": "Philadelphia Eagles",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Cardinals proceeding as if QB Kedon Slovis will start vs. Eagles",
+          "description": "The Cardinals are proceeding this week as if they'll start QB Kedon Slovis on Sunday against the Eagles, coach Mike LaFleur said Wednesday.",
+          "published": "2026-12-02T20:07:56Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Sources: Eagles TE Dallas Goedert out vs. Cardinals with shoulder injury",
+          "description": "Eagles tight end Dallas Goedert will miss Sunday's game against the Cardinals because of a right shoulder injury, sources told NFL Network's Ian Rapoport.",
+          "published": "2026-12-02T19:36:03Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out",
+          "shoulder"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "wsh",
+      "team_name": "Washington Commanders",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Brandon Aiyuk won't say if he paid $1.1M for No. 11 jersey with Commanders",
+          "description": "Brandon Aiyuk said he and Luke McCaffrey \"worked out a great deal\" so he could wear No. 11 with the Commanders, but didn't confirm or deny paying $1.1 million for it.",
+          "published": "2026-12-02T23:43:13Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Commanders WR Antonio Williams (knee) could return this season",
+          "description": "Commanders receiver Antonio Williams might return this season after undergoing surgery on his right knee, coach Dan Quinn said.",
+          "published": "2026-12-02T19:45:19Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Aiyuk 'grateful' to get his No. 11, leaves $1.1M payment for it unconfirmed",
+          "description": "Brandon Aiyuk said he and Luke McCaffrey \"worked out a great deal\" so he could wear No. 11 with the Commanders, but didn't confirm or deny paying $1.1 million for it.",
+          "published": "Thu, 3 Dec 2026 09:16:14 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "surgery",
+          "knee"
+        ],
+        "trade": [
+          "deal"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "chi",
+      "team_name": "Chicago Bears",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "det",
+      "team_name": "Detroit Lions",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Lions RB Jahmyr Gibbs making case to become NFL's first non-QB MVP since 2012",
+          "description": "Gibbs leads the NFL in rushing, scrimmage yards and touchdowns. He is making his case to be the first RB since 2012 to win MVP.",
+          "published": "2026-12-02T23:53:15Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "positive": [
+          "mvp"
+        ]
+      },
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "gb",
+      "team_name": "Green Bay Packers",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "min",
+      "team_name": "Minnesota Vikings",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "The nuance behind Vikings rookie Caleb Banks' tough season",
+          "description": "There's more than meets the eye when a rookie is finding his way in a Brian Flores defense.",
+          "published": "2026-12-03T11:00:01Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Panthers place WR Xavier Legette (knee) on IR, activate RB Jonathon Brooks",
+          "description": "The Panthers placed WR Xavier Legette on injured reserve Wednesday and activated RB Jonathon Brooks ahead of Sunday's matchup against the Vikings.",
+          "published": "2026-12-02T21:48:30Z",
+          "source": "espn"
+        },
+        {
+          "headline": "'I'm not doing my job': The nuance behind Vikings rookie Caleb Banks' tough season",
+          "description": "There's more than meets the eye when a rookie is finding his way in a Brian Flores defense.",
+          "published": "Thu, 3 Dec 2026 08:21:14 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injured",
+          "knee"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "atl",
+      "team_name": "Atlanta Falcons",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Falcons' Kevin Stefanski maps out QB plan for Michael Penix Jr., Daniel Jones",
+          "description": "Kevin Stefanski said Michael Penix Jr. will remain Atlanta's QB1, and for now, newly signed Daniel Jones will not see many practice reps.",
+          "published": "2026-12-02T22:32:23Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Should Seattle pivot from Sam Darnold? What to make of 11 uncertain quarterback situations",
+          "description": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
+          "published": "Tue, 1 Dec 2026 20:00:49 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ],
+        "positive": [
+          "signed"
+        ],
+        "trade": [
+          "signed"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "car",
+      "team_name": "Carolina Panthers",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Panthers place WR Xavier Legette (knee) on IR, activate RB Jonathon Brooks",
+          "description": "The Panthers placed WR Xavier Legette on injured reserve Wednesday and activated RB Jonathon Brooks ahead of Sunday's matchup against the Vikings.",
+          "published": "2026-12-02T21:48:30Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injured",
+          "knee"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "no",
+      "team_name": "New Orleans Saints",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "With Tyler Shough out, pressure mounts for coach Kellen Moore, Saints",
+          "description": "With an underperforming offense and now a backup QB set to start the remainder of the season, scrutiny abounds in New Orleans.",
+          "published": "2026-12-03T16:00:04Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Saints don't plan to put Tyler Shough on IR due to shoulder injury",
+          "description": "Kellen Moore said the Saints won't put QB Tyler Shough on injured reserve as he recovers from a shoulder injury.",
+          "published": "2026-12-03T00:04:49Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Saints don't plan to put Shough (shoulder) on IR",
+          "description": "Kellen Moore said the Saints won't put QB Tyler Shough on injured reserve as he recovers from a shoulder injury.",
+          "published": "Thu, 3 Dec 2026 09:16:14 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Should Seattle pivot from Sam Darnold? What to make of 11 uncertain quarterback situations",
+          "description": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
+          "published": "Tue, 1 Dec 2026 20:00:49 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injured",
+          "injury",
+          "out",
+          "shoulder",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "tb",
+      "team_name": "Tampa Bay Buccaneers",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ari",
+      "team_name": "Arizona Cardinals",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Cardinals proceeding as if QB Kedon Slovis will start vs. Eagles",
+          "description": "The Cardinals are proceeding this week as if they'll start QB Kedon Slovis on Sunday against the Eagles, coach Mike LaFleur said Wednesday.",
+          "published": "2026-12-02T20:07:56Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Sources: Eagles TE Dallas Goedert out vs. Cardinals with shoulder injury",
+          "description": "Eagles tight end Dallas Goedert will miss Sunday's game against the Cardinals because of a right shoulder injury, sources told NFL Network's Ian Rapoport.",
+          "published": "2026-12-02T19:36:03Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out",
+          "shoulder"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lar",
+      "team_name": "Los Angeles Rams",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 7,
+      "headlines": [
+        {
+          "headline": "Chiefs-Rams betting preview: Give edge to defenses in Walker's return?",
+          "description": "Odds, analysis and recommended plays to help you bet Thursday's Chiefs-Rams game.",
+          "published": "2026-12-03T16:10:23Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why Will Compton isn\u2019t sleeping on the Rams ahead of Chiefs showdown",
+          "description": "Why Will Compton isn\u2019t sleeping on the Rams ahead of Chiefs showdown",
+          "published": "2026-12-03T13:54:08Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Inside the Kansas City Chiefs' 2022 draft class that built a dynasty",
+          "description": "Thursday's game against the Rams marks the first time KC will face a member of its historic 2022 draft class.",
+          "published": "2026-12-03T13:38:05Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Rams host Chiefs on Thursday night for the first time since their epic 54-51 showdown in 2018",
+          "description": "\u2014 When the Kansas City Chiefs last visited the Los Angeles Rams eight years ago, two rising NFL contenders put on a spectacular show featuring 1,001 total yards, 14 touchdowns and a whirlwind of drama that ended in ",
+          "published": "2026-12-02T20:26:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Chiefs RB Kenneth Walker to return against Rams after missing past three games",
+          "description": "Chiefs running back Kenneth Walker doesn't have an injury status for Thursday night's game against the Rams and is set to return after missing the past 3 games.",
+          "published": "2026-12-03T11:47:17Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Chiefs RB Walker to return against Rams after missing past three games",
+          "description": "Chiefs running back Kenneth Walker doesn't have an injury status for Thursday night's game against the Rams and is set to return after missing the past 3 games.",
+          "published": "Thu, 3 Dec 2026 09:16:14 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "How Chiefs' $340M 2022 draft class helped build a dynasty -- and why George Karlaftis is the last man standing",
+          "description": "Thursday's game against the Rams marks the first time KC will face a member of its historic 2022 draft class.",
+          "published": "Thu, 3 Dec 2026 10:17:28 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sf",
+      "team_name": "San Francisco 49ers",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "What does J.J. McCarthy need to do to upset the 49ers?",
+          "description": "What does J.J. McCarthy need to do to upset the 49ers?",
+          "published": "2026-12-03T14:21:41Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Kayvon Thibodeaux: Kyle Juszczyk 'put a target on his back' after Seahawks game",
+          "description": "Giants linebacker Kayvon Thibodeaux says Kyle Juszczyk didn't follow the code by going public with what happened at the end of the Seahawks-49ers game.",
+          "published": "2026-12-03T16:09:07Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Giants' Thibodeaux: Juszczyk broke 'code' by airing trash talk",
+          "description": "Giants linebacker Kayvon Thibodeaux says Kyle Juszczyk didn't follow the code by going public with what happened at the end of the Seahawks-49ers game.",
+          "published": "Thu, 3 Dec 2026 10:48:44 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sea",
+      "team_name": "Seattle Seahawks",
+      "scanned_at": "2026-12-03 16:23:02 UTC",
+      "headline_count": 5,
+      "headlines": [
+        {
+          "headline": "Kayvon Thibodeaux: Kyle Juszczyk 'put a target on his back' after Seahawks game",
+          "description": "Giants linebacker Kayvon Thibodeaux says Kyle Juszczyk didn't follow the code by going public with what happened at the end of the Seahawks-49ers game.",
+          "published": "2026-12-03T16:09:07Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Giants' Thibodeaux: Juszczyk broke 'code' by airing trash talk",
+          "description": "Giants linebacker Kayvon Thibodeaux says Kyle Juszczyk didn't follow the code by going public with what happened at the end of the Seahawks-49ers game.",
+          "published": "Thu, 3 Dec 2026 10:48:44 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Latest Week 13 buzz: What now for Browns, Seahawks? Which QBs could get paid in 2027?",
+          "description": "Here's what we're hearing on Shedeur Sanders' outlook as QB1, Sam Darnold's future in Seattle, Caleb Williams' next contract and Mac Jones' free agent potential.",
+          "published": "Thu, 3 Dec 2026 09:34:41 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Should Seattle pivot from Sam Darnold? What to make of 11 uncertain quarterback situations",
+          "description": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
+          "published": "Tue, 1 Dec 2026 20:00:49 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Early betting tips for NFL Week 13: Will Cowboys keep it competitive in Seattle?",
+          "description": "Which Week 13 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
+          "published": "Mon, 30 Nov 2026 10:50:34 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
           "out",
           "back"
         ],
