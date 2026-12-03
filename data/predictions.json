@@ -3497,7 +3497,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": -15.5
     },
     {
       "game_id": "26bf8e165d2d273ed0772a355f07ab16",
@@ -3607,7 +3608,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": 3.0
     }
   ]
 }
