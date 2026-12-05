@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 21:53:45 UTC",
+  "last_updated": "2026-12-05 21:47:48 UTC",
   "news": [
     {
       "team_slug": "buf",
@@ -18162,6 +18162,1194 @@
         "injury": [
           "out",
           "surgery",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "buf",
+      "team_name": "Buffalo Bills",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 5,
+      "headlines": [
+        {
+          "headline": "Patriots activate WR Romeo Doubs (scapula) from IR",
+          "description": "The Patriots have activated wide receiver Romeo Doubs from injured reserve ahead of Sunday's showdown against the Bills.",
+          "published": "2026-12-05T21:26:27Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Igbinosun has been one of NFL's best since giving up game-winner vs. Patriots",
+          "description": "Buffalo's second-round pick has used a short memory to help him earn the starting nod and improve over the season.",
+          "published": "2026-12-05T11:00:02Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Patriots activate WR Doubs (scapula), set for return vs. Bills",
+          "description": "The Patriots have activated wide receiver Romeo Doubs from injured reserve ahead of Sunday's showdown against the Bills.",
+          "published": "Sat, 5 Dec 2026 16:40:36 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Bills rookie CB Igbinosun has been one of NFL's best since giving up winning TD vs. Patriots",
+          "description": "Buffalo's second-round pick has used a short memory to help him earn the starting nod and improve over the season.",
+          "published": "Sat, 5 Dec 2026 09:30:04 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "A potential reason for the Bills' recent defensive surge? An optical illusion",
+          "description": "The Bills' defensive backs adopted a position-wide glove-matching approach midseason, and the change matches an uptick in success. But it's not just the gloves.",
+          "published": "Thu, 3 Dec 2026 20:00:12 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "hunger": [
+          "prove"
+        ],
+        "injury": [
+          "injured",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": true,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "mia",
+      "team_name": "Miami Dolphins",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Dolphins DE Chop Robinson hits stride in third year",
+          "description": "Great practice habits, dedication to his game have brought Chop Robinson to verge of stardom.",
+          "published": "2026-12-04T22:17:40Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ne",
+      "team_name": "New England Patriots",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "Patriots activate WR Romeo Doubs (scapula) from IR",
+          "description": "The Patriots have activated wide receiver Romeo Doubs from injured reserve ahead of Sunday's showdown against the Bills.",
+          "published": "2026-12-05T21:26:27Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Igbinosun has been one of NFL's best since giving up game-winner vs. Patriots",
+          "description": "Buffalo's second-round pick has used a short memory to help him earn the starting nod and improve over the season.",
+          "published": "2026-12-05T11:00:02Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Patriots activate WR Doubs (scapula), set for return vs. Bills",
+          "description": "The Patriots have activated wide receiver Romeo Doubs from injured reserve ahead of Sunday's showdown against the Bills.",
+          "published": "Sat, 5 Dec 2026 16:40:36 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Bills rookie CB Igbinosun has been one of NFL's best since giving up winning TD vs. Patriots",
+          "description": "Buffalo's second-round pick has used a short memory to help him earn the starting nod and improve over the season.",
+          "published": "Sat, 5 Dec 2026 09:30:04 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "hunger": [
+          "prove"
+        ],
+        "injury": [
+          "injured"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": true,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyj",
+      "team_name": "New York Jets",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "bal",
+      "team_name": "Baltimore Ravens",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cin",
+      "team_name": "Cincinnati Bengals",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+          "published": "2026-12-05T11:34:34Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Bengals' Joe Burrow navigates ankle injury like wily vet",
+          "description": "Joe Burrow has dealt with enough injuries in his career to know when something is worth worrying about.",
+          "published": "2026-12-05T11:00:10Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
+          "description": "Bengals QB Joe Burrow and WR Tee Higgins are listed as questionable, but coach Zac Taylor says he \"feels good\" about the pair's chances to play against the Browns.",
+          "published": "2026-12-04T21:01:49Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Predictions for NFL Week 13: What to expect from Micah Parsons, Josh Allen, more",
+          "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+          "published": "Sat, 5 Dec 2026 10:36:28 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "questionable",
+          "out",
+          "ankle"
+        ],
+        "trade": [
+          "deal"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cle",
+      "team_name": "Cleveland Browns",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+          "published": "2026-12-05T11:34:34Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
+          "description": "Bengals QB Joe Burrow and WR Tee Higgins are listed as questionable, but coach Zac Taylor says he \"feels good\" about the pair's chances to play against the Browns.",
+          "published": "2026-12-04T21:01:49Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Predictions for NFL Week 13: What to expect from Micah Parsons, Josh Allen, more",
+          "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+          "published": "Sat, 5 Dec 2026 10:36:28 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "questionable",
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "pit",
+      "team_name": "Pittsburgh Steelers",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+          "published": "2026-12-05T20:17:43Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "hou",
+      "team_name": "Houston Texans",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ind",
+      "team_name": "Indianapolis Colts",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "jax",
+      "team_name": "Jacksonville Jaguars",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 7,
+      "headlines": [
+        {
+          "headline": "Jaguars sign safety Jessie Bates to 3-year, $66M extension",
+          "description": "The Jaguars have signed safety Jessie Bates III to a three-year contract extension worth $66 million, Bates' agent told ESPN's Adam Schefter.",
+          "published": "2026-12-05T16:32:39Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Bears rule out TE Colston Loveland; RT Wright questionable after practice injury",
+          "description": "The Bears will be without tight end Colston Loveland and have listed right tackle Darnell Wright and cornerback Kyler Gordon as questionable against the Jaguars.",
+          "published": "2026-12-04T20:50:47Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Titans shut down Chimere Dike, say WR to have shoulder surgery",
+          "description": "Chimere Dike, injured on a punt return last week against the Jaguars, will undergo shoulder surgery and miss the rest of the season, coach Robert Saleh said.",
+          "published": "2026-12-04T17:58:26Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFLPA, NFL launch review of Jalen Hurts' medical diagnosis",
+          "description": "The NFLPA and the NFL have launched a joint review of the events surrounding Jalen Hurts' diagnosis before and after the Eagles' game vs. the Jaguars in London.",
+          "published": "2026-12-04T19:46:08Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Injured Jaguars hope to find a way to win in Week 13 vs. the 9-2 Bears",
+          "description": "Jacksonville is struggling with injuries and entering a test against the Bears in Week 13. Can they pull through and stay near the top of the AFC standings?",
+          "published": "2026-12-04T17:00:04Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Jags sign safety Bates to 3-year, $66M extension",
+          "description": "The Jaguars have signed safety Jessie Bates III to a three-year contract extension worth $66 million, Bates' agent told ESPN's Adam Schefter.",
+          "published": "Sat, 5 Dec 2026 15:40:20 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Measuring stick game for banged-up Jaguars against 9-2 Bears?",
+          "description": "Jacksonville is struggling with injuries and entering a test against the Bears in Week 13.",
+          "published": "Fri, 4 Dec 2026 20:11:27 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injured",
+          "injury",
+          "questionable",
+          "out",
+          "surgery",
+          "shoulder",
+          "back"
+        ],
+        "positive": [
+          "extension",
+          "signed"
+        ],
+        "coach": [
+          "extension",
+          "contract extension"
+        ],
+        "trade": [
+          "signed"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": true,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "ten",
+      "team_name": "Tennessee Titans",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Sources: Commanders not adding Brandon Aiyuk off practice squad",
+          "description": "Commanders wide receiver Brandon Aiyuk won't be signed off the practice squad in time for Sunday's game at Tennessee, sources told ESPN's Adam Schefter.",
+          "published": "2026-12-05T21:02:16Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Titans shut down Chimere Dike, say WR to have shoulder surgery",
+          "description": "Chimere Dike, injured on a punt return last week against the Jaguars, will undergo shoulder surgery and miss the rest of the season, coach Robert Saleh said.",
+          "published": "2026-12-04T17:58:26Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Commanders not adding Aiyuk off practice squad this week, sources say",
+          "description": "Commanders wide receiver Brandon Aiyuk won't be signed off the practice squad in time for Sunday's game at Tennessee, sources told ESPN's Adam Schefter.",
+          "published": "Sat, 5 Dec 2026 15:40:20 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injured",
+          "surgery",
+          "shoulder"
+        ],
+        "positive": [
+          "signed"
+        ],
+        "trade": [
+          "signed"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "den",
+      "team_name": "Denver Broncos",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "kc",
+      "team_name": "Kansas City Chiefs",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Los Angeles Rams star Myles Garrett week-to-week with hamstring strain",
+          "description": "Outside linebacker Myles Garrett, 30, is week-to-week with a hamstring strain, a Los Angeles Rams spokesperson said Friday, a day after the veteran said he \"tweaked\" both of his hamstrings on separate plays in a loss to the Kansas City Chiefs.",
+          "published": "2026-12-04T23:44:06Z",
+          "source": "espn"
+        },
+        {
+          "headline": "How Chiefs' $340M 2022 draft class helped build a dynasty -- and why George Karlaftis is the last man standing",
+          "description": "Thursday's game against the Rams marks the first time KC will face a member of its historic 2022 draft class.",
+          "published": "Fri, 4 Dec 2026 12:27:53 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "strain",
+          "hamstring",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lv",
+      "team_name": "Las Vegas Raiders",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'",
+          "description": "The Las Vegas front office member and his family have been raising awareness for a cause that hits home.",
+          "published": "2026-12-05T11:00:03Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lac",
+      "team_name": "Los Angeles Chargers",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Sources: Chargers QB Justin Herbert ready for return, to start vs. Buccaneers",
+          "description": "Chargers quarterback Justin Herbert will start Sunday's game against the Buccaneers, sources told ESPN and NFL Network.",
+          "published": "2026-12-05T18:49:56Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Sources: Chargers QB Herbert set to return against Buccaneers",
+          "description": "Chargers quarterback Justin Herbert will start Sunday's game against the Buccaneers, sources told ESPN and NFL Network.",
+          "published": "Sat, 5 Dec 2026 15:40:20 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "dal",
+      "team_name": "Dallas Cowboys",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Cowboys vs. Seahawks: Where to watch 'Monday Night Football'",
+          "description": "Here's what to know about the Week 13 matchup.",
+          "published": "2026-12-04T19:35:46Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Dak to leave Dallas? Orlovsky wonders if Prescott craves 'winning' elsewhere",
+          "description": "Dak to leave Dallas? Orlovsky wonders if Prescott craves 'winning' elsewhere",
+          "published": "2026-12-04T16:44:02Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Early bets for Week 13: Vikings stay in NFC North hunt, Cowboys hang with Seahawks?",
+          "description": "Which Week 13 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
+          "published": "2026-12-04T16:10:57Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyg",
+      "team_name": "New York Giants",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable",
+          "description": "The Giants have some real injury concerns entering Sunday's game against the 49ers, including running back Cam Skattebo being declared out and wide receiver Malik Nabers and outside linebacker Abdul Carter listed as questionable.",
+          "published": "2026-12-04T22:13:30Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "questionable",
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "phi",
+      "team_name": "Philadelphia Eagles",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Cardinals QB Kedon Slovis to make 1st career start with Carson Beck ruled out",
+          "description": "Cardinals coach Mike LaFleur said Friday that rookie quarterback Carson Beck will not play Sunday against the Eagles and that third-year quarterback Kedon Slovis will make his first career start.",
+          "published": "2026-12-04T18:55:12Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFLPA, NFL launch review of Jalen Hurts' medical diagnosis",
+          "description": "The NFLPA and the NFL have launched a joint review of the events surrounding Jalen Hurts' diagnosis before and after the Eagles' game vs. the Jaguars in London.",
+          "published": "2026-12-04T19:46:08Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Cardinals QB Slovis to make 1st career start with Beck ruled out",
+          "description": "Cardinals coach Mike LaFleur said Friday that rookie quarterback Carson Beck will not play Sunday against the Eagles and that third-year quarterback Kedon Slovis will make his first career start.",
+          "published": "Sat, 5 Dec 2026 15:40:20 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "wsh",
+      "team_name": "Washington Commanders",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Sources: Commanders not adding Brandon Aiyuk off practice squad",
+          "description": "Commanders wide receiver Brandon Aiyuk won't be signed off the practice squad in time for Sunday's game at Tennessee, sources told ESPN's Adam Schefter.",
+          "published": "2026-12-05T21:02:16Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Commanders not adding Aiyuk off practice squad this week, sources say",
+          "description": "Commanders wide receiver Brandon Aiyuk won't be signed off the practice squad in time for Sunday's game at Tennessee, sources told ESPN's Adam Schefter.",
+          "published": "Sat, 5 Dec 2026 15:40:20 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "positive": [
+          "signed"
+        ],
+        "trade": [
+          "signed"
+        ]
+      },
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "chi",
+      "team_name": "Chicago Bears",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 5,
+      "headlines": [
+        {
+          "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+          "published": "2026-12-05T20:17:43Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Bears rule out TE Colston Loveland; RT Wright questionable after practice injury",
+          "description": "The Bears will be without tight end Colston Loveland and have listed right tackle Darnell Wright and cornerback Kyler Gordon as questionable against the Jaguars.",
+          "published": "2026-12-04T20:50:47Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Injured Jaguars hope to find a way to win in Week 13 vs. the 9-2 Bears",
+          "description": "Jacksonville is struggling with injuries and entering a test against the Bears in Week 13. Can they pull through and stay near the top of the AFC standings?",
+          "published": "2026-12-04T17:00:04Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why Swagu 'leans heavily' toward a Bears win over Jags",
+          "description": "Why Swagu 'leans heavily' toward a Bears win over Jags",
+          "published": "2026-12-04T19:01:10Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Measuring stick game for banged-up Jaguars against 9-2 Bears?",
+          "description": "Jacksonville is struggling with injuries and entering a test against the Bears in Week 13.",
+          "published": "Fri, 4 Dec 2026 20:11:27 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injured",
+          "injury",
+          "questionable",
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "det",
+      "team_name": "Detroit Lions",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Falcons' Michael Penix getting MRI on back, iffy vs. Lions",
+          "description": "Falcons QB Michael Penix Jr. is getting an MRI for a \"back thing\" and is questionable for Sunday's game vs. Detroit. Andy Dalton will start if Penix can't go.",
+          "published": "2026-12-04T20:23:35Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "questionable",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "gb",
+      "team_name": "Green Bay Packers",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "min",
+      "team_name": "Minnesota Vikings",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Early bets for Week 13: Vikings stay in NFC North hunt, Cowboys hang with Seahawks?",
+          "description": "Which Week 13 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
+          "published": "2026-12-04T16:10:57Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "atl",
+      "team_name": "Atlanta Falcons",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Falcons' Michael Penix getting MRI on back, iffy vs. Lions",
+          "description": "Falcons QB Michael Penix Jr. is getting an MRI for a \"back thing\" and is questionable for Sunday's game vs. Detroit. Andy Dalton will start if Penix can't go.",
+          "published": "2026-12-04T20:23:35Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "questionable",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "car",
+      "team_name": "Carolina Panthers",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+          "description": "Playoff-hopeful Carolina needs to find a complement for its do-it-all playmaker in the backfield.",
+          "published": "2026-12-05T11:41:31Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "no",
+      "team_name": "New Orleans Saints",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
+          "description": "Saints quarterback Tyler Shough was fined $50,000 by the NFL this week for taking a knee instead of leaving the playing field after injuring his shoulder in what the league determined was an attempt to delay the game, according to sources.",
+          "published": "2026-12-05T20:15:37Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
+          "description": "Saints quarterback Tyler Shough was fined $50,000 by the NFL this week for taking a knee instead of leaving the playing field after injuring his shoulder in what the league determined was an attempt to delay the game, according to sources.",
+          "published": "Sat, 5 Dec 2026 16:40:36 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "distraction": [
+          "fined"
+        ],
+        "injury": [
+          "injury",
+          "knee",
+          "shoulder",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": true,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "tb",
+      "team_name": "Tampa Bay Buccaneers",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Sources: Chargers QB Justin Herbert ready for return, to start vs. Buccaneers",
+          "description": "Chargers quarterback Justin Herbert will start Sunday's game against the Buccaneers, sources told ESPN and NFL Network.",
+          "published": "2026-12-05T18:49:56Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Sources: Chargers QB Herbert set to return against Buccaneers",
+          "description": "Chargers quarterback Justin Herbert will start Sunday's game against the Buccaneers, sources told ESPN and NFL Network.",
+          "published": "Sat, 5 Dec 2026 15:40:20 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ari",
+      "team_name": "Arizona Cardinals",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Cardinals QB Kedon Slovis to make 1st career start with Carson Beck ruled out",
+          "description": "Cardinals coach Mike LaFleur said Friday that rookie quarterback Carson Beck will not play Sunday against the Eagles and that third-year quarterback Kedon Slovis will make his first career start.",
+          "published": "2026-12-04T18:55:12Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Cardinals QB Slovis to make 1st career start with Beck ruled out",
+          "description": "Cardinals coach Mike LaFleur said Friday that rookie quarterback Carson Beck will not play Sunday against the Eagles and that third-year quarterback Kedon Slovis will make his first career start.",
+          "published": "Sat, 5 Dec 2026 15:40:20 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lar",
+      "team_name": "Los Angeles Rams",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Los Angeles Rams star Myles Garrett week-to-week with hamstring strain",
+          "description": "Outside linebacker Myles Garrett, 30, is week-to-week with a hamstring strain, a Los Angeles Rams spokesperson said Friday, a day after the veteran said he \"tweaked\" both of his hamstrings on separate plays in a loss to the Kansas City Chiefs.",
+          "published": "2026-12-04T23:44:06Z",
+          "source": "espn"
+        },
+        {
+          "headline": "How Chiefs' $340M 2022 draft class helped build a dynasty -- and why George Karlaftis is the last man standing",
+          "description": "Thursday's game against the Rams marks the first time KC will face a member of its historic 2022 draft class.",
+          "published": "Fri, 4 Dec 2026 12:27:53 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "strain",
+          "hamstring",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sf",
+      "team_name": "San Francisco 49ers",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
+          "description": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
+          "published": "2026-12-05T00:22:21Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable",
+          "description": "The Giants have some real injury concerns entering Sunday's game against the 49ers, including running back Cam Skattebo being declared out and wide receiver Malik Nabers and outside linebacker Abdul Carter listed as questionable.",
+          "published": "2026-12-04T22:13:30Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Brock Purdy's ankle better as 49ers list QB as questionable for personal reasons",
+          "description": "49ers coach Kyle Shanahan says Brock Purdy is \"good to go\" following an ankle injury, though the 49ers have listed the quarterback as questionable for personal reasons.",
+          "published": "2026-12-05T12:56:45Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Purdy's ankle 'good'; 49ers QB still questionable for personal reasons",
+          "description": "49ers coach Kyle Shanahan says Brock Purdy is \"good to go\" following an ankle injury, though the 49ers have listed the quarterback as questionable for personal reasons.",
+          "published": "Sat, 5 Dec 2026 15:40:20 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "questionable",
+          "out",
+          "ankle",
+          "back"
+        ],
+        "positive": [
+          "elite"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "sea",
+      "team_name": "Seattle Seahawks",
+      "scanned_at": "2026-12-05 21:47:48 UTC",
+      "headline_count": 6,
+      "headlines": [
+        {
+          "headline": "Fantasy football buzz: How much does Price injury impact Charbonnet?",
+          "description": "A season-ending injury to Seahawks rookie RB Jadarian Price could put more on the shoulders of Zach Charbonnet.",
+          "published": "2026-12-05T21:39:51Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Seahawks rookie RB Jadarian Price tore ACL in practice, source confirms",
+          "description": "Seahawks rookie running back Jadarian Price will miss the rest of the season after he suffered a torn ACL in practice Thursday, a source confirmed to ESPN.",
+          "published": "2026-12-05T21:03:13Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Sources: Seahawks QB Drew Lock to have elbow surgery, out for rest of 2026",
+          "description": "Drew Lock is scheduled to undergo a season-ending elbow tendon repair next week, sources told ESPN and NFL Network, giving the quarterback a recovery time frame to throw before next season's OTAs.",
+          "published": "2026-12-04T20:14:58Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Cowboys vs. Seahawks: Where to watch 'Monday Night Football'",
+          "description": "Here's what to know about the Week 13 matchup.",
+          "published": "2026-12-04T19:35:46Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Early bets for Week 13: Vikings stay in NFC North hunt, Cowboys hang with Seahawks?",
+          "description": "Which Week 13 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
+          "published": "2026-12-04T16:10:57Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Source: Seahawks rookie RB Price tore ACL in practice",
+          "description": "Seahawks rookie running back Jadarian Price will miss the rest of the season after he suffered a torn ACL in practice Thursday, a source confirmed to ESPN.",
+          "published": "Sat, 5 Dec 2026 16:40:36 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out",
+          "surgery",
+          "shoulder",
           "back"
         ]
       },
