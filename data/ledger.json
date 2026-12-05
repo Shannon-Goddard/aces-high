@@ -1401,6 +1401,630 @@
       "actual_spread": null,
       "actual_total": null,
       "lesson": null
+    },
+    {
+      "bet_id": "a5495c3360b3bb13da76ba23a675c9ef",
+      "game_id": "a5495c3360b3bb13da76ba23a675c9ef",
+      "week": 14,
+      "game_date": "2026-12-06",
+      "home_team": "New York Giants",
+      "away_team": "San Francisco 49ers",
+      "home_slug": "nyg",
+      "away_slug": "sf",
+      "confidence": 77,
+      "edge_score": 26.7,
+      "pick_team": "New York Giants",
+      "pick_side": "home",
+      "pick_type": "underdog",
+      "spread_pick": "home",
+      "spread_value": 6.5,
+      "spread_odds": -110,
+      "spread_result": null,
+      "moneyline_pick": "home",
+      "moneyline_value": null,
+      "moneyline_odds": -110,
+      "moneyline_result": null,
+      "over_under_pick": null,
+      "over_under_value": null,
+      "over_under_odds": null,
+      "over_under_result": null,
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": {
+            "temp_f": 44.0,
+            "wind_mph": 7.5,
+            "precip_in": 0.0,
+            "condition": "partly_cloudy",
+            "wmo_code": 3
+          },
+          "notes": [
+            "no significant weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0088,
+          "role_fit_mult": 1.0166
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      },
+      "status": "open",
+      "opened_at": "2026-12-05 02:23 UTC",
+      "closed_at": null,
+      "actual_score": null,
+      "actual_spread": null,
+      "actual_total": null,
+      "lesson": null
+    },
+    {
+      "bet_id": "01548e41e7ba5318bb25c9bc2a32f73d",
+      "game_id": "01548e41e7ba5318bb25c9bc2a32f73d",
+      "week": 15,
+      "game_date": "2026-12-11",
+      "home_team": "New England Patriots",
+      "away_team": "Minnesota Vikings",
+      "home_slug": "ne",
+      "away_slug": "min",
+      "confidence": 80,
+      "edge_score": 30.0,
+      "pick_team": "New England Patriots",
+      "pick_side": "home",
+      "pick_type": "underdog",
+      "spread_pick": "home",
+      "spread_value": 6.2,
+      "spread_odds": -110,
+      "spread_result": null,
+      "moneyline_pick": "home",
+      "moneyline_value": null,
+      "moneyline_odds": -110,
+      "moneyline_result": null,
+      "over_under_pick": null,
+      "over_under_value": null,
+      "over_under_odds": null,
+      "over_under_result": null,
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 0.85,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": true,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": {
+            "temp_f": 41.8,
+            "wind_mph": 4.0,
+            "precip_in": 0.05,
+            "condition": "rain",
+            "wmo_code": 55
+          },
+          "notes": [
+            "rain \u2192 passing \u00d70.85"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0072,
+          "role_fit_mult": 1.0199
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      },
+      "status": "open",
+      "opened_at": "2026-12-05 02:23 UTC",
+      "closed_at": null,
+      "actual_score": null,
+      "actual_spread": null,
+      "actual_total": null,
+      "lesson": null
+    },
+    {
+      "bet_id": "f7fba6b1804e02292ee0ce4738484258",
+      "game_id": "f7fba6b1804e02292ee0ce4738484258",
+      "week": 15,
+      "game_date": "2026-12-13",
+      "home_team": "Cleveland Browns",
+      "away_team": "Atlanta Falcons",
+      "home_slug": "cle",
+      "away_slug": "atl",
+      "confidence": 42,
+      "edge_score": -8.0,
+      "pick_team": "Atlanta Falcons",
+      "pick_side": "away",
+      "pick_type": "underdog",
+      "spread_pick": "away",
+      "spread_value": 1.5,
+      "spread_odds": -110,
+      "spread_result": null,
+      "moneyline_pick": "away",
+      "moneyline_value": null,
+      "moneyline_odds": -110,
+      "moneyline_result": null,
+      "over_under_pick": null,
+      "over_under_value": null,
+      "over_under_odds": null,
+      "over_under_result": null,
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": {
+            "temp_f": 52.8,
+            "wind_mph": 13.5,
+            "precip_in": 0.0,
+            "condition": "partly_cloudy",
+            "wmo_code": 3
+          },
+          "notes": [
+            "no significant weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.009,
+          "role_fit_mult": 1.0151
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      },
+      "status": "open",
+      "opened_at": "2026-12-05 02:23 UTC",
+      "closed_at": null,
+      "actual_score": null,
+      "actual_spread": null,
+      "actual_total": null,
+      "lesson": null
+    },
+    {
+      "bet_id": "bec99e2f2b4c80e345731d69ee38d831",
+      "game_id": "bec99e2f2b4c80e345731d69ee38d831",
+      "week": 15,
+      "game_date": "2026-12-13",
+      "home_team": "Baltimore Ravens",
+      "away_team": "Tampa Bay Buccaneers",
+      "home_slug": "bal",
+      "away_slug": "tb",
+      "confidence": 48,
+      "edge_score": -1.7,
+      "pick_team": "Tampa Bay Buccaneers",
+      "pick_side": "away",
+      "pick_type": "underdog",
+      "spread_pick": "away",
+      "spread_value": 1.5,
+      "spread_odds": -110,
+      "spread_result": null,
+      "moneyline_pick": "away",
+      "moneyline_value": null,
+      "moneyline_odds": -110,
+      "moneyline_result": null,
+      "over_under_pick": null,
+      "over_under_value": null,
+      "over_under_odds": null,
+      "over_under_result": null,
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": {
+            "temp_f": 53.0,
+            "wind_mph": 8.8,
+            "precip_in": 0.0,
+            "condition": "partly_cloudy",
+            "wmo_code": 1
+          },
+          "notes": [
+            "no significant weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0124,
+          "role_fit_mult": 1.0144
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      },
+      "status": "open",
+      "opened_at": "2026-12-05 02:23 UTC",
+      "closed_at": null,
+      "actual_score": null,
+      "actual_spread": null,
+      "actual_total": null,
+      "lesson": null
+    },
+    {
+      "bet_id": "2c6added7199a59f1e9dae8492c29da4",
+      "game_id": "2c6added7199a59f1e9dae8492c29da4",
+      "week": 15,
+      "game_date": "2026-12-13",
+      "home_team": "Miami Dolphins",
+      "away_team": "Chicago Bears",
+      "home_slug": "mia",
+      "away_slug": "chi",
+      "confidence": 80,
+      "edge_score": 30.0,
+      "pick_team": "Miami Dolphins",
+      "pick_side": "home",
+      "pick_type": "underdog",
+      "spread_pick": "home",
+      "spread_value": 15.5,
+      "spread_odds": -110,
+      "spread_result": null,
+      "moneyline_pick": "home",
+      "moneyline_value": null,
+      "moneyline_odds": -110,
+      "moneyline_result": null,
+      "over_under_pick": null,
+      "over_under_value": null,
+      "over_under_odds": null,
+      "over_under_result": null,
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 0.85,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": true,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": {
+            "temp_f": 80.0,
+            "wind_mph": 19.0,
+            "precip_in": 0.03,
+            "condition": "rain",
+            "wmo_code": 53
+          },
+          "notes": [
+            "rain \u2192 passing \u00d70.85"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.007,
+          "role_fit_mult": 1.0133
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      },
+      "status": "open",
+      "opened_at": "2026-12-05 02:23 UTC",
+      "closed_at": null,
+      "actual_score": null,
+      "actual_spread": null,
+      "actual_total": null,
+      "lesson": null
+    },
+    {
+      "bet_id": "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0",
+      "game_id": "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0",
+      "week": 15,
+      "game_date": "2026-12-13",
+      "home_team": "Cincinnati Bengals",
+      "away_team": "Kansas City Chiefs",
+      "home_slug": "cin",
+      "away_slug": "kc",
+      "confidence": 43,
+      "edge_score": -6.7,
+      "pick_team": "Kansas City Chiefs",
+      "pick_side": "away",
+      "pick_type": "underdog",
+      "spread_pick": "away",
+      "spread_value": -0.0,
+      "spread_odds": -110,
+      "spread_result": null,
+      "moneyline_pick": "away",
+      "moneyline_value": null,
+      "moneyline_odds": -110,
+      "moneyline_result": null,
+      "over_under_pick": null,
+      "over_under_value": null,
+      "over_under_odds": null,
+      "over_under_result": null,
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": {
+            "temp_f": 54.3,
+            "wind_mph": 9.2,
+            "precip_in": 0.0,
+            "condition": "partly_cloudy",
+            "wmo_code": 2
+          },
+          "notes": [
+            "no significant weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0086,
+          "role_fit_mult": 1.024
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      },
+      "status": "open",
+      "opened_at": "2026-12-05 02:23 UTC",
+      "closed_at": null,
+      "actual_score": null,
+      "actual_spread": null,
+      "actual_total": null,
+      "lesson": null
+    },
+    {
+      "bet_id": "5dc9cb8fba610d682dc670ae4e7d59f3",
+      "game_id": "5dc9cb8fba610d682dc670ae4e7d59f3",
+      "week": 15,
+      "game_date": "2026-12-13",
+      "home_team": "Washington Commanders",
+      "away_team": "Houston Texans",
+      "home_slug": "wsh",
+      "away_slug": "hou",
+      "confidence": 57,
+      "edge_score": 7.0,
+      "pick_team": "Washington Commanders",
+      "pick_side": "home",
+      "pick_type": "underdog",
+      "spread_pick": "home",
+      "spread_value": 2.0,
+      "spread_odds": -110,
+      "spread_result": null,
+      "moneyline_pick": "home",
+      "moneyline_value": null,
+      "moneyline_odds": -110,
+      "moneyline_result": null,
+      "over_under_pick": null,
+      "over_under_value": null,
+      "over_under_odds": null,
+      "over_under_result": null,
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": {
+            "temp_f": 52.6,
+            "wind_mph": 9.0,
+            "precip_in": 0.0,
+            "condition": "partly_cloudy",
+            "wmo_code": 2
+          },
+          "notes": [
+            "no significant weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0074,
+          "role_fit_mult": 1.0068
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      },
+      "status": "open",
+      "opened_at": "2026-12-05 02:23 UTC",
+      "closed_at": null,
+      "actual_score": null,
+      "actual_spread": null,
+      "actual_total": null,
+      "lesson": null
+    },
+    {
+      "bet_id": "484c491dc1dee090d740ba077b7d9709",
+      "game_id": "484c491dc1dee090d740ba077b7d9709",
+      "week": 15,
+      "game_date": "2026-12-13",
+      "home_team": "Las Vegas Raiders",
+      "away_team": "Los Angeles Chargers",
+      "home_slug": "lv",
+      "away_slug": "lac",
+      "confidence": 42,
+      "edge_score": -8.0,
+      "pick_team": "Los Angeles Chargers",
+      "pick_side": "away",
+      "pick_type": "underdog",
+      "spread_pick": "away",
+      "spread_value": 3.2,
+      "spread_odds": -110,
+      "spread_result": null,
+      "moneyline_pick": "away",
+      "moneyline_value": null,
+      "moneyline_odds": -110,
+      "moneyline_result": null,
+      "over_under_pick": null,
+      "over_under_value": null,
+      "over_under_odds": null,
+      "over_under_result": null,
+      "modifiers_applied": {
+        "weather": {
+          "dome": true,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": null,
+          "notes": [
+            "dome \u2014 no weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0122,
+          "role_fit_mult": 1.0175
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      },
+      "status": "open",
+      "opened_at": "2026-12-05 02:23 UTC",
+      "closed_at": null,
+      "actual_score": null,
+      "actual_spread": null,
+      "actual_total": null,
+      "lesson": null
+    },
+    {
+      "bet_id": "c4877c048defcb80e0ab37c0688f37f6",
+      "game_id": "c4877c048defcb80e0ab37c0688f37f6",
+      "week": 15,
+      "game_date": "2026-12-14",
+      "home_team": "Green Bay Packers",
+      "away_team": "Buffalo Bills",
+      "home_slug": "gb",
+      "away_slug": "buf",
+      "confidence": 79,
+      "edge_score": 29.3,
+      "pick_team": "Green Bay Packers",
+      "pick_side": "home",
+      "pick_type": "underdog",
+      "spread_pick": "home",
+      "spread_value": 3.0,
+      "spread_odds": -110,
+      "spread_result": null,
+      "moneyline_pick": "home",
+      "moneyline_value": null,
+      "moneyline_odds": -110,
+      "moneyline_result": null,
+      "over_under_pick": null,
+      "over_under_value": null,
+      "over_under_odds": null,
+      "over_under_result": null,
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": true,
+          "conditions": {
+            "temp_f": 35.5,
+            "wind_mph": 6.6,
+            "precip_in": 0.0,
+            "condition": "clear",
+            "wmo_code": 0
+          },
+          "notes": [
+            "temp 36\u00b0F \u2192 chronic joint flag active"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0118,
+          "role_fit_mult": 1.0198
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      },
+      "status": "open",
+      "opened_at": "2026-12-05 02:23 UTC",
+      "closed_at": null,
+      "actual_score": null,
+      "actual_spread": null,
+      "actual_total": null,
+      "lesson": null
     }
   ]
 }
