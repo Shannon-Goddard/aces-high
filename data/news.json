@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 21:47:48 UTC",
+  "last_updated": "2026-12-06 21:40:15 UTC",
   "news": [
     {
       "team_slug": "buf",
@@ -19350,6 +19350,1057 @@
           "out",
           "surgery",
           "shoulder",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "buf",
+      "team_name": "Buffalo Bills",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
+          "description": "Raridon is coming off what coach Mike Vrabel called one of his best games of his rookie season. And he could be key for New England vs. the Bills.",
+          "published": "2026-12-06T11:00:01Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Patriots activate WR Romeo Doubs (scapula) from IR",
+          "description": "The Patriots have activated wide receiver Romeo Doubs from injured reserve ahead of Sunday's showdown against the Bills.",
+          "published": "2026-12-05T21:26:27Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injured"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "mia",
+      "team_name": "Miami Dolphins",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ne",
+      "team_name": "New England Patriots",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
+          "description": "Raridon is coming off what coach Mike Vrabel called one of his best games of his rookie season. And he could be key for New England vs. the Bills.",
+          "published": "2026-12-06T11:00:01Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Patriots activate WR Romeo Doubs (scapula) from IR",
+          "description": "The Patriots have activated wide receiver Romeo Doubs from injured reserve ahead of Sunday's showdown against the Bills.",
+          "published": "2026-12-05T21:26:27Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injured"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyj",
+      "team_name": "New York Jets",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "bal",
+      "team_name": "Baltimore Ravens",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cin",
+      "team_name": "Cincinnati Bengals",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "Cincinnati Bengals vs. Cleveland Browns: Game Highlights",
+          "description": "Cincinnati Bengals vs. Cleveland Browns: Game Highlights",
+          "published": "2026-12-06T21:37:54Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Browns' Carson Schwesinger carted off vs. Bengals, leaves stadium in ambulance",
+          "description": "Carson Schwesinger was carted off the field in the third quarter against the Bengals with a right ankle injury and later taken to an area hospital.",
+          "published": "2026-12-06T21:25:47Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Bengals WR Tee Higgins a last-minute scratch vs. Browns, 2nd straight game out",
+          "description": "Bengals wide receiver Tee Higgins was a last-minute scratch for Sunday's game against the Browns.",
+          "published": "2026-12-06T18:19:54Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+          "published": "2026-12-05T11:34:34Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out",
+          "ankle"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cle",
+      "team_name": "Cleveland Browns",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "Cincinnati Bengals vs. Cleveland Browns: Game Highlights",
+          "description": "Cincinnati Bengals vs. Cleveland Browns: Game Highlights",
+          "published": "2026-12-06T21:37:54Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Browns' Carson Schwesinger carted off vs. Bengals, leaves stadium in ambulance",
+          "description": "Carson Schwesinger was carted off the field in the third quarter against the Bengals with a right ankle injury and later taken to an area hospital.",
+          "published": "2026-12-06T21:25:47Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Bengals WR Tee Higgins a last-minute scratch vs. Browns, 2nd straight game out",
+          "description": "Bengals wide receiver Tee Higgins was a last-minute scratch for Sunday's game against the Browns.",
+          "published": "2026-12-06T18:19:54Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+          "published": "2026-12-05T11:34:34Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out",
+          "ankle"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "pit",
+      "team_name": "Pittsburgh Steelers",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Texans-Steelers betting preview: Tips, analysis and top prop plays",
+          "description": "Odds, analysis and recommended plays to help you bet Sunday night's Texans-Steelers game.",
+          "published": "2026-12-06T17:56:59Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+          "published": "2026-12-06T02:28:13Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "hou",
+      "team_name": "Houston Texans",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Texans-Steelers betting preview: Tips, analysis and top prop plays",
+          "description": "Odds, analysis and recommended plays to help you bet Sunday night's Texans-Steelers game.",
+          "published": "2026-12-06T17:56:59Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ind",
+      "team_name": "Indianapolis Colts",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "jax",
+      "team_name": "Jacksonville Jaguars",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Caleb Williams passes for 3 TDs in rainy conditions as the Bears beat the Jaguars 27-9",
+          "description": "\u2014 Caleb Williams threw three touchdown passes after a slow start, and the Chicago Bears beat Trevor Lawrence and the Jacksonville Jaguars 27-9 on Sunday for their seventh consecutive win.",
+          "published": "2026-12-06T21:34:34Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Jacksonville Jaguars vs. Chicago Bears: Game Highlights",
+          "description": "Jacksonville Jaguars vs. Chicago Bears: Game Highlights",
+          "published": "2026-12-06T21:13:55Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Jaguars sign safety Jessie Bates to 3-year, $66M extension",
+          "description": "The Jaguars have signed safety Jessie Bates III to a three-year contract extension worth $66 million, Bates' agent told ESPN's Adam Schefter.",
+          "published": "2026-12-05T16:32:39Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "positive": [
+          "extension",
+          "signed"
+        ],
+        "coach": [
+          "extension",
+          "contract extension"
+        ],
+        "trade": [
+          "cut",
+          "signed"
+        ]
+      },
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": true,
+        "coach": true,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "ten",
+      "team_name": "Tennessee Titans",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Cam Ward sparks Titans with an 83-yard TD on first play in a 27-20 win over Commanders",
+          "description": "\u2014 Cam Ward hit Carnell Tate for an 83-yard catch-and-run touchdown on the opening play, and the Tennessee Titans never trailed in beating ",
+          "published": "2026-12-06T21:14:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Commanders' Jayden Daniels unable to return against Titans due to ankle injury",
+          "description": "Commanders quarterback Jayden Daniels was unable to return to Sunday's game against the Titans because of an ankle injury.",
+          "published": "2026-12-06T21:33:15Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Sources: Commanders not adding Brandon Aiyuk off practice squad",
+          "description": "Commanders wide receiver Brandon Aiyuk won't be signed off the practice squad in time for Sunday's game at Tennessee, sources told ESPN's Adam Schefter.",
+          "published": "2026-12-05T21:02:16Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "ankle",
+          "back"
+        ],
+        "positive": [
+          "signed"
+        ],
+        "trade": [
+          "signed"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "den",
+      "team_name": "Denver Broncos",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "kc",
+      "team_name": "Kansas City Chiefs",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lv",
+      "team_name": "Las Vegas Raiders",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lac",
+      "team_name": "Los Angeles Chargers",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Baker Mayfield runs for a TD, runs for another to pace Buccaneers' 20-12 win over Chargers",
+          "description": "\u2014 Baker Mayfield threw for a touchdown and ran for another to help the Tampa Bay Buccaneers stop a three-game skid with a 20-12 victory over the sputtering Los Angeles Chargers on Sunday.",
+          "published": "2026-12-06T21:26:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Chargers QB Justin Herbert ready for return, to start vs. Buccaneers",
+          "description": "Chargers quarterback Justin Herbert will start Sunday's game against the Buccaneers.",
+          "published": "2026-12-06T16:35:18Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "dal",
+      "team_name": "Dallas Cowboys",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyg",
+      "team_name": "New York Giants",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "San Francisco Giants vs. New York Giants: Game Highlights",
+          "description": "San Francisco Giants vs. New York Giants: Game Highlights",
+          "published": "2026-12-06T21:23:37Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Brock Purdy throws 4 TD passes as the 49ers pull away from the Giants 33-23",
+          "description": "\u2014 Brock Purdy capped off a whirlwind week by throwing four touchdown passes, and the NFC-best San Francisco 49ers moved to the ",
+          "published": "2026-12-06T21:14:34Z",
+          "source": "espn"
+        },
+        {
+          "headline": "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+          "description": "Brock Purdy, listed as questionable for Sunday's game against the Giants as he awaited the birth of his second child, has arrived in N.J. and is set to play.",
+          "published": "2026-12-06T01:29:16Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "questionable"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "phi",
+      "team_name": "Philadelphia Eagles",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "wsh",
+      "team_name": "Washington Commanders",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Cam Ward sparks Titans with an 83-yard TD on first play in a 27-20 win over Commanders",
+          "description": "\u2014 Cam Ward hit Carnell Tate for an 83-yard catch-and-run touchdown on the opening play, and the Tennessee Titans never trailed in beating ",
+          "published": "2026-12-06T21:14:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Commanders' Jayden Daniels unable to return against Titans due to ankle injury",
+          "description": "Commanders quarterback Jayden Daniels was unable to return to Sunday's game against the Titans because of an ankle injury.",
+          "published": "2026-12-06T21:33:15Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Sources: Commanders not adding Brandon Aiyuk off practice squad",
+          "description": "Commanders wide receiver Brandon Aiyuk won't be signed off the practice squad in time for Sunday's game at Tennessee, sources told ESPN's Adam Schefter.",
+          "published": "2026-12-05T21:02:16Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "ankle",
+          "back"
+        ],
+        "positive": [
+          "signed"
+        ],
+        "trade": [
+          "signed"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "chi",
+      "team_name": "Chicago Bears",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Caleb Williams passes for 3 TDs in rainy conditions as the Bears beat the Jaguars 27-9",
+          "description": "\u2014 Caleb Williams threw three touchdown passes after a slow start, and the Chicago Bears beat Trevor Lawrence and the Jacksonville Jaguars 27-9 on Sunday for their seventh consecutive win.",
+          "published": "2026-12-06T21:34:34Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Jacksonville Jaguars vs. Chicago Bears: Game Highlights",
+          "description": "Jacksonville Jaguars vs. Chicago Bears: Game Highlights",
+          "published": "2026-12-06T21:13:55Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+          "published": "2026-12-06T02:28:13Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ],
+        "trade": [
+          "cut"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "det",
+      "team_name": "Detroit Lions",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 5,
+      "headlines": [
+        {
+          "headline": "Gibbs runs for touchdown and Lions defense dominates in 20-12 win over reeling Falcons",
+          "description": "\u2014 Jahmyr Gibbs ran for a third-quarter touchdown and Detroit's defense was dominant as the Lions beat the struggling Atlanta Falcons 20-12 on Sunday.",
+          "published": "2026-12-06T21:31:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Detroit Lions vs. Atlanta Falcons: Game Highlights",
+          "description": "Detroit Lions vs. Atlanta Falcons: Game Highlights",
+          "published": "2026-12-06T21:33:02Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Lions All-Pro OT Penei Sewell carted off field with knee injury",
+          "description": "Lions All-Pro offensive tackle Penei Sewell suffered a knee injury in Sunday's game against the Falcons.",
+          "published": "2026-12-06T21:34:30Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Falcons quarterback Michael Penix suffers shoulder injury against Lions",
+          "description": "Falcons quarterback Michael Penix Jr. has been ruled out of Sunday's game against the Lions due to a left shoulder injury.",
+          "published": "2026-12-06T21:33:58Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Falcons QB Michael Penix Jr. expected to start vs. Lions, sources say",
+          "description": "Falcons quarterback Michael Penix Jr. will start against the Lions after a back injury popped up during the week and kept him out of practice Friday.",
+          "published": "2026-12-06T16:33:01Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "distraction": [
+          "off field"
+        ],
+        "injury": [
+          "injury",
+          "out",
+          "knee",
+          "shoulder",
+          "back"
+        ],
+        "positive": [
+          "dominant"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": true,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "gb",
+      "team_name": "Green Bay Packers",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Green Bay Packers vs. New Orleans Saints: Game Highlights",
+          "description": "Green Bay Packers vs. New Orleans Saints: Game Highlights",
+          "published": "2026-12-06T21:14:26Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "min",
+      "team_name": "Minnesota Vikings",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "atl",
+      "team_name": "Atlanta Falcons",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 6,
+      "headlines": [
+        {
+          "headline": "Gibbs runs for touchdown and Lions defense dominates in 20-12 win over reeling Falcons",
+          "description": "\u2014 Jahmyr Gibbs ran for a third-quarter touchdown and Detroit's defense was dominant as the Lions beat the struggling Atlanta Falcons 20-12 on Sunday.",
+          "published": "2026-12-06T21:31:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Detroit Lions vs. Atlanta Falcons: Game Highlights",
+          "description": "Detroit Lions vs. Atlanta Falcons: Game Highlights",
+          "published": "2026-12-06T21:33:02Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Lions All-Pro OT Penei Sewell carted off field with knee injury",
+          "description": "Lions All-Pro offensive tackle Penei Sewell suffered a knee injury in Sunday's game against the Falcons.",
+          "published": "2026-12-06T21:34:30Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Falcons quarterback Michael Penix suffers shoulder injury against Lions",
+          "description": "Falcons quarterback Michael Penix Jr. has been ruled out of Sunday's game against the Lions due to a left shoulder injury.",
+          "published": "2026-12-06T21:33:58Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Falcons QB Michael Penix Jr. expected to start vs. Lions, sources say",
+          "description": "Falcons quarterback Michael Penix Jr. will start against the Lions after a back injury popped up during the week and kept him out of practice Friday.",
+          "published": "2026-12-06T16:33:01Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Sources: Seahawks tried to sign Daniel Jones, but QB chose to stay with Falcons",
+          "description": "The Seahawks tried to sign Daniel Jones off the Falcons' practice squad, but the QB chose to stay in Atlanta, sources told NFL Network.",
+          "published": "2026-12-06T15:01:06Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "distraction": [
+          "off field"
+        ],
+        "injury": [
+          "injury",
+          "out",
+          "knee",
+          "shoulder",
+          "back"
+        ],
+        "positive": [
+          "dominant"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": true,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "car",
+      "team_name": "Carolina Panthers",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+          "description": "Playoff-hopeful Carolina needs to find a complement for its do-it-all playmaker in the backfield.",
+          "published": "2026-12-05T11:41:31Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "no",
+      "team_name": "New Orleans Saints",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Green Bay Packers vs. New Orleans Saints: Game Highlights",
+          "description": "Green Bay Packers vs. New Orleans Saints: Game Highlights",
+          "published": "2026-12-06T21:14:26Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
+          "description": "Saints quarterback Tyler Shough was fined $50,000 by the NFL this week for taking a knee instead of leaving the playing field after injuring his shoulder in what the league determined was an attempt to delay the game, according to sources.",
+          "published": "2026-12-06T15:22:37Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "distraction": [
+          "fined"
+        ],
+        "injury": [
+          "injury",
+          "knee",
+          "shoulder",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": true,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "tb",
+      "team_name": "Tampa Bay Buccaneers",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Baker Mayfield runs for a TD, runs for another to pace Buccaneers' 20-12 win over Chargers",
+          "description": "\u2014 Baker Mayfield threw for a touchdown and ran for another to help the Tampa Bay Buccaneers stop a three-game skid with a 20-12 victory over the sputtering Los Angeles Chargers on Sunday.",
+          "published": "2026-12-06T21:26:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Chargers QB Justin Herbert ready for return, to start vs. Buccaneers",
+          "description": "Chargers quarterback Justin Herbert will start Sunday's game against the Buccaneers.",
+          "published": "2026-12-06T16:35:18Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ari",
+      "team_name": "Arizona Cardinals",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lar",
+      "team_name": "Los Angeles Rams",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sf",
+      "team_name": "San Francisco 49ers",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "San Francisco Giants vs. New York Giants: Game Highlights",
+          "description": "San Francisco Giants vs. New York Giants: Game Highlights",
+          "published": "2026-12-06T21:23:37Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Brock Purdy throws 4 TD passes as the 49ers pull away from the Giants 33-23",
+          "description": "\u2014 Brock Purdy capped off a whirlwind week by throwing four touchdown passes, and the NFC-best San Francisco 49ers moved to the ",
+          "published": "2026-12-06T21:14:34Z",
+          "source": "espn"
+        },
+        {
+          "headline": "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+          "description": "Brock Purdy, listed as questionable for Sunday's game against the Giants as he awaited the birth of his second child, has arrived in N.J. and is set to play.",
+          "published": "2026-12-06T01:29:16Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "questionable"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sea",
+      "team_name": "Seattle Seahawks",
+      "scanned_at": "2026-12-06 21:40:15 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Sources: Seahawks tried to sign Daniel Jones, but QB chose to stay with Falcons",
+          "description": "The Seahawks tried to sign Daniel Jones off the Falcons' practice squad, but the QB chose to stay in Atlanta, sources told NFL Network.",
+          "published": "2026-12-06T15:01:06Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Seahawks rookie RB Price to miss rest of season after tearing ACL in practice",
+          "description": "Seahawks rookie running back Jadarian Price will miss the rest of the season after suffering what head coach Mike Macdonald called a fluke injury to an ACL in practice.",
+          "published": "2026-12-06T01:08:04Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
           "back"
         ]
       },
