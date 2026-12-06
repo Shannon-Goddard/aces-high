@@ -3063,7 +3063,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": 12.2
     },
     {
       "game_id": "4116dbff75ab7957b69c2152f204b74d",
@@ -3173,7 +3174,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": -0.8
     },
     {
       "game_id": "c186c605febd6370b292469c9151cfb3",
@@ -3277,7 +3279,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": -20.8
     },
     {
       "game_id": "0db4646c964ecdff19957373fe707546",
@@ -3387,7 +3390,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": -6.8
     },
     {
       "game_id": "9a55467e1cd6310ae2af20d8154612e1",
@@ -3457,7 +3461,15 @@
       "rematch": false,
       "divisional_notes": [],
       "snapshot_type": "closing",
-      "line_movement": null,
+      "line_movement": {
+        "spread_open": -16.7,
+        "spread_close": -15.5,
+        "spread_move": 1.2,
+        "total_open": 36.3,
+        "total_close": 39.5,
+        "total_move": 3.2,
+        "sharp_signal": null
+      },
       "status": "open",
       "result": null,
       "lesson": null,
@@ -3498,7 +3510,7 @@
           "has_context": false
         }
       },
-      "closing_spread": -15.5
+      "closing_spread": -23.5
     },
     {
       "game_id": "26bf8e165d2d273ed0772a355f07ab16",
@@ -3568,7 +3580,15 @@
       "rematch": false,
       "divisional_notes": [],
       "snapshot_type": "closing",
-      "line_movement": null,
+      "line_movement": {
+        "spread_open": 2.0,
+        "spread_close": 3.0,
+        "spread_move": 1.0,
+        "total_open": 37.0,
+        "total_close": 41.5,
+        "total_move": 4.5,
+        "sharp_signal": null
+      },
       "status": "open",
       "result": null,
       "lesson": null,
@@ -3609,7 +3629,7 @@
           "has_context": false
         }
       },
-      "closing_spread": 3.0
+      "closing_spread": 2.3
     },
     {
       "game_id": "a5495c3360b3bb13da76ba23a675c9ef",
@@ -3829,7 +3849,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": 6.2
     },
     {
       "game_id": "f7fba6b1804e02292ee0ce4738484258",
@@ -3939,7 +3960,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": -3.5
     },
     {
       "game_id": "bec99e2f2b4c80e345731d69ee38d831",
@@ -4049,7 +4071,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": -2.0
     },
     {
       "game_id": "dcc7b377d3b3ec990304612bbef47d3d",
@@ -4269,7 +4292,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": 16.0
     },
     {
       "game_id": "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0",
@@ -4379,7 +4403,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": 1.5
     },
     {
       "game_id": "5185ace33aebc87d39074147940f2fa5",
@@ -4593,7 +4618,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": -10.0
     },
     {
       "game_id": "5dc9cb8fba610d682dc670ae4e7d59f3",
@@ -4703,7 +4729,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": 3.5
     },
     {
       "game_id": "45203f985f8d1567ad19b0617dd267f8",
@@ -4917,7 +4944,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": -3.5
     },
     {
       "game_id": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
@@ -5027,7 +5055,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": -7.0
     },
     {
       "game_id": "c4877c048defcb80e0ab37c0688f37f6",
@@ -5137,7 +5166,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": 2.5
     },
     {
       "game_id": "690e2ee2ed5f0875f7cbaecdc51373f5",
@@ -5239,6 +5269,117 @@
         "mbti_adjustment": {
           "compat_mult": 1.008,
           "role_fit_mult": 1.0101
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      },
+      "closing_spread": -6.5
+    },
+    {
+      "game_id": "6174916c7e2df8d1b80a88cfbd259d44",
+      "week": 15,
+      "home_team": "San Francisco 49ers",
+      "away_team": "Los Angeles Rams",
+      "home_slug": "sf",
+      "away_slug": "lar",
+      "game_time": "2026-12-13T21:25:00Z",
+      "spread": -3.5,
+      "total": 47.5,
+      "pick": "Los Angeles Rams",
+      "pick_type": "underdog",
+      "confidence": 20,
+      "edge_score": -30.0,
+      "home_score": 0.0,
+      "away_score": 17.7,
+      "home_breakdown": {
+        "composite": 0.0,
+        "raw": 19.1,
+        "body": 70.4,
+        "skill": 62.4,
+        "momentum": 50.0,
+        "adjusted_skill": 62.4,
+        "hunger": 57.9,
+        "compat": 53.4,
+        "compat_mult": 1.0068,
+        "role_fit_mult": 1.009,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": false,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "no significant weather impact"
+        ],
+        "player_count": 102
+      },
+      "away_breakdown": {
+        "composite": 17.7,
+        "raw": 29.7,
+        "body": 76.6,
+        "skill": 56.9,
+        "momentum": 50.0,
+        "adjusted_skill": 56.9,
+        "hunger": 62.5,
+        "compat": 53.5,
+        "compat_mult": 1.007,
+        "role_fit_mult": 1.0131,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": true,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "no significant weather impact"
+        ],
+        "player_count": 95
+      },
+      "divisional_game": true,
+      "rematch": false,
+      "divisional_notes": [],
+      "snapshot_type": "closing",
+      "line_movement": null,
+      "status": "open",
+      "result": null,
+      "lesson": null,
+      "predicted_at": "2026-12-06 22:36 UTC",
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": {
+            "temp_f": 55.2,
+            "wind_mph": 6.1,
+            "precip_in": 0.0,
+            "condition": "clear",
+            "wmo_code": 0
+          },
+          "notes": [
+            "no significant weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0068,
+          "role_fit_mult": 1.009
         },
         "coach_compatibility": null,
         "relationship_web": {
