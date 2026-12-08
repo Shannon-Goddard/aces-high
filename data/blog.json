@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07 18:59:23 UTC",
+  "last_updated": "2026-12-08 17:30:03 UTC",
   "posts": [
     {
       "id": "26bf8e165d2d273ed0772a355f07ab16",
@@ -34,7 +34,7 @@
       "lesson": "Pittsburgh Steelers covered as predicted (conf 60). Final: Houston Texans 10 @ Pittsburgh Steelers 13. Score delta: predicted home +0.0, actual home +3 (close to predicted, off by 3.0 pts). Modifiers fired: injury flag, precip flag.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-07 18:59 UTC"
+      "generated_at": "2026-12-08 17:30 UTC"
     },
     {
       "id": "c94419ba8fb818fc36a5b21b526aab75",
@@ -69,7 +69,7 @@
       "lesson": "Atlanta Falcons failed to cover (conf 59). Final: Detroit Lions 20 @ Atlanta Falcons 12. Score delta: predicted home -0.8, actual home -8 (overestimated home, off by 7.2 pts). Modifiers fired: injury flag, silence bonus. Moderate confidence miss \u2014 check if a modifier was absent or misfired.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-07 18:59 UTC"
+      "generated_at": "2026-12-08 17:30 UTC"
     },
     {
       "id": "0236f9aa68d65ea03bd1ca025b749c20",
@@ -103,7 +103,7 @@
       "lesson": "Jacksonville Jaguars failed to cover (conf 40). Final: Jacksonville Jaguars 9 @ Chicago Bears 27. Score delta: predicted home +0.1, actual home +18 (underestimated home, off by 17.9 pts). Modifiers fired: injury flag.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-07 18:59 UTC"
+      "generated_at": "2026-12-08 17:30 UTC"
     },
     {
       "id": "b447fab53534af892f98a74eae26c1c6",
@@ -139,7 +139,7 @@
       "lesson": "Cleveland Browns covered as predicted (conf 80). Final: Cincinnati Bengals 10 @ Cleveland Browns 27. Score delta: predicted home +14.8, actual home +17 (close to predicted, off by 2.2 pts). Modifiers fired: injury flag, silence bonus, divisional game.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-07 18:59 UTC"
+      "generated_at": "2026-12-08 17:30 UTC"
     },
     {
       "id": "ae3429e95ee704c7fd001cade20072d0",
@@ -173,7 +173,7 @@
       "lesson": "Tennessee Titans covered as predicted (conf 65). Final: Washington Commanders 20 @ Tennessee Titans 27. Score delta: predicted home +0.0, actual home +7 (underestimated home, off by 7.0 pts). Modifiers fired: injury flag.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-07 18:59 UTC"
+      "generated_at": "2026-12-08 17:30 UTC"
     },
     {
       "id": "f4897f48a5351881280f7598bd826408",
@@ -207,7 +207,7 @@
       "lesson": "Arizona Cardinals covered as predicted (conf 60). Final: Philadelphia Eagles 38 @ Arizona Cardinals 39. Score delta: predicted home -0.2, actual home +1 (close to predicted, off by 1.2 pts). Modifiers fired: injury flag.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-07 18:59 UTC"
+      "generated_at": "2026-12-08 17:30 UTC"
     },
     {
       "id": "4116dbff75ab7957b69c2152f204b74d",
@@ -244,7 +244,7 @@
       "lesson": "New England Patriots covered as predicted (conf 80). Final: Buffalo Bills 24 @ New England Patriots 26. Score delta: predicted home -1.8, actual home +2 (underestimated home, off by 3.8 pts). Modifiers fired: injury flag, silence bonus, precip flag, divisional game.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-07 18:59 UTC"
+      "generated_at": "2026-12-08 17:30 UTC"
     },
     {
       "id": "c186c605febd6370b292469c9151cfb3",
@@ -279,7 +279,7 @@
       "lesson": "Minnesota Vikings covered as predicted (conf 45). Final: Carolina Panthers 17 @ Minnesota Vikings 30. Score delta: predicted home +3.4, actual home +13 (underestimated home, off by 9.6 pts). Modifiers fired: injury flag, silence bonus.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-07 18:59 UTC"
+      "generated_at": "2026-12-08 17:30 UTC"
     },
     {
       "id": "9a55467e1cd6310ae2af20d8154612e1",
@@ -314,7 +314,7 @@
       "lesson": "Denver Broncos covered as predicted (conf 48). Final: Miami Dolphins 10 @ Denver Broncos 41. Score delta: predicted home +15.0, actual home +31 (underestimated home, off by 16.0 pts). Modifiers fired: injury flag, silence bonus.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-07 18:59 UTC"
+      "generated_at": "2026-12-08 17:30 UTC"
     },
     {
       "id": "a5495c3360b3bb13da76ba23a675c9ef",
@@ -348,7 +348,7 @@
       "lesson": "New York Giants failed to cover (conf 77). Final: San Francisco 49ers 33 @ New York Giants 23. Score delta: predicted home +1.5, actual home -10 (overestimated home, off by 11.5 pts). Modifiers fired: injury flag. HIGH CONFIDENCE MISS \u2014 review what the system didn't see.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-07 18:59 UTC"
+      "generated_at": "2026-12-08 17:30 UTC"
     },
     {
       "id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
@@ -383,7 +383,7 @@
       "lesson": "Tampa Bay Buccaneers failed to cover (conf 80). Final: Carolina Panthers 38 @ Tampa Bay Buccaneers 20. Score delta: predicted home +25.9, actual home -18 (overestimated home, off by 43.9 pts). Modifiers fired: injury flag, silence bonus. HIGH CONFIDENCE MISS \u2014 review what the system didn't see.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-07 18:59 UTC"
+      "generated_at": "2026-12-08 17:30 UTC"
     },
     {
       "id": "6a05021bdb6bab24b9bb381ffff10f0c",
@@ -418,7 +418,7 @@
       "lesson": "Minnesota Vikings covered as predicted (conf 69). Final: Atlanta Falcons 14 @ Minnesota Vikings 28. Score delta: predicted home -2.0, actual home +14 (underestimated home, off by 16.0 pts). Modifiers fired: injury flag, silence bonus.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-07 18:59 UTC"
+      "generated_at": "2026-12-08 17:30 UTC"
     },
     {
       "id": "e9da808e36e1b7475698a57465ad4519",
@@ -452,7 +452,7 @@
       "lesson": "Push on the spread (conf 61). Final: New York Giants 34 @ Indianapolis Colts 30. Score delta: predicted home -19.4, actual home -4 (underestimated home, off by 15.4 pts). Modifiers fired: injury flag.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-07 18:59 UTC"
+      "generated_at": "2026-12-08 17:30 UTC"
     },
     {
       "id": "81a8fee5b649a3ad5ad59e9528f2f376",
@@ -487,7 +487,7 @@
       "lesson": "Jacksonville Jaguars covered as predicted (conf 73). Final: Tennessee Titans 20 @ Jacksonville Jaguars 37. Score delta: predicted home +21.5, actual home +17 (overestimated home, off by 4.5 pts). Modifiers fired: injury flag, silence bonus.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-07 18:59 UTC"
+      "generated_at": "2026-12-08 17:30 UTC"
     },
     {
       "id": "c64ceba13ede564e8658693e3171e7f9",
@@ -522,7 +522,7 @@
       "lesson": "Los Angeles Chargers failed to cover (conf 61). Final: New England Patriots 35 @ Los Angeles Chargers 10. Score delta: predicted home +7.9, actual home -25 (overestimated home, off by 32.9 pts). Modifiers fired: injury flag, silence bonus. Moderate confidence miss \u2014 check if a modifier was absent or misfired.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-07 18:59 UTC"
+      "generated_at": "2026-12-08 17:30 UTC"
     },
     {
       "id": "69a1dbe9de3d3212c3a7a55be5d204ab",
@@ -557,7 +557,7 @@
       "lesson": "Arizona Cardinals failed to cover (conf 80). Final: Washington Commanders 27 @ Arizona Cardinals 17. Score delta: predicted home +21.3, actual home -10 (overestimated home, off by 31.3 pts). Modifiers fired: injury flag, silence bonus. HIGH CONFIDENCE MISS \u2014 review what the system didn't see.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-07 18:59 UTC"
+      "generated_at": "2026-12-08 17:30 UTC"
     },
     {
       "id": "f36f518585aec40e8cb40e071c0844aa",
@@ -592,7 +592,7 @@
       "lesson": "Buffalo Bills covered as predicted (conf 75). Final: Kansas City Chiefs 10 @ Buffalo Bills 13. Score delta: predicted home -4.0, actual home +3 (underestimated home, off by 7.0 pts). Modifiers fired: injury flag, silence bonus.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-07 18:59 UTC"
+      "generated_at": "2026-12-08 17:30 UTC"
     },
     {
       "id": "9b825e6518156008da499be041975fdd",
@@ -626,7 +626,7 @@
       "lesson": "Detroit Lions failed to cover (conf 63). Final: Chicago Bears 39 @ Detroit Lions 35. Score delta: predicted home +2.0, actual home -4 (overestimated home, off by 6.0 pts). Modifiers fired: injury flag. Moderate confidence miss \u2014 check if a modifier was absent or misfired.",
       "youtube_id": null,
       "published": true,
-      "generated_at": "2026-12-07 18:59 UTC"
+      "generated_at": "2026-12-08 17:30 UTC"
     }
   ]
 }
