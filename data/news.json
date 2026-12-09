@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08 03:24:50 UTC",
+  "last_updated": "2026-12-09 00:35:11 UTC",
   "news": [
     {
       "team_slug": "buf",
@@ -21428,6 +21428,761 @@
         "coach": false,
         "hunger": false,
         "positive": true
+      }
+    },
+    {
+      "team_slug": "buf",
+      "team_name": "Buffalo Bills",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
+          "published": "2026-12-08T14:46:33Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "mia",
+      "team_name": "Miami Dolphins",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ne",
+      "team_name": "New England Patriots",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyj",
+      "team_name": "New York Jets",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "bal",
+      "team_name": "Baltimore Ravens",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Ex-Ravens star Haloti Ngata remembered as gentle giant at funeral service",
+          "description": "Ray Lewis and Bo Jackson were among the hundreds of family, friends, former teammates and coaches who gathered to pay tribute to Haloti Ngata, who died Nov. 30 at age 42.",
+          "published": "2026-12-09T00:20:14Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cin",
+      "team_name": "Cincinnati Bengals",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cle",
+      "team_name": "Cleveland Browns",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "pit",
+      "team_name": "Pittsburgh Steelers",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Get ready for Steelers vs. Jaguars on Monday Night Football",
+          "description": "Get ready for Steelers vs. Jaguars on Monday Night Football",
+          "published": "2026-12-08T18:28:48Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "hou",
+      "team_name": "Houston Texans",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ind",
+      "team_name": "Indianapolis Colts",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "jax",
+      "team_name": "Jacksonville Jaguars",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Get ready for Steelers vs. Jaguars on Monday Night Football",
+          "description": "Get ready for Steelers vs. Jaguars on Monday Night Football",
+          "published": "2026-12-08T18:28:48Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Is Jaylen Warren a top-20 fantasy RB vs. Jaguars?",
+          "description": "Is Jaylen Warren a top-20 fantasy RB vs. Jaguars?",
+          "published": "2026-12-08T16:28:45Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ten",
+      "team_name": "Tennessee Titans",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "den",
+      "team_name": "Denver Broncos",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "kc",
+      "team_name": "Kansas City Chiefs",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
+          "published": "2026-12-08T14:46:33Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lv",
+      "team_name": "Las Vegas Raiders",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lac",
+      "team_name": "Los Angeles Chargers",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Seven things Solak thinks for NFL Week 14: Takes on Justin Herbert, Dak Prescott",
+          "description": "Kick off Week 14 with takes on the Chargers' next steps after firing Mike McDaniel, just how bad things are getting in Dallas, a great Rams-49ers matchup and more.",
+          "published": "2026-12-08T18:53:39Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "dal",
+      "team_name": "Dallas Cowboys",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 6,
+      "headlines": [
+        {
+          "headline": "Does Cam Heyward think Mike Tomlin would take the Cowboys job?",
+          "description": "Does Cam Heyward think Mike Tomlin would take the Cowboys job?",
+          "published": "2026-12-08T21:28:07Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Stephen A. sounds off: 'The Dallas Cowboys are a walking atrocity'",
+          "description": "Stephen A. sounds off: 'The Dallas Cowboys are a walking atrocity'",
+          "published": "2026-12-08T15:49:30Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Dan Graziano: Cowboys hiring Bill Belichick 'would signal desperation'",
+          "description": "Dan Graziano: Cowboys hiring Bill Belichick 'would signal desperation'",
+          "published": "2026-12-08T14:20:24Z",
+          "source": "espn"
+        },
+        {
+          "headline": "What Jeff Saturday liked about Seahawks' win over Cowboys",
+          "description": "What Jeff Saturday liked about Seahawks' win over Cowboys",
+          "published": "2026-12-08T14:26:16Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Fantasy football buzz: Seattle runs all over the downtrodden Dallas defense",
+          "description": "Even without Jadarian Price, Seattle rushes for over 200 yards against the Cowboys on Monday night.",
+          "published": "2026-12-08T14:21:39Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Seven things Solak thinks for NFL Week 14: Takes on Justin Herbert, Dak Prescott",
+          "description": "Kick off Week 14 with takes on the Chargers' next steps after firing Mike McDaniel, just how bad things are getting in Dallas, a great Rams-49ers matchup and more.",
+          "published": "2026-12-08T18:53:39Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyg",
+      "team_name": "New York Giants",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "What to make of the Giants downplaying Malik Nabers' sideline outburst",
+          "description": "What to make of the Giants downplaying Malik Nabers' sideline outburst",
+          "published": "2026-12-08T15:10:31Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "phi",
+      "team_name": "Philadelphia Eagles",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "wsh",
+      "team_name": "Washington Commanders",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "chi",
+      "team_name": "Chicago Bears",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Cockcroft loves the Bears defense for fantasy managers in Week 14",
+          "description": "Cockcroft loves the Bears defense for fantasy managers in Week 14",
+          "published": "2026-12-08T23:37:40Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Bears cut ex-starting CB Tyrique Stevenson after recent decrease in playing time",
+          "description": "The Bears waived veteran cornerback Tyrique Stevenson on Tuesday.",
+          "published": "2026-12-08T23:41:20Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ],
+        "trade": [
+          "cut",
+          "waived"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "det",
+      "team_name": "Detroit Lions",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "gb",
+      "team_name": "Green Bay Packers",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "min",
+      "team_name": "Minnesota Vikings",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Who steps up for the Vikings in Andrew Van Ginkel's absence?",
+          "description": "Who steps up for the Vikings in Andrew Van Ginkel's absence?",
+          "published": "2026-12-08T18:22:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Vikings LB Andrew Van Ginkel (shoulder) out for season",
+          "description": "Vikings linebacker Andrew Van Ginkel will miss the rest of the season with a shoulder injury that will require surgery.",
+          "published": "2026-12-08T18:21:43Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out",
+          "surgery",
+          "shoulder",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "atl",
+      "team_name": "Atlanta Falcons",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "car",
+      "team_name": "Carolina Panthers",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "no",
+      "team_name": "New Orleans Saints",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "tb",
+      "team_name": "Tampa Bay Buccaneers",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ari",
+      "team_name": "Arizona Cardinals",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lar",
+      "team_name": "Los Angeles Rams",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Seven things Solak thinks for NFL Week 14: Takes on Justin Herbert, Dak Prescott",
+          "description": "Kick off Week 14 with takes on the Chargers' next steps after firing Mike McDaniel, just how bad things are getting in Dallas, a great Rams-49ers matchup and more.",
+          "published": "2026-12-08T18:53:39Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sf",
+      "team_name": "San Francisco 49ers",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Seven things Solak thinks for NFL Week 14: Takes on Justin Herbert, Dak Prescott",
+          "description": "Kick off Week 14 with takes on the Chargers' next steps after firing Mike McDaniel, just how bad things are getting in Dallas, a great Rams-49ers matchup and more.",
+          "published": "2026-12-08T18:53:39Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sea",
+      "team_name": "Seattle Seahawks",
+      "scanned_at": "2026-12-09 00:35:11 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Daniel Dopp's concern for Malik Nabers vs. the Seahawks",
+          "description": "Daniel Dopp's concern for Malik Nabers vs. the Seahawks",
+          "published": "2026-12-08T17:01:16Z",
+          "source": "espn"
+        },
+        {
+          "headline": "What Jeff Saturday liked about Seahawks' win over Cowboys",
+          "description": "What Jeff Saturday liked about Seahawks' win over Cowboys",
+          "published": "2026-12-08T14:26:16Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Fantasy football buzz: Seattle runs all over the downtrodden Dallas defense",
+          "description": "Even without Jadarian Price, Seattle rushes for over 200 yards against the Cowboys on Monday night.",
+          "published": "2026-12-08T14:21:39Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
       }
     }
   ]
