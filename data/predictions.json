@@ -5388,7 +5388,8 @@
           "edge_count": 0,
           "has_context": false
         }
-      }
+      },
+      "closing_spread": -3.5
     }
   ]
 }
