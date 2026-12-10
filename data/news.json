@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09 00:35:11 UTC",
+  "last_updated": "2026-12-10 04:57:20 UTC",
   "news": [
     {
       "team_slug": "buf",
@@ -22183,6 +22183,963 @@
         "coach": false,
         "hunger": false,
         "positive": false
+      }
+    },
+    {
+      "team_slug": "buf",
+      "team_name": "Buffalo Bills",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "NFL Week 14 latest intel, buzz questions, news, fantasy tips: What we're hearing",
+          "description": "Could we see retread coaching hires? Is there any concern in Buffalo? Are things back to normal in Pittsburgh? And which QB2s could get QB1 interest in 2027?",
+          "published": "2026-12-09T15:53:55Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "mia",
+      "team_name": "Miami Dolphins",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ne",
+      "team_name": "New England Patriots",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Back with Minnesota, Kirk Cousins hoping 2nd time is the charm as Vikings visit Patriots",
+          "description": "\u2014 Kirk Cousins is about to experience d\u00e9j\u00e0 vu for the second time this season.",
+          "published": "2026-12-09T22:29:36Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyj",
+      "team_name": "New York Jets",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Geno Smith reflects on his cousin, Jeremiah Smith ahead of Heisman ceremony",
+          "description": "The New York Jets quarterback is related to the star Ohio State wide receiver, who will be in the Big Apple this weekend for the Heisman Trophy presentation ceremony.",
+          "published": "2026-12-09T21:32:25Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Ranking nine potential NFL head coach openings: What are the best, worst jobs?",
+          "description": "Could coaching candidates get excited about the Eagles? Cowboys? Texans? Would the Jets be an attractive job? Let's sort out nine possible openings.",
+          "published": "2026-12-09T16:18:04Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why the debate for NY rookies Bailey, Reese is about preference, not production",
+          "description": "The Jets' David Bailey and the Giants' Arvell Reese are the front-runners for Defensive Rookie of the Year honors.",
+          "published": "2026-12-09T11:00:00Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "bal",
+      "team_name": "Baltimore Ravens",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Kyle Hamilton says Ravens need 'animalistic' mindset to close out games",
+          "description": "Kyle Hamilton says Ravens need 'animalistic' mindset to close out games",
+          "published": "2026-12-09T20:57:12Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Ravens, facing blown lead record, need mentality change, Kyle Hamilton says",
+          "description": "The Ravens have lost five games this season after leading by double digits, leading safety Kyle Hamilton to suggest that Baltimore \"disassociate and just become, I don't know, just animalistic of sorts.\"",
+          "published": "2026-12-09T20:08:36Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ],
+        "positive": [
+          "record"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "cin",
+      "team_name": "Cincinnati Bengals",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cle",
+      "team_name": "Cleveland Browns",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Browns' Shedeur Sanders, always confident, says Todd Monken's belief 'helpful'",
+          "description": "Browns QB Shedeur Sanders, always confident, says coach Todd Monken's belief in him is \"definitely helpful.\"",
+          "published": "2026-12-09T20:46:29Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "pit",
+      "team_name": "Pittsburgh Steelers",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "NFL Week 14 latest intel, buzz questions, news, fantasy tips: What we're hearing",
+          "description": "Could we see retread coaching hires? Is there any concern in Buffalo? Are things back to normal in Pittsburgh? And which QB2s could get QB1 interest in 2027?",
+          "published": "2026-12-09T15:53:55Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "hou",
+      "team_name": "Houston Texans",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Texans place RB David Montgomery on injured reserve with foot injury",
+          "description": "The Texans have placed running back David Montgomery on injured reserve, the team announced Wednesday.",
+          "published": "2026-12-09T17:53:28Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Ranking nine potential NFL head coach openings: What are the best, worst jobs?",
+          "description": "Could coaching candidates get excited about the Eagles? Cowboys? Texans? Would the Jets be an attractive job? Let's sort out nine possible openings.",
+          "published": "2026-12-09T16:18:04Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injured",
+          "injury",
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ind",
+      "team_name": "Indianapolis Colts",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "jax",
+      "team_name": "Jacksonville Jaguars",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Africans in NFL - Rome Odunze shines on offense and Boye Mafe on defense in week 13",
+          "description": "Rome Odunze scored two touchdowns in a Chicago Bears win for the second game running in week 13 as they beat the Jacksonville Jaguars 27-9, while Boye Mafe became the league's sack leader for the 2026 season.",
+          "published": "2026-12-09T07:17:03Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ten",
+      "team_name": "Tennessee Titans",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "With Penei Sewell sidelined, Lions put faith in Larry Borom to fill All-Pro void",
+          "description": "After losing Penei Sewell, the Lions are confident veteran Larry Borom can be a capable replacement as the team prepares to face Tennessee on Sunday.",
+          "published": "2026-12-09T23:03:50Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "den",
+      "team_name": "Denver Broncos",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "How youngsters Pat Bryant, Jonah Coleman, RJ Harvey could boost Broncos' offense",
+          "description": "Second-year players Pat Bryant and RJ Harvey and rookie Jonah Coleman will be key in the Broncos' push for the No. 1 seed.",
+          "published": "2026-12-09T11:00:01Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "kc",
+      "team_name": "Kansas City Chiefs",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Kyle Brandt: The Chiefs are the last team you want to see",
+          "description": "Kyle Brandt: The Chiefs are the last team you want to see",
+          "published": "2026-12-09T15:38:13Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lv",
+      "team_name": "Las Vegas Raiders",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Raiders' Brock Bowers (ankle) expected to play vs. Chargers, Klint Kubiak says",
+          "description": "Raiders tight end Brock Bowers is expected to play Sunday against the Chargers despite being a limited participant in practice Wednesday because of an ankle injury.",
+          "published": "2026-12-09T23:54:57Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "limited",
+          "ankle"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lac",
+      "team_name": "Los Angeles Chargers",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Raiders' Brock Bowers (ankle) expected to play vs. Chargers, Klint Kubiak says",
+          "description": "Raiders tight end Brock Bowers is expected to play Sunday against the Chargers despite being a limited participant in practice Wednesday because of an ankle injury.",
+          "published": "2026-12-09T23:54:57Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "limited",
+          "ankle"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "dal",
+      "team_name": "Dallas Cowboys",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Stephen A.: Dak has everything to do with suffering of Cowboys Nation",
+          "description": "Stephen A.: Dak has everything to do with suffering of Cowboys Nation",
+          "published": "2026-12-09T16:44:39Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Jordan Rodgers: Belichick the only way Dak should stay on Cowboys",
+          "description": "Jordan Rodgers: Belichick the only way Dak should stay on Cowboys",
+          "published": "2026-12-09T14:05:20Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Ranking nine potential NFL head coach openings: What are the best, worst jobs?",
+          "description": "Could coaching candidates get excited about the Eagles? Cowboys? Texans? Would the Jets be an attractive job? Let's sort out nine possible openings.",
+          "published": "2026-12-09T16:18:04Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyg",
+      "team_name": "New York Giants",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Giants' Kayvon Thibodeaux goes off after Boomer Esiason's critique",
+          "description": "Kayvon Thibodeaux did not appreciate the criticism levied by former NFL quarterback and current WFAN radio morning show host Boomer Esiason.",
+          "published": "2026-12-10T03:14:28Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why the debate for NY rookies Bailey, Reese is about preference, not production",
+          "description": "The Jets' David Bailey and the Giants' Arvell Reese are the front-runners for Defensive Rookie of the Year honors.",
+          "published": "2026-12-09T11:00:00Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "phi",
+      "team_name": "Philadelphia Eagles",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Sources: Jalen Hurts visits Eagles' facility again, takes part in some meetings",
+          "description": "Jalen Hurts appeared at the Eagles' practice facility Wednesday, sources said, as he continues to recover after an October diagnosis of blood clots in his lungs.",
+          "published": "2026-12-10T01:20:20Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Ranking nine potential NFL head coach openings: What are the best, worst jobs?",
+          "description": "Could coaching candidates get excited about the Eagles? Cowboys? Texans? Would the Jets be an attractive job? Let's sort out nine possible openings.",
+          "published": "2026-12-09T16:18:04Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "wsh",
+      "team_name": "Washington Commanders",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Commanders LT Laremy Tunsil won't return in regular season, says Dan Quinn",
+          "description": "Commanders left tackle Laremy Tunsil, who suffered a torn left triceps back in August, will not return during the regular season, coach Dan Quinn said Wednesday.",
+          "published": "2026-12-09T22:49:47Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Washington Commanders' offensive struggles becoming a concern as playoff hopes fade",
+          "description": "If the Commanders don't find more consistency on offense, it could be one key reason they could miss the postseason.",
+          "published": "2026-12-09T21:34:15Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "chi",
+      "team_name": "Chicago Bears",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 5,
+      "headlines": [
+        {
+          "headline": "Bears coach Johnson says CB Stevenson's release in 'best interest of everybody'",
+          "description": "Bears coach Ben Johnson characterized the release of veteran cornerback Tyrique Stevenson as mutually beneficial for the player and team.",
+          "published": "2026-12-09T21:51:25Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Tyrique Stevenson waived by Bears",
+          "description": "Tyrique Stevenson waived by Bears",
+          "published": "2026-12-09T13:28:03Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Bears CB Jaylon Johnson finding his groove at perfect time",
+          "description": "With no guaranteed money after this season, it's basically a contract year for Johnson, who's making his case.",
+          "published": "2026-12-09T18:18:47Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Africans in NFL - Rome Odunze shines on offense and Boye Mafe on defense in week 13",
+          "description": "Rome Odunze scored two touchdowns in a Chicago Bears win for the second game running in week 13 as they beat the Jacksonville Jaguars 27-9, while Boye Mafe became the league's sack leader for the 2026 season.",
+          "published": "2026-12-09T07:17:03Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Cockcroft loves the Bears defense for fantasy managers in Week 14",
+          "description": "Cockcroft loves the Bears defense for fantasy managers in Week 14",
+          "published": "2026-12-09T13:13:31Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "hunger": [
+          "contract year"
+        ],
+        "injury": [
+          "back"
+        ],
+        "trade": [
+          "waived"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": true,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "det",
+      "team_name": "Detroit Lions",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "With Penei Sewell sidelined, Lions put faith in Larry Borom to fill All-Pro void",
+          "description": "After losing Penei Sewell, the Lions are confident veteran Larry Borom can be a capable replacement as the team prepares to face Tennessee on Sunday.",
+          "published": "2026-12-09T23:03:50Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Falcons put QB Michael Penix (shoulder) on IR, possibly ending his season",
+          "description": "Falcons quarterback Michael Penix Jr. was placed on injured reserve Wednesday because of the shoulder injury he suffered in Sunday's loss to the Lions.",
+          "published": "2026-12-09T18:12:05Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injured",
+          "injury",
+          "shoulder",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "gb",
+      "team_name": "Green Bay Packers",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "min",
+      "team_name": "Minnesota Vikings",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Back with Minnesota, Kirk Cousins hoping 2nd time is the charm as Vikings visit Patriots",
+          "description": "\u2014 Kirk Cousins is about to experience d\u00e9j\u00e0 vu for the second time this season.",
+          "published": "2026-12-09T22:29:36Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender",
+          "description": "Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender",
+          "published": "2026-12-09T13:40:19Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "atl",
+      "team_name": "Atlanta Falcons",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Falcons put QB Michael Penix (shoulder) on IR, possibly ending his season",
+          "description": "Falcons quarterback Michael Penix Jr. was placed on injured reserve Wednesday because of the shoulder injury he suffered in Sunday's loss to the Lions.",
+          "published": "2026-12-09T18:12:05Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injured",
+          "injury",
+          "shoulder",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "car",
+      "team_name": "Carolina Panthers",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "no",
+      "team_name": "New Orleans Saints",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Saints' Kellen Moore backs Jalen Kitna after workout, cites growth since arrest",
+          "description": "Saints coach Kellen Moore addressed Jalen Kitna's past after he was among 15 players who worked out for the team, saying the former Florida and UAB quarterback has grown from his 2022 arrest.",
+          "published": "2026-12-10T02:43:19Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "distraction": [
+          "arrest"
+        ],
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": true,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "tb",
+      "team_name": "Tampa Bay Buccaneers",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ari",
+      "team_name": "Arizona Cardinals",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Carson Beck or Kedon Slovis? Cardinals' QB saga continues",
+          "description": "Having to utilize 5 QBs has created chaos for Arizona, so what should coach Mike LaFleur do?",
+          "published": "2026-12-09T13:56:16Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lar",
+      "team_name": "Los Angeles Rams",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sf",
+      "team_name": "San Francisco 49ers",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Kittle to McAfee: 49ers have a lot of real guys who just love to play football",
+          "description": "Kittle to McAfee: 49ers have a lot of real guys who just love to play football",
+          "published": "2026-12-09T18:01:45Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sea",
+      "team_name": "Seattle Seahawks",
+      "scanned_at": "2026-12-10 04:57:20 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Joe Mixon, signed to Seahawks' practice squad, wants to show 'I've still got it'",
+          "description": "Veteran running back Joe Mixon, signed to the Seahawks' practice squad Wednesday, said not being able to play for almost two years because of a foot injury was \"the toughest thing I've ever been through.\"",
+          "published": "2026-12-10T04:26:47Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Source: Seahawks adding Joe Mixon to practice squad to bolster backfield depth",
+          "description": "With Jadarian Price out for the season, the Seahawks moved to reinforce their running back depth by signing veteran Joe Mixon to their practice squad, a source told ESPN on Tuesday.",
+          "published": "2026-12-09T11:35:21Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out",
+          "back"
+        ],
+        "positive": [
+          "signed"
+        ],
+        "trade": [
+          "signed"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": true
       }
     }
   ]
