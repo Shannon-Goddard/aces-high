@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 04:57:20 UTC",
+  "last_updated": "2026-12-11 07:01:16 UTC",
   "news": [
     {
       "team_slug": "buf",
@@ -23140,6 +23140,1127 @@
         "coach": false,
         "hunger": false,
         "positive": true
+      }
+    },
+    {
+      "team_slug": "buf",
+      "team_name": "Buffalo Bills",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Josh Allen returns to Lambeau Field for the first time since his rookie year as Bills visit Packers",
+          "description": "\u2014 Buffalo Bills quarterback Josh Allen\u2019s first game at Lambeau Field since his rookie season eight years ago gives him a chance to break out of his recent funk and hinder the Green Bay Packers\u2019 playoff drive.",
+          "published": "2026-12-10T20:01:33Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "mia",
+      "team_name": "Miami Dolphins",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Sources: Tyrique Stevenson signing with Dolphins after being released by Bears",
+          "description": "Cornerback Tyrique Stevenson Sr. is signing with the Dolphins, sources told ESPN on Thursday.",
+          "published": "2026-12-11T00:06:02Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Chicago looks to extend win streak Sunday in Miami, and the Bears might bring some fans with them",
+          "description": "\u2014 Being a Miami Dolphins fan is generational. They show up in the good years, they show up in the not-so-good years, and they do it even though many of them weren't even around the last time the team won a Super Bowl or even won a playoff game.",
+          "published": "2026-12-10T15:50:33Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ],
+        "trade": [
+          "released"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ne",
+      "team_name": "New England Patriots",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 6,
+      "headlines": [
+        {
+          "headline": "Vikings overcome Cousins' 3 turnovers to squeak past Patriots",
+          "description": "The Vikings were riding a streak of nine consecutive losses on the road on Thursday night and appeared to be in danger of another one.",
+          "published": "2026-12-11T06:48:29Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Minnesota Vikings vs. New England Patriots: Game Highlights",
+          "description": "Minnesota Vikings vs. New England Patriots: Game Highlights",
+          "published": "2026-12-11T06:58:32Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Patriots' offense sputters in 10-9 loss to Vikings",
+          "description": "\u2014 Having connected from 60 yards early in the fourth, Patriots kicker Andy Borregales was ready to be called upon had New England\u2019s offense managed to cross midfield on the final drive of Thursday\u2019s ",
+          "published": "2026-12-11T06:10:32Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Week 14 TNF Vikings at Patriots: Highlights, key plays",
+          "description": "Check out the biggest touchdowns and highlights from the Vikings versus Patriots at Gillette Stadium.",
+          "published": "2026-12-11T05:00:07Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Vikings prevail over Patriots in tight defensive battle",
+          "description": "There wasn't much in the way of offense Thursday night, but Minnesota got just enough to win.",
+          "published": "2026-12-11T04:56:26Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 14 arrivals: Patriots WR Mack Hollins pays homage to Patriots legend",
+          "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 14.",
+          "published": "2026-12-11T00:23:45Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ],
+        "trade": [
+          "cut"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyj",
+      "team_name": "New York Jets",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Broncos have won 7 of past 8 games and face a refreshed Jets team that has a 2-game winning streak",
+          "description": "\u2014 Bo Nix and the Denver Broncos got back on track last week in ",
+          "published": "2026-12-10T21:36:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Daniel Dopp: Jets' RB room 'absolutely awful' since Breece Hall has come back",
+          "description": "Daniel Dopp: Jets' RB room 'absolutely awful' since Breece Hall has come back",
+          "published": "2026-12-10T18:54:41Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "bal",
+      "team_name": "Baltimore Ravens",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "The Ravens will try to shake their home woes against Bucky Irving and the Tampa Bay running game",
+          "description": "After seven consecutive losses, the Baltimore Ravens will try to find some way to stay motivated toward the end of a season that fell apart in miserable fashion.",
+          "published": "2026-12-11T00:39:33Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "hunger": [
+          "motivated"
+        ],
+        "trade": [
+          "cut"
+        ]
+      },
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": true,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cin",
+      "team_name": "Cincinnati Bengals",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Mahomes and Burrow could take a back seat as the Chiefs-Bengals matchup turns gritty",
+          "description": "\u2014 Patrick Mahomes and Joe Burrow are usually the focus any time the Kansas City Chiefs face the Cincinnati Bengals. But Sunday's matchup might come down to the defenses and the run games.",
+          "published": "2026-12-11T05:25:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "With hamstring 'great,' Bengals' Tee Higgins expecting to return vs. Chiefs",
+          "description": "The Bengals likely will have star receiver Tee Higgins for Sunday's showdown against the Chiefs.",
+          "published": "2026-12-10T23:27:45Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why Stephen A. still trusts the Bengals to win AFC North",
+          "description": "Why Stephen A. still trusts the Bengals to win AFC North",
+          "published": "2026-12-10T15:59:00Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "hamstring",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cle",
+      "team_name": "Cleveland Browns",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Stefanski returns with Falcons to face Browns and Sanders for first time with familiar QB issues",
+          "description": "\u2014 Kevin Stefanski spent most of his six seasons with Cleveland desperate for a franchise quarterback to lead his team.",
+          "published": "2026-12-10T19:34:34Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "pit",
+      "team_name": "Pittsburgh Steelers",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Jaguars looking for another bounce-back game at home against the surging Steelers on Monday night",
+          "description": "\u2014 The Jacksonville Jaguars seemingly have the ideal setup for another bounce-back performance: playing at home and facing the ",
+          "published": "2026-12-11T00:22:34Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ],
+        "trade": [
+          "deal"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "hou",
+      "team_name": "Houston Texans",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Washington still looking to find offensive identity as Texans and Commanders cling to playoff hopes",
+          "description": "\u2014 With five games left in the season, the Washington Commanders and Houston Texans are both clinging to playoff hopes by a thread that's thinning each week.",
+          "published": "2026-12-10T23:48:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Commanders QB Jayden Daniels says ankle 'feels good,' he'll have no limitations",
+          "description": "Commanders quarterback Jayden Daniels said he will have no limitations when returning to the field Sunday against the Texans.",
+          "published": "2026-12-10T21:50:26Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "ankle",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ind",
+      "team_name": "Indianapolis Colts",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Former Eagles coordinator Shane Steichen returns to Philly with Colts ready to take down Sirianni",
+          "description": "\u2014 Indianapolis and Philadelphia's seasons are lost.",
+          "published": "2026-12-10T22:12:33Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "jax",
+      "team_name": "Jacksonville Jaguars",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Jaguars looking for another bounce-back game at home against the surging Steelers on Monday night",
+          "description": "\u2014 The Jacksonville Jaguars seemingly have the ideal setup for another bounce-back performance: playing at home and facing the ",
+          "published": "2026-12-11T00:22:34Z",
+          "source": "espn"
+        },
+        {
+          "headline": "New Jaguars RB J.K. Dobbins tries to set record straight on Broncos suspension",
+          "description": "J.K. Dobbins was adamant his one-game suspension in Denver wasn't due to anything that should have been termed conduct detrimental to the team.",
+          "published": "2026-12-10T22:38:23Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "distraction": [
+          "suspension"
+        ],
+        "injury": [
+          "back"
+        ],
+        "positive": [
+          "record"
+        ],
+        "trade": [
+          "deal"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": true,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "ten",
+      "team_name": "Tennessee Titans",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Lions riding streak they last accomplished in the 1930s as they prepare to face struggling Titans",
+          "description": "\u2014 The Detroit Lions have clinched a winning record for the fifth straight year, a feat the franchise had not accomplished since the Portsmouth Spartans started a nine-year run of success in Ohio...",
+          "published": "2026-12-10T20:37:33Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ],
+        "positive": [
+          "record"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "den",
+      "team_name": "Denver Broncos",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Broncos have won 7 of past 8 games and face a refreshed Jets team that has a 2-game winning streak",
+          "description": "\u2014 Bo Nix and the Denver Broncos got back on track last week in ",
+          "published": "2026-12-10T21:36:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "New Jaguars RB J.K. Dobbins tries to set record straight on Broncos suspension",
+          "description": "J.K. Dobbins was adamant his one-game suspension in Denver wasn't due to anything that should have been termed conduct detrimental to the team.",
+          "published": "2026-12-10T22:38:23Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "distraction": [
+          "suspension"
+        ],
+        "injury": [
+          "back"
+        ],
+        "positive": [
+          "record"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": true,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "kc",
+      "team_name": "Kansas City Chiefs",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Mahomes and Burrow could take a back seat as the Chiefs-Bengals matchup turns gritty",
+          "description": "\u2014 Patrick Mahomes and Joe Burrow are usually the focus any time the Kansas City Chiefs face the Cincinnati Bengals. But Sunday's matchup might come down to the defenses and the run games.",
+          "published": "2026-12-11T05:25:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "With hamstring 'great,' Bengals' Tee Higgins expecting to return vs. Chiefs",
+          "description": "The Bengals likely will have star receiver Tee Higgins for Sunday's showdown against the Chiefs.",
+          "published": "2026-12-10T23:27:45Z",
+          "source": "espn"
+        },
+        {
+          "headline": "How Kansas City Chiefs QB Patrick Mahomes became the NFL's toughest to sack",
+          "description": "Mahomes has been pressured on 35% of his dropbacks this season, yet has been sacked a league-low 14 times.",
+          "published": "2026-12-10T20:34:51Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "hamstring",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lv",
+      "team_name": "Las Vegas Raiders",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Raiders cling to playoff hopes as 1-11 Chargers head to Las Vegas",
+          "description": "\u2014 When the 2026 season kicked off, the idea that Sunday's Chargers -- Raiders game would have potential playoff implications would not...",
+          "published": "2026-12-10T23:18:32Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lac",
+      "team_name": "Los Angeles Chargers",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Chargers' Shane Day working with Justin Herbert on footwork, comfortability",
+          "description": "New OC Shane Day said he's letting Justin Herbert experiment with what feels best to him in an effort to recapture the comfort he's shown in the past.",
+          "published": "2026-12-11T01:08:49Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Raiders cling to playoff hopes as 1-11 Chargers head to Las Vegas",
+          "description": "\u2014 When the 2026 season kicked off, the idea that Sunday's Chargers -- Raiders game would have potential playoff implications would not...",
+          "published": "2026-12-10T23:18:32Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "dal",
+      "team_name": "Dallas Cowboys",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyg",
+      "team_name": "New York Giants",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Mike Macdonald faces mentor John Harbaugh for first time as Seahawks host Giants",
+          "description": "\u2014 Mike Macdonald and John Harbaugh will be on opposite sidelines for the first time in their coaching careers on Sunday when the ",
+          "published": "2026-12-10T22:29:34Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
+          "description": "Giants star wide receiver Malik Nabers on Thursday denied mocking or yelling at quarterback J.J. McCarthy on the sideline during Sunday's loss to the 49ers.",
+          "published": "2026-12-11T02:21:56Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "phi",
+      "team_name": "Philadelphia Eagles",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Former Eagles coordinator Shane Steichen returns to Philly with Colts ready to take down Sirianni",
+          "description": "\u2014 Indianapolis and Philadelphia's seasons are lost.",
+          "published": "2026-12-10T22:12:33Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "wsh",
+      "team_name": "Washington Commanders",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Washington still looking to find offensive identity as Texans and Commanders cling to playoff hopes",
+          "description": "\u2014 With five games left in the season, the Washington Commanders and Houston Texans are both clinging to playoff hopes by a thread that's thinning each week.",
+          "published": "2026-12-10T23:48:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Commanders QB Jayden Daniels says ankle 'feels good,' he'll have no limitations",
+          "description": "Commanders quarterback Jayden Daniels said he will have no limitations when returning to the field Sunday against the Texans.",
+          "published": "2026-12-10T21:50:26Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why Bowen expects C.J. Stroud to bounce back vs. the Commanders",
+          "description": "Why Bowen expects C.J. Stroud to bounce back vs. the Commanders",
+          "published": "2026-12-10T19:02:06Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "ankle",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "chi",
+      "team_name": "Chicago Bears",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Sources: Tyrique Stevenson signing with Dolphins after being released by Bears",
+          "description": "Cornerback Tyrique Stevenson Sr. is signing with the Dolphins, sources told ESPN on Thursday.",
+          "published": "2026-12-11T00:06:02Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Chicago looks to extend win streak Sunday in Miami, and the Bears might bring some fans with them",
+          "description": "\u2014 Being a Miami Dolphins fan is generational. They show up in the good years, they show up in the not-so-good years, and they do it even though many of them weren't even around the last time the team won a Super Bowl or even won a playoff game.",
+          "published": "2026-12-10T15:50:33Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ],
+        "trade": [
+          "released"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "det",
+      "team_name": "Detroit Lions",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Lions riding streak they last accomplished in the 1930s as they prepare to face struggling Titans",
+          "description": "\u2014 The Detroit Lions have clinched a winning record for the fifth straight year, a feat the franchise had not accomplished since the Portsmouth Spartans started a nine-year run of success in Ohio...",
+          "published": "2026-12-10T20:37:33Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ],
+        "positive": [
+          "record"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "gb",
+      "team_name": "Green Bay Packers",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
+          "description": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
+          "published": "2026-12-10T23:04:48Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Josh Allen returns to Lambeau Field for the first time since his rookie year as Bills visit Packers",
+          "description": "\u2014 Buffalo Bills quarterback Josh Allen\u2019s first game at Lambeau Field since his rookie season eight years ago gives him a chance to break out of his recent funk and hinder the Green Bay Packers\u2019 playoff drive.",
+          "published": "2026-12-10T20:01:33Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "min",
+      "team_name": "Minnesota Vikings",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 6,
+      "headlines": [
+        {
+          "headline": "Vikings overcome Cousins' 3 turnovers to squeak past Patriots",
+          "description": "The Vikings were riding a streak of nine consecutive losses on the road on Thursday night and appeared to be in danger of another one.",
+          "published": "2026-12-11T06:48:29Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Minnesota Vikings vs. New England Patriots: Game Highlights",
+          "description": "Minnesota Vikings vs. New England Patriots: Game Highlights",
+          "published": "2026-12-11T06:58:32Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Patriots' offense sputters in 10-9 loss to Vikings",
+          "description": "\u2014 Having connected from 60 yards early in the fourth, Patriots kicker Andy Borregales was ready to be called upon had New England\u2019s offense managed to cross midfield on the final drive of Thursday\u2019s ",
+          "published": "2026-12-11T06:10:32Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Week 14 TNF Vikings at Patriots: Highlights, key plays",
+          "description": "Check out the biggest touchdowns and highlights from the Vikings versus Patriots at Gillette Stadium.",
+          "published": "2026-12-11T05:00:07Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Vikings prevail over Patriots in tight defensive battle",
+          "description": "There wasn't much in the way of offense Thursday night, but Minnesota got just enough to win.",
+          "published": "2026-12-11T04:56:26Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Will Compton: Vikings defense will be 'tallest test' for Tommy DeVito",
+          "description": "Will Compton: Vikings defense will be 'tallest test' for Tommy DeVito",
+          "published": "2026-12-10T14:22:52Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ],
+        "trade": [
+          "cut"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "atl",
+      "team_name": "Atlanta Falcons",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Falcons QB Michael Penix says he has Grade 2 AC joint sprain",
+          "description": "Falcons quarterback Michael Penix Jr. said Thursday he has a Grade 2 AC joint sprain in his left, throwing shoulder and still expects to play in Week 18.",
+          "published": "2026-12-10T21:29:20Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Stefanski returns with Falcons to face Browns and Sanders for first time with familiar QB issues",
+          "description": "\u2014 Kevin Stefanski spent most of his six seasons with Cleveland desperate for a franchise quarterback to lead his team.",
+          "published": "2026-12-10T19:34:34Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "sprain",
+          "shoulder",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "car",
+      "team_name": "Carolina Panthers",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Panthers look to get back to run game success in NFC South rematch against Saints",
+          "description": "\u2014 The Carolina Panthers know the formula to winning the NFC South and it's pretty simple: establish the run game.",
+          "published": "2026-12-10T20:36:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "South Carolina star edge rusher Dylan Stewart declaring for NFL draft",
+          "description": "South Carolina star edge rusher Dylan Stewart is declaring for the NFL draft, he told ESPN, a move that brings one of the best defensive players in college football to the next level.",
+          "published": "2026-12-10T18:47:40Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "no",
+      "team_name": "New Orleans Saints",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Panthers look to get back to run game success in NFC South rematch against Saints",
+          "description": "\u2014 The Carolina Panthers know the formula to winning the NFC South and it's pretty simple: establish the run game.",
+          "published": "2026-12-10T20:36:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Kellen Moore backs Jalen Kitna after Saints' workout",
+          "description": "Kellen Moore backs Jalen Kitna after Saints' workout",
+          "published": "2026-12-10T14:08:03Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "tb",
+      "team_name": "Tampa Bay Buccaneers",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "The Ravens will try to shake their home woes against Bucky Irving and the Tampa Bay running game",
+          "description": "After seven consecutive losses, the Baltimore Ravens will try to find some way to stay motivated toward the end of a season that fell apart in miserable fashion.",
+          "published": "2026-12-11T00:39:33Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "hunger": [
+          "motivated"
+        ],
+        "trade": [
+          "cut"
+        ]
+      },
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": true,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ari",
+      "team_name": "Arizona Cardinals",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lar",
+      "team_name": "Los Angeles Rams",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "The 49ers look to clinch the division, while the Rams are fighting to stay in playoff contention",
+          "description": "\u2014 Plenty has changed in the NFC West hierarchy since the San Francisco 49ers opened the season in Australia with a lopsided win over the Los Angeles...",
+          "published": "2026-12-10T21:09:33Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "distraction": [
+          "fight"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": false,
+        "distraction": true,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sf",
+      "team_name": "San Francisco 49ers",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
+          "description": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
+          "published": "2026-12-10T23:04:48Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
+          "description": "Giants star wide receiver Malik Nabers on Thursday denied mocking or yelling at quarterback J.J. McCarthy on the sideline during Sunday's loss to the 49ers.",
+          "published": "2026-12-11T02:21:56Z",
+          "source": "espn"
+        },
+        {
+          "headline": "The 49ers look to clinch the division, while the Rams are fighting to stay in playoff contention",
+          "description": "\u2014 Plenty has changed in the NFC West hierarchy since the San Francisco 49ers opened the season in Australia with a lopsided win over the Los Angeles...",
+          "published": "2026-12-10T21:09:33Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "distraction": [
+          "fight"
+        ],
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": true,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sea",
+      "team_name": "Seattle Seahawks",
+      "scanned_at": "2026-12-11 07:01:16 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Mike Macdonald faces mentor John Harbaugh for first time as Seahawks host Giants",
+          "description": "\u2014 Mike Macdonald and John Harbaugh will be on opposite sidelines for the first time in their coaching careers on Sunday when the ",
+          "published": "2026-12-10T22:29:34Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
       }
     }
   ]
