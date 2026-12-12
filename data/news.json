@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11 07:01:16 UTC",
+  "last_updated": "2026-12-12 06:59:42 UTC",
   "news": [
     {
       "team_slug": "buf",
@@ -24248,6 +24248,984 @@
           "headline": "Mike Macdonald faces mentor John Harbaugh for first time as Seahawks host Giants",
           "description": "\u2014 Mike Macdonald and John Harbaugh will be on opposite sidelines for the first time in their coaching careers on Sunday when the ",
           "published": "2026-12-10T22:29:34Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "buf",
+      "team_name": "Buffalo Bills",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "Bills sack leader Greg Rousseau (knee) out for SNF vs. Packers",
+          "description": "Bills OLB Greg Rousseau has been ruled out for Sunday night's match against the Packers with a knee injury.",
+          "published": "2026-12-11T19:49:00Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why Field Yates expects Josh Jacobs' best game of the season vs. Bills",
+          "description": "Why Field Yates expects Josh Jacobs' best game of the season vs. Bills  ",
+          "published": "2026-12-11T16:54:57Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
+          "published": "2026-12-11T14:05:46Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 14 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+          "description": "Patrick Mahomes vs. Joe Burrow? Rams facing the 49ers? Bills visiting Green Bay? We have picks, predictions and more for 14 remaining NFL games this weekend.",
+          "published": "2026-12-11T15:22:07Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out",
+          "knee"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "mia",
+      "team_name": "Miami Dolphins",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
+          "description": "Bears running back D'Andre Swift is listed as questionable to play against the Dolphins after being a limited participant in practice all week. Nickel cornerback Kyler Gordon will make his return after missing the past three games.",
+          "published": "2026-12-11T20:55:59Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "questionable",
+          "limited",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ne",
+      "team_name": "New England Patriots",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Orlovsky doesn't expect Patriots to make playoffs with 'stagnant' offense",
+          "description": "Orlovsky doesn't expect Patriots to make playoffs with 'stagnant' offense",
+          "published": "2026-12-11T14:09:13Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyj",
+      "team_name": "New York Jets",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "bal",
+      "team_name": "Baltimore Ravens",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Ravens DE Trey Hendrickson (elbow) out vs. Buccaneers",
+          "description": "The Ravens will be without Trey Hendrickson on Sunday against the Bucs as he deals with an elbow injury.",
+          "published": "2026-12-11T20:11:56Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Ravens' Mike Green closes in on record sacks streak -- with a little shaving help",
+          "description": "Once the pass rusher started shaving off his beard, he has become a bright spot in a dismal season in Baltimore.",
+          "published": "2026-12-11T11:00:04Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out"
+        ],
+        "positive": [
+          "record"
+        ],
+        "trade": [
+          "deal"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "cin",
+      "team_name": "Cincinnati Bengals",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Week 14 betting preview: Analysis, best bets, TD predictions for Sunday",
+          "description": "Our experts offer picks for Chiefs-Bengals and 49ers-Rams, and bet on a productive return for Brock Bowers.",
+          "published": "2026-12-11T19:10:24Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cle",
+      "team_name": "Cleveland Browns",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Browns rule out Quinshon Judkins (concussion) vs. Falcons",
+          "description": "Browns leading rusher Quinshon Judkins, who has 522 yards and 4 TDs this season, will not play vs. the Falcons on Sunday as he recovers from a concussion.",
+          "published": "2026-12-11T18:47:11Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "concussion"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "pit",
+      "team_name": "Pittsburgh Steelers",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Steelers vs. Jaguars: Where to watch 'Monday Night Football'",
+          "description": "Here's what to know about the Week 14 matchup.",
+          "published": "2026-12-11T18:57:48Z",
+          "source": "espn"
+        },
+        {
+          "headline": "How a disastrous Sunday all but ended the Texans' playoff hopes",
+          "description": "Houston dug itself into an 0-4 hole and has struggled to get out, with Sunday's loss to the Steelers possibly being the dagger to the season.",
+          "published": "2026-12-11T17:21:01Z",
+          "source": "espn"
+        },
+        {
+          "headline": "New guy on the scene: Who is Steelers' Max Hurleman?",
+          "description": "A utility player in every way -- and potentially the wideout who caught Aaron Rodgers' last TD pass -- the second-year pro is \"thankful to be part of it\" all.",
+          "published": "2026-12-11T18:57:04Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "hou",
+      "team_name": "Houston Texans",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Texans' Blake Fisher using assault accusation as 'learning experience'",
+          "description": "Texans OT Blake Fisher, who has been accused of assault after walking into a group he had argued with, said he's using the situation as a \"learning experience.\"",
+          "published": "2026-12-11T21:18:26Z",
+          "source": "espn"
+        },
+        {
+          "headline": "How a disastrous Sunday all but ended the Texans' playoff hopes",
+          "description": "Houston dug itself into an 0-4 hole and has struggled to get out, with Sunday's loss to the Steelers possibly being the dagger to the season.",
+          "published": "2026-12-11T17:21:01Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ind",
+      "team_name": "Indianapolis Colts",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "jax",
+      "team_name": "Jacksonville Jaguars",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Steelers vs. Jaguars: Where to watch 'Monday Night Football'",
+          "description": "Here's what to know about the Week 14 matchup.",
+          "published": "2026-12-11T18:57:48Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ten",
+      "team_name": "Tennessee Titans",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Dan Campbell confirms plan to play Wagner vs. Titans",
+          "description": "Dan Campbell confirms plan to play Wagner vs. Titans",
+          "published": "2026-12-11T18:00:13Z",
+          "source": "espn"
+        },
+        {
+          "headline": "LB Bobby Wagner joins Lions' active roster, to play vs. Titans",
+          "description": "Veteran linebacker Bobby Wagner has been added to the Lions' active roster and will play in Sunday's game against the Titans.",
+          "published": "2026-12-11T18:00:39Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "den",
+      "team_name": "Denver Broncos",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "kc",
+      "team_name": "Kansas City Chiefs",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Rashee Rice: 'Won't be able to afford' to pay debts from lawsuits",
+          "description": "Chiefs wide receiver Rashee Rice spoke in a hearing about his filing for bankruptcy. He claimed in November that he had more than $3.45 million in debts.",
+          "published": "2026-12-11T21:00:18Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Week 14 betting preview: Analysis, best bets, TD predictions for Sunday",
+          "description": "Our experts offer picks for Chiefs-Bengals and 49ers-Rams, and bet on a productive return for Brock Bowers.",
+          "published": "2026-12-11T19:10:24Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
+          "published": "2026-12-11T14:05:46Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "distraction": [
+          "lawsuit"
+        ],
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": true,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lv",
+      "team_name": "Las Vegas Raiders",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lac",
+      "team_name": "Los Angeles Chargers",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "dal",
+      "team_name": "Dallas Cowboys",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Can the Seahawks' run game hit its stride with Zach Charbonnet?",
+          "description": "With the return of OL Quenton Nelson, Charbonnet had a career performance vs. Dallas. Can the run game success continue for Seattle?",
+          "published": "2026-12-11T23:27:34Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Dallas Cowboys cheerleaders file trademark for Christmas day uniforms",
+          "description": "The Cowboys cheerleaders began wearing the uniforms as early as 2012.",
+          "published": "2026-12-11T21:18:26Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "trade": [
+          "trade"
+        ]
+      },
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyg",
+      "team_name": "New York Giants",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Sources: Jaxson Dart's return highly unlikely this season",
+          "description": "New York Giants quarterback Jaxson Dart's return this season is highly unlikely, multiple sources told ESPN.",
+          "published": "2026-12-11T19:15:59Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "phi",
+      "team_name": "Philadelphia Eagles",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "wsh",
+      "team_name": "Washington Commanders",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "chi",
+      "team_name": "Chicago Bears",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
+          "description": "Bears running back D'Andre Swift is listed as questionable to play against the Dolphins after being a limited participant in practice all week. Nickel cornerback Kyler Gordon will make his return after missing the past three games.",
+          "published": "2026-12-11T20:55:59Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "questionable",
+          "limited",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "det",
+      "team_name": "Detroit Lions",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Lions keeping TE Sam LaPorta with 4-year, $76M extension",
+          "description": "After being unable to reach an agreement through the first part of the 2026 season, the Lions on Friday signed tight end Sam LaPorta to a four-year extension that is worth $76 million.",
+          "published": "2026-12-11T23:45:30Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Lions RB Jahmyr Gibbs (ankle) returns to practice, feels 'really good'",
+          "description": "Lions RB Jahmyr Gibbs, who had not practiced all week due to an ankle injury, says he \"felt really good\" after returning to practice Friday.",
+          "published": "2026-12-11T22:02:48Z",
+          "source": "espn"
+        },
+        {
+          "headline": "LB Bobby Wagner joins Lions' active roster, to play vs. Titans",
+          "description": "Veteran linebacker Bobby Wagner has been added to the Lions' active roster and will play in Sunday's game against the Titans.",
+          "published": "2026-12-11T18:00:39Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "ankle",
+          "back"
+        ],
+        "positive": [
+          "extension",
+          "signed"
+        ],
+        "coach": [
+          "extension"
+        ],
+        "trade": [
+          "signed"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": true,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "gb",
+      "team_name": "Green Bay Packers",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
+          "description": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
+          "published": "2026-12-11T21:34:16Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Bills sack leader Greg Rousseau (knee) out for SNF vs. Packers",
+          "description": "Bills OLB Greg Rousseau has been ruled out for Sunday night's match against the Packers with a knee injury.",
+          "published": "2026-12-11T19:49:00Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 14 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+          "description": "Patrick Mahomes vs. Joe Burrow? Rams facing the 49ers? Bills visiting Green Bay? We have picks, predictions and more for 14 remaining NFL games this weekend.",
+          "published": "2026-12-11T15:22:07Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out",
+          "knee",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "min",
+      "team_name": "Minnesota Vikings",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Why Whitner says Vikings aren't a Super Bowl threat with Kirk Cousins",
+          "description": "Why Whitner says Vikings aren't a Super Bowl threat with Kirk Cousins",
+          "published": "2026-12-11T14:54:01Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Fantasy football buzz: Reason for concern as Vikings do just enough to win?",
+          "description": "Minnesota's offense does just enough to win on Thursday night. Should fantasy managers be concerned?",
+          "published": "2026-12-11T13:32:06Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "atl",
+      "team_name": "Atlanta Falcons",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Browns rule out Quinshon Judkins (concussion) vs. Falcons",
+          "description": "Browns leading rusher Quinshon Judkins, who has 522 yards and 4 TDs this season, will not play vs. the Falcons on Sunday as he recovers from a concussion.",
+          "published": "2026-12-11T18:47:11Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Falcons sign K Jake Moody to 2-year extension",
+          "description": "The Falcons have signed kicker Jake Moody to a two-year extension. Moody joined the team in November.",
+          "published": "2026-12-11T17:15:48Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "concussion"
+        ],
+        "positive": [
+          "extension",
+          "signed"
+        ],
+        "coach": [
+          "extension"
+        ],
+        "trade": [
+          "signed"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": true,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "car",
+      "team_name": "Carolina Panthers",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Mike Clay: Travis Etienne Jr. has to show something vs. Panthers",
+          "description": "Mike Clay: Travis Etienne Jr. has to show something vs. Panthers",
+          "published": "2026-12-11T20:06:34Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "no",
+      "team_name": "New Orleans Saints",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "tb",
+      "team_name": "Tampa Bay Buccaneers",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Ravens DE Trey Hendrickson (elbow) out vs. Buccaneers",
+          "description": "The Ravens will be without Trey Hendrickson on Sunday against the Bucs as he deals with an elbow injury.",
+          "published": "2026-12-11T20:11:56Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out"
+        ],
+        "trade": [
+          "deal"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ari",
+      "team_name": "Arizona Cardinals",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lar",
+      "team_name": "Los Angeles Rams",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Week 14 betting preview: Analysis, best bets, TD predictions for Sunday",
+          "description": "Our experts offer picks for Chiefs-Bengals and 49ers-Rams, and bet on a productive return for Brock Bowers.",
+          "published": "2026-12-11T19:10:24Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 14 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+          "description": "Patrick Mahomes vs. Joe Burrow? Rams facing the 49ers? Bills visiting Green Bay? We have picks, predictions and more for 14 remaining NFL games this weekend.",
+          "published": "2026-12-11T15:22:07Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sf",
+      "team_name": "San Francisco 49ers",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
+          "description": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
+          "published": "2026-12-11T21:34:16Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Week 14 betting preview: Analysis, best bets, TD predictions for Sunday",
+          "description": "Our experts offer picks for Chiefs-Bengals and 49ers-Rams, and bet on a productive return for Brock Bowers.",
+          "published": "2026-12-11T19:10:24Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 14 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+          "description": "Patrick Mahomes vs. Joe Burrow? Rams facing the 49ers? Bills visiting Green Bay? We have picks, predictions and more for 14 remaining NFL games this weekend.",
+          "published": "2026-12-11T15:22:07Z",
+          "source": "espn"
+        },
+        {
+          "headline": "As 49ers pursue NFC's No. 1 seed, what could cause them issues down the stretch?",
+          "description": "The 49ers have lost just one game, but there are concerns on defense, on special teams and at right tackle that could hurt them over the next month.",
+          "published": "2026-12-11T14:15:48Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sea",
+      "team_name": "Seattle Seahawks",
+      "scanned_at": "2026-12-12 06:59:42 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Can the Seahawks' run game hit its stride with Zach Charbonnet?",
+          "description": "With the return of OL Quenton Nelson, Charbonnet had a career performance vs. Dallas. Can the run game success continue for Seattle?",
+          "published": "2026-12-11T23:27:34Z",
           "source": "espn"
         }
       ],

@@ -1,70 +1,65 @@
 {
   "project": "aces-high",
   "version": "1.0",
-  "last_news_scan": "2026-12-11 07:01:16 UTC",
+  "last_news_scan": "2026-12-12 06:59:42 UTC",
   "last_ratings_update": "2026-11-18 03:18:41 UTC",
   "last_prediction": "2026-12-11 09:38 UTC",
   "last_outcome_recorded": "2026-12-07 18:59:22 UTC",
   "season": 2026,
   "week": 15,
   "news_scan_summary": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "teams_scanned": 32,
     "flags": {
       "injury": [
         "buf",
         "mia",
-        "ne",
-        "nyj",
-        "cin",
+        "bal",
         "cle",
         "pit",
         "hou",
         "jax",
         "ten",
-        "den",
         "kc",
         "nyg",
-        "wsh",
         "chi",
         "det",
         "gb",
-        "min",
         "atl",
-        "car",
-        "no",
+        "tb",
         "sf"
       ],
       "distraction": [
-        "jax",
-        "den",
-        "lar",
-        "sf"
+        "kc"
       ],
       "trade": [
-        "mia",
-        "ne",
         "bal",
-        "pit",
-        "jax",
-        "chi",
-        "min",
+        "dal",
+        "det",
+        "atl",
         "tb"
       ],
-      "coach": [],
-      "hunger": [
-        "bal",
-        "tb"
+      "coach": [
+        "det",
+        "atl"
       ],
+      "hunger": [],
       "silence_bonus": [
-        "bal",
+        "ne",
+        "nyj",
+        "cin",
         "ind",
+        "den",
         "lv",
         "lac",
         "dal",
         "phi",
-        "tb",
+        "wsh",
+        "min",
+        "car",
+        "no",
         "ari",
+        "lar",
         "sea"
       ]
     }
