@@ -175,6 +175,13 @@ a:hover { color: var(--text); }
   .prediction-teams .vs { align-self: flex-start; padding-left: 0.25rem; }
   .prediction-footer { flex-wrap: wrap; gap: 0.4rem; }
   .prediction-pick { font-size: 0.95rem; }
+
+  /* Ledger tables */
+  .summary-grid { grid-template-columns: repeat(2, 1fr); }
+  .summary-tile .tile-value { font-size: 1.2rem; }
+  table { font-size: 0.75rem; }
+  th, td { padding: 0.45rem 0.4rem; }
+  .col-hide-mobile { display: none; }
 }
 
 /* ── CARDS ────────────────────────────────────────────────────────────── */

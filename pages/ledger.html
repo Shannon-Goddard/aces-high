@@ -57,10 +57,10 @@
           <th>Pick</th>
           <th>Conf</th>
           <th>Result</th>
-          <th>Score</th>
-          <th class="text-right">Flat P&amp;L</th>
+          <th class="col-hide-mobile">Score</th>
+          <th class="text-right col-hide-mobile">Flat P&amp;L</th>
           <th class="text-right">Wtd P&amp;L</th>
-          <th>Lesson</th>
+          <th class="col-hide-mobile">Lesson</th>
         </tr>
       </thead>
       <tbody id="ledger-body"></tbody>
@@ -78,9 +78,9 @@
             <th>Week</th>
             <th>Matchup</th>
             <th>Pick</th>
-            <th>Spread</th>
+            <th class="col-hide-mobile">Spread</th>
             <th>Conf</th>
-            <th>Edge</th>
+            <th class="col-hide-mobile">Edge</th>
             <th>Status</th>
           </tr>
         </thead>
@@ -119,10 +119,11 @@ function slugFor(name) {
 function teamLogo(slug, size=20) {
   return `<img src="https://a.espncdn.com/i/teamlogos/nfl/500/${slug}.png" style="width:${size}px;height:${size}px;object-fit:contain;vertical-align:middle" onerror="this.style.display='none'">`;
 }
-function pnlCell(v) {
-  if (v === null || v === undefined) return '<td class="text-right text-muted">—</td>';
+function pnlCell(v, hide=false) {
+  const cls2 = hide ? ' col-hide-mobile' : '';
+  if (v === null || v === undefined) return `<td class="text-right text-muted${cls2}">—</td>`;
   const cls = v > 0 ? 'pnl-pos' : v < 0 ? 'pnl-neg' : '';
-  return `<td class="text-right ${cls}">${v >= 0 ? '+' : ''}$${Math.abs(v).toFixed(0)}</td>`;
+  return `<td class="text-right ${cls}${cls2}">${v >= 0 ? '+' : ''}$${Math.abs(v).toFixed(0)}</td>`;
 }
 function resultCell(r) {
   if (!r) return '<td class="text-muted">—</td>';
@@ -228,10 +229,10 @@ async function init() {
         <td>${teamLogo(pickSlug)} <strong>${b.pick_team}</strong></td>
         <td><span class="${b.confidence >= 70 ? 'text-green' : b.confidence >= 50 ? 'text-yellow' : 'text-red'}">${b.confidence}</span></td>
         ${resultCell(result)}
-        <td class="text-muted" style="font-size:0.8rem">${b.actual_score || '—'}</td>
-        ${pnlCell(b.flat_net_pnl)}
+        <td class="text-muted col-hide-mobile" style="font-size:0.8rem">${b.actual_score || '—'}</td>
+        ${pnlCell(b.flat_net_pnl, true)}
         ${pnlCell(b.weighted_net_pnl)}
-        <td class="text-muted" style="font-size:0.78rem;max-width:200px">${b.lesson || '—'}</td>
+        <td class="text-muted col-hide-mobile" style="font-size:0.78rem;max-width:200px">${b.lesson || '—'}</td>
       </tr>`;
     }).join('');
   }
@@ -259,9 +260,9 @@ async function init() {
         <td>${b.week}</td>
         <td>${teamLogo(awaySlug)} ${b.away_team} @ ${teamLogo(homeSlug)} ${b.home_team}</td>
         <td>${teamLogo(pickSlug)} <strong>${b.pick_team}</strong></td>
-        <td class="text-dim">${spread}</td>
+        <td class="text-dim col-hide-mobile">${spread}</td>
         <td><span class="${b.confidence >= 70 ? 'text-green' : b.confidence >= 50 ? 'text-yellow' : 'text-red'}">${b.confidence}</span></td>
-        <td><span class="${b.edge_score >= 0 ? 'text-green' : 'text-red'}">${b.edge_score >= 0 ? '+' : ''}${b.edge_score}</span></td>
+        <td class="col-hide-mobile"><span class="${b.edge_score >= 0 ? 'text-green' : 'text-red'}">${b.edge_score >= 0 ? '+' : ''}${b.edge_score}</span></td>
         <td><span class="badge-bet">OPEN</span></td>
       </tr>`;
     }).join('');
