@@ -1,64 +1,65 @@
 {
   "project": "aces-high",
   "version": "1.0",
-  "last_news_scan": "2026-12-14 04:54:05 UTC",
+  "last_news_scan": "2026-12-15 11:15:52 UTC",
   "last_ratings_update": "2026-11-18 03:18:41 UTC",
   "last_prediction": "2026-12-14 06:00 UTC",
   "last_outcome_recorded": "2026-12-15 01:18:27 UTC",
   "season": 2026,
   "week": 16,
   "news_scan_summary": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "teams_scanned": 32,
     "flags": {
       "injury": [
         "buf",
-        "nyj",
+        "mia",
+        "bal",
         "cin",
+        "pit",
+        "ind",
+        "jax",
+        "ten",
+        "chi",
+        "det",
+        "gb",
+        "min",
+        "car",
+        "lar",
+        "sea"
+      ],
+      "distraction": [
+        "phi"
+      ],
+      "trade": [
+        "ne",
+        "jax",
+        "den",
+        "lac",
+        "min"
+      ],
+      "coach": [
+        "ind",
+        "phi",
+        "min"
+      ],
+      "hunger": [],
+      "silence_bonus": [
+        "ne",
+        "nyj",
         "cle",
         "hou",
-        "ind",
         "den",
         "kc",
         "lv",
         "lac",
-        "nyg",
-        "phi",
-        "wsh",
-        "gb",
-        "car",
-        "sea"
-      ],
-      "distraction": [
-        "sea"
-      ],
-      "trade": [
-        "buf",
-        "nyj",
-        "den",
-        "gb"
-      ],
-      "coach": [],
-      "hunger": [
-        "nyj",
-        "den"
-      ],
-      "silence_bonus": [
-        "mia",
-        "ne",
-        "bal",
-        "pit",
-        "jax",
-        "ten",
         "dal",
-        "chi",
-        "det",
-        "min",
+        "nyg",
+        "wsh",
         "atl",
         "no",
         "tb",
         "ari",
-        "lar",
         "sf"
       ]
     }

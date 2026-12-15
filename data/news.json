@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14 04:54:05 UTC",
+  "last_updated": "2026-12-15 11:15:52 UTC",
   "news": [
     {
       "team_slug": "buf",
@@ -27391,6 +27391,1058 @@
       "flags": {
         "injury": true,
         "distraction": true,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "buf",
+      "team_name": "Buffalo Bills",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Betting buzz: Bills take control of the AFC odds board after Chiefs-Bengals battle",
+          "description": "As the rest of the AFC waits to see how Steelers-Jaguars impacts the playoffs, the Bills solidified their status.",
+          "published": "2026-12-14T18:27:26Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why Stephen A. is worried about Packers after they blew 17-point lead to Bills",
+          "description": "Why Stephen A. is worried about Packers after they blew 17-point lead to Bills",
+          "published": "2026-12-14T15:54:15Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
+          "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
+          "published": "2026-12-14T18:40:01Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "mia",
+      "team_name": "Miami Dolphins",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Source: LB Devin Bush, Bears' second-leading tackler, has torn ACL",
+          "description": "Bears linebacker Devin Bush suffered a season-ending torn ACL in his right knee in Sunday's victory over the Dolphins, a source told ESPN's Adam Schefter.",
+          "published": "2026-12-14T18:48:09Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "knee",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ne",
+      "team_name": "New England Patriots",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Patriots release 6th-year defensive tackle Christian Barmore",
+          "description": "The Patriots released defensive tackle Christian Barmore on Monday and signed practice squad defensive tackle Eric Gregory to their 53-man roster.",
+          "published": "2026-12-15T01:44:38Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "positive": [
+          "signed"
+        ],
+        "trade": [
+          "released",
+          "signed"
+        ]
+      },
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "nyj",
+      "team_name": "New York Jets",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "bal",
+      "team_name": "Baltimore Ravens",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Ravens not ruling QB Lamar Jackson out despite long playoff odds",
+          "description": "The Ravens haven't made a decision on whether to shut down injured quarterback Lamar Jackson for the season despite having bleak playoff odds.",
+          "published": "2026-12-14T23:43:54Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injured",
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cin",
+      "team_name": "Cincinnati Bengals",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "He's not WR1, but Bengals star Tee Higgins is a vital X factor",
+          "description": "Higgins made a catch Sunday that few others can pull off, enhancing his reputation for coming up big in big moments.",
+          "published": "2026-12-15T11:00:02Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Kansas City Chiefs lament penalty disparity in loss to Cincinnati Bengals",
+          "description": "Patrick Mahomes said the Chiefs must show they can be more disciplined, especially if they are in another tight road game.",
+          "published": "2026-12-15T00:40:12Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Panthers rule out top LB Devin Lloyd (groin) for Sunday's game vs. Bengals",
+          "description": "The Panthers will be without top linebacker Devin Lloyd against MVP candidate quarterback Joe Burrow and the Bengals in Week 15.",
+          "published": "2026-12-14T19:36:52Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Betting buzz: Bills take control of the AFC odds board after Chiefs-Bengals battle",
+          "description": "As the rest of the AFC waits to see how Steelers-Jaguars impacts the playoffs, the Bills solidified their status.",
+          "published": "2026-12-14T18:27:26Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ],
+        "positive": [
+          "mvp"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "cle",
+      "team_name": "Cleveland Browns",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "pit",
+      "team_name": "Pittsburgh Steelers",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 7,
+      "headlines": [
+        {
+          "headline": "Jaguars place Trevor Lawrence in concussion protocol after win",
+          "description": "Jaguars QB Trevor Lawrence suffered a concussion in Monday night's win over the Steelers, and he has been placed in the concussion protocol.",
+          "published": "2026-12-15T08:29:58Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Jaguars make easy work of Steelers in the rain on MNF",
+          "description": "Jaguars make easy work of Steelers in the rain on MNF",
+          "published": "2026-12-15T04:18:52Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Jaguars lean on ground game and defense to beat Steelers 27-9 in a steady rain",
+          "description": "\u2014 Between cranes, scaffolding and temporary lights positioned in a tarped-off upper deck, Jacksonville's stadium hardly looked ready for primetime.",
+          "published": "2026-12-15T05:28:34Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Jags dominate Steelers, move to brink of AFC South title",
+          "description": "Jacksonville can clinch the division next week after its defense shut down Pittsburgh.",
+          "published": "2026-12-15T05:55:30Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 14 arrivals: Jalen Ramsey arrives to Steelers-Jaguars in style",
+          "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 14.",
+          "published": "2026-12-14T23:55:38Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Betting buzz: Bills take control of the AFC odds board after Chiefs-Bengals battle",
+          "description": "As the rest of the AFC waits to see how Steelers-Jaguars impacts the playoffs, the Bills solidified their status.",
+          "published": "2026-12-14T18:27:26Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Steelers-Jaguars betting preview: Tips, analysis and our top prop plays",
+          "description": "Seth Walder has two defensive props he likes for Monday night's Steelers-Jaguars game.",
+          "published": "2026-12-14T17:45:30Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "concussion"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "hou",
+      "team_name": "Houston Texans",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ind",
+      "team_name": "Indianapolis Colts",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Sources: Colts CB Sauce Gardner's neck injury to end his season",
+          "description": "Colts cornerback Sauce Gardner's season is over following the neck injury that he suffered on Sunday, sources told NFL Network's Ian Rapoport.",
+          "published": "2026-12-14T23:43:14Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Source: Eagles' Jalyx Hunt has broken hand, putting status in question",
+          "description": "Eagles edge rusher Jalyx Hunt broke his right hand Sunday against the Indianapolis Colts, a source told NFL Network's Ian Rapoport and Mike Garafolo.",
+          "published": "2026-12-14T19:26:41Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Is Sirianni on the hot seat after Eagles loss to Colts?",
+          "description": "Is Sirianni on the hot seat after Eagles loss to Colts?",
+          "published": "2026-12-14T15:11:28Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "back"
+        ],
+        "coach": [
+          "hot seat"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": true,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "jax",
+      "team_name": "Jacksonville Jaguars",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 8,
+      "headlines": [
+        {
+          "headline": "Dobbins says Jaguars debut shows he was 'done dirty' by Broncos",
+          "description": "J.K. Dobbins rushed for 47 yards and a touchdown on nine carries in his first game with Jacksonville after getting waived by Denver earlier this month.",
+          "published": "2026-12-15T07:26:57Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Jaguars place Trevor Lawrence in concussion protocol after win",
+          "description": "Jaguars QB Trevor Lawrence suffered a concussion in Monday night's win over the Steelers, and he has been placed in the concussion protocol.",
+          "published": "2026-12-15T08:29:58Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Jaguars make easy work of Steelers in the rain on MNF",
+          "description": "Jaguars make easy work of Steelers in the rain on MNF",
+          "published": "2026-12-15T04:18:52Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Jaguars lean on ground game and defense to beat Steelers 27-9 in a steady rain",
+          "description": "\u2014 Between cranes, scaffolding and temporary lights positioned in a tarped-off upper deck, Jacksonville's stadium hardly looked ready for primetime.",
+          "published": "2026-12-15T05:28:34Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Jags dominate Steelers, move to brink of AFC South title",
+          "description": "Jacksonville can clinch the division next week after its defense shut down Pittsburgh.",
+          "published": "2026-12-15T05:55:30Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 14 arrivals: Jalen Ramsey arrives to Steelers-Jaguars in style",
+          "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 14.",
+          "published": "2026-12-14T23:55:38Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Betting buzz: Bills take control of the AFC odds board after Chiefs-Bengals battle",
+          "description": "As the rest of the AFC waits to see how Steelers-Jaguars impacts the playoffs, the Bills solidified their status.",
+          "published": "2026-12-14T18:27:26Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Steelers-Jaguars betting preview: Tips, analysis and our top prop plays",
+          "description": "Seth Walder has two defensive props he likes for Monday night's Steelers-Jaguars game.",
+          "published": "2026-12-14T17:45:30Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "concussion"
+        ],
+        "trade": [
+          "waived"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ten",
+      "team_name": "Tennessee Titans",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "NFL suspends Lions safety Chuck Clark one game without pay",
+          "description": "The NFL is suspending Lions safety Chuck Clark for one game without pay for unsportsmanlike conduct during Sunday's victory over the Titans.",
+          "published": "2026-12-14T21:32:21Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Lions right tackle Miller to miss six weeks with knee injury",
+          "description": "Lions rookie right tackle Blake Miller will miss six weeks with a knee injury sustained in Sunday's 31-24 win over Tennessee, coach Dan Campbell said Monday.",
+          "published": "2026-12-14T20:29:21Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out",
+          "knee"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "den",
+      "team_name": "Denver Broncos",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Dobbins says Jaguars debut shows he was 'done dirty' by Broncos",
+          "description": "J.K. Dobbins rushed for 47 yards and a touchdown on nine carries in his first game with Jacksonville after getting waived by Denver earlier this month.",
+          "published": "2026-12-15T07:26:57Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "trade": [
+          "waived"
+        ]
+      },
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "kc",
+      "team_name": "Kansas City Chiefs",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Kansas City Chiefs lament penalty disparity in loss to Cincinnati Bengals",
+          "description": "Patrick Mahomes said the Chiefs must show they can be more disciplined, especially if they are in another tight road game.",
+          "published": "2026-12-15T00:40:12Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Betting buzz: Bills take control of the AFC odds board after Chiefs-Bengals battle",
+          "description": "As the rest of the AFC waits to see how Steelers-Jaguars impacts the playoffs, the Bills solidified their status.",
+          "published": "2026-12-14T18:27:26Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Stephen A.: The AFC doesn't fear the Chiefs as it has in years past",
+          "description": "Stephen A.: The AFC doesn't fear the Chiefs as it has in years past",
+          "published": "2026-12-14T16:05:23Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lv",
+      "team_name": "Las Vegas Raiders",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lac",
+      "team_name": "Los Angeles Chargers",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Chargers release pass rusher Bud Dupree, finally granting his request",
+          "description": "The Chargers released edge rusher Bud Dupree on Monday.",
+          "published": "2026-12-14T22:03:29Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "trade": [
+          "released"
+        ]
+      },
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "dal",
+      "team_name": "Dallas Cowboys",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Is Quinnen Williams having a DPOY season for Cowboys?",
+          "description": "Williams is posting some high-end stats, but the Cowboys have one of the worst defenses in the NFL.",
+          "published": "2026-12-15T11:00:03Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyg",
+      "team_name": "New York Giants",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "phi",
+      "team_name": "Philadelphia Eagles",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Source: Eagles' chief medical officer takes leave amid Hurts investigation",
+          "description": "The Eagles' chief medical officer and head team physician, Dr. Arsh Dhanota, has taken a personal leave from the team, a source confirmed to ESPN.",
+          "published": "2026-12-14T22:47:20Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Source: Eagles' Jalyx Hunt has broken hand, putting status in question",
+          "description": "Eagles edge rusher Jalyx Hunt broke his right hand Sunday against the Indianapolis Colts, a source told NFL Network's Ian Rapoport and Mike Garafolo.",
+          "published": "2026-12-14T19:26:41Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Is Sirianni on the hot seat after Eagles loss to Colts?",
+          "description": "Is Sirianni on the hot seat after Eagles loss to Colts?",
+          "published": "2026-12-14T15:11:28Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "distraction": [
+          "investigation"
+        ],
+        "coach": [
+          "hot seat"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": false,
+        "distraction": true,
+        "trade": false,
+        "coach": true,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "wsh",
+      "team_name": "Washington Commanders",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Commanders encouraged by WR Brandon Aiyuk's progress; he 'on the cusp'",
+          "description": "Commanders coach Dan Quinn said WR Brandon Aiyuk's \"right on the cusp\" of returning but stopped short of saying when he'll be on the active roster.",
+          "published": "2026-12-14T22:59:41Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "chi",
+      "team_name": "Chicago Bears",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "TD of the year? How Luther Burden III thrilled Bears fans",
+          "description": "Bears QB Caleb Williams and Luther Burden may have produced the top TD of 2027. Here's how.",
+          "published": "2026-12-14T21:42:55Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Source: LB Devin Bush, Bears' second-leading tackler, has torn ACL",
+          "description": "Bears linebacker Devin Bush suffered a season-ending torn ACL in his right knee in Sunday's victory over the Dolphins, a source told ESPN's Adam Schefter.",
+          "published": "2026-12-14T18:48:09Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "knee",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "det",
+      "team_name": "Detroit Lions",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "NFL suspends Lions safety Chuck Clark one game without pay",
+          "description": "The NFL is suspending Lions safety Chuck Clark for one game without pay for unsportsmanlike conduct during Sunday's victory over the Titans.",
+          "published": "2026-12-14T21:32:21Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Lions right tackle Miller to miss six weeks with knee injury",
+          "description": "Lions rookie right tackle Blake Miller will miss six weeks with a knee injury sustained in Sunday's 31-24 win over Tennessee, coach Dan Campbell said Monday.",
+          "published": "2026-12-14T20:29:21Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out",
+          "knee"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "gb",
+      "team_name": "Green Bay Packers",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Source: Packers TE Tucker Kraft has torn MCL, likely out rest of season",
+          "description": "Packers tight end Tucker Kraft suffered a torn MCL in his left knee that might require surgery, a source told ESPN.",
+          "published": "2026-12-14T22:17:15Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why Stephen A. is worried about Packers after they blew 17-point lead to Bills",
+          "description": "Why Stephen A. is worried about Packers after they blew 17-point lead to Bills",
+          "published": "2026-12-14T15:54:15Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "surgery",
+          "knee"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "min",
+      "team_name": "Minnesota Vikings",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Vikings LB Blake Cashman acknowledges frustration with contract situation",
+          "description": "Vikings linebacker Blake Cashman said Monday he believes he deserves a contract extension and is \"frustrated\" that he hasn't received one yet, with his deal set to expire after this season.",
+          "published": "2026-12-15T03:40:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
+          "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
+          "published": "2026-12-14T18:40:01Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ],
+        "positive": [
+          "extension"
+        ],
+        "coach": [
+          "extension",
+          "contract extension"
+        ],
+        "trade": [
+          "deal"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": true,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "atl",
+      "team_name": "Atlanta Falcons",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "'Get Up' crew full of praise for Shedeur Sanders after win over Falcons",
+          "description": "'Get Up' crew full of praise for Shedeur Sanders after win over Falcons",
+          "published": "2026-12-14T15:24:04Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "car",
+      "team_name": "Carolina Panthers",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Panthers rule out top LB Devin Lloyd (groin) for Sunday's game vs. Bengals",
+          "description": "The Panthers will be without top linebacker Devin Lloyd against MVP candidate quarterback Joe Burrow and the Bengals in Week 15.",
+          "published": "2026-12-14T19:36:52Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ],
+        "positive": [
+          "mvp"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "no",
+      "team_name": "New Orleans Saints",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "tb",
+      "team_name": "Tampa Bay Buccaneers",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Fantasy football pickups: Take some chances on Tampa Bay's top trio",
+          "description": "Eric Karabell lists the top available players worth adding for the week ahead.",
+          "published": "2026-12-14T17:35:28Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ari",
+      "team_name": "Arizona Cardinals",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lar",
+      "team_name": "Los Angeles Rams",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "NFL Week 14 arrivals: Jalen Ramsey arrives to Steelers-Jaguars in style",
+          "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 14.",
+          "published": "2026-12-14T23:55:38Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Rams RT Warren McClendon Jr. out for season with ruptured triceps",
+          "description": "The Rams' injury woes continued Sunday, with Warren McClendon Jr. expected to miss the rest of the season.",
+          "published": "2026-12-14T23:45:16Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Stephen A. calls out McVay and Rams for disappointing season",
+          "description": "Stephen A. calls out McVay and Rams for disappointing season ",
+          "published": "2026-12-14T16:59:56Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sf",
+      "team_name": "San Francisco 49ers",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sea",
+      "team_name": "Seattle Seahawks",
+      "scanned_at": "2026-12-15 11:15:52 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Seahawks' Ty Okada gets 'really great news' on knee, could return this season",
+          "description": "Seahawks safety Ty Okada has a bone, not ligament, knee injury, coach Mike Macdonald said Monday. Okada will miss some time but could return this season.",
+          "published": "2026-12-14T20:21:52Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "knee"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
         "trade": false,
         "coach": false,
         "hunger": false,
