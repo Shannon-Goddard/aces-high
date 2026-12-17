@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 22:07:03 UTC",
+  "last_updated": "2026-12-17 18:53:03 UTC",
   "news": [
     {
       "team_slug": "buf",
@@ -30036,6 +30036,954 @@
       "team_slug": "sea",
       "team_name": "Seattle Seahawks",
       "scanned_at": "2026-12-16 22:07:03 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "buf",
+      "team_name": "Buffalo Bills",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Stephen A.: Biggest threat to Bills in AFC is the Bengals",
+          "description": "Stephen A.: Biggest threat to Bills in AFC is the Bengals",
+          "published": "2026-12-17T18:21:51Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Matt LaFleur disagrees with Bills player's take that Packers defense quit Sunday",
+          "description": "Packers coach Matt LaFleur does not think his defensive players quit during Sunday's loss to the Bills, as one Buffalo player suggested.",
+          "published": "2026-12-16T19:59:38Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
+          "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
+          "published": "2026-12-16T17:12:25Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "mia",
+      "team_name": "Miami Dolphins",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ne",
+      "team_name": "New England Patriots",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Drake Maye to join Patriots on Kansas City trip in latest step in QB's recovery",
+          "description": "Drake Maye has taken a step forward in his recovery from a fractured right fibula and will join the Patriots on their road trip to face the Chiefs on Monday.",
+          "published": "2026-12-16T21:44:48Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "fracture"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyj",
+      "team_name": "New York Jets",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "bal",
+      "team_name": "Baltimore Ravens",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cin",
+      "team_name": "Cincinnati Bengals",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Stephen A.: Biggest threat to Bills in AFC is the Bengals",
+          "description": "Stephen A.: Biggest threat to Bills in AFC is the Bengals",
+          "published": "2026-12-17T18:21:51Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Panthers to face one of biggest challenges yet: Joe Burrow, Bengals",
+          "description": "Carolina's coverage issues on pass defense could spell trouble against Cincinnati's explosive playmakers.",
+          "published": "2026-12-17T17:53:48Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cle",
+      "team_name": "Cleveland Browns",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
+          "published": "2026-12-16T22:04:08Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Todd Monken doesn't want Cleveland Browns players to be like Patrick Star",
+          "description": "The Cleveland Browns coach made a pointed \"SpongeBob SquarePants\" reference in a news conference Wednesday.",
+          "published": "2026-12-16T20:32:01Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "pit",
+      "team_name": "Pittsburgh Steelers",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "hou",
+      "team_name": "Houston Texans",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Jaguars' Parker Washington to return after 3-game absence",
+          "description": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
+          "published": "2026-12-16T23:10:18Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out",
+          "shoulder"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ind",
+      "team_name": "Indianapolis Colts",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Inside Anthony Richardson's 'terrifying' eye injury",
+          "description": "Just over a year ago, Colts QB Anthony Richardson wasn't sure he'd play again, and now he's looking for his second straight win.",
+          "published": "2026-12-17T14:32:12Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Colts' Gardner placed on IR with fractured vertebra in neck, won't need surgery",
+          "description": "Colts cornerback Sauce Gardner will finish the season on injured reserve after fracturing a vertebra in his neck during the first half of their game at Philadelphia.",
+          "published": "2026-12-16T19:47:15Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injured",
+          "injury",
+          "placed on ir",
+          "surgery",
+          "fracture",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "jax",
+      "team_name": "Jacksonville Jaguars",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Jaguars' Parker Washington to return after 3-game absence",
+          "description": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
+          "published": "2026-12-16T23:10:18Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out",
+          "shoulder"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ten",
+      "team_name": "Tennessee Titans",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Titans rookie Carnell Tate says he heard preseason doubters: 'I kept receipts'",
+          "description": "Carnell Tate acknowledged that he \"took it personally\" when critics doubted his ability earlier this year, adding that he \"kept receipts.\"",
+          "published": "2026-12-17T11:28:24Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "den",
+      "team_name": "Denver Broncos",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Four keys to the Denver Broncos finishing the season strong for the playoff push",
+          "description": "The Broncos control their own destiny for the No. 1 seed, but there's plenty up in the air on that quest. Here are four things to watch over the final month.",
+          "published": "2026-12-17T11:43:38Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "kc",
+      "team_name": "Kansas City Chiefs",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Drake Maye to join Patriots on Kansas City trip in latest step in QB's recovery",
+          "description": "Drake Maye has taken a step forward in his recovery from a fractured right fibula and will join the Patriots on their road trip to face the Chiefs on Monday.",
+          "published": "2026-12-16T21:44:48Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "fracture"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lv",
+      "team_name": "Las Vegas Raiders",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lac",
+      "team_name": "Los Angeles Chargers",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "Week 15 TNF 49ers at Chargers: Highlights, key plays",
+          "description": "We will have all the biggest plays and highlights from the Chargers versus 49ers at SoFi Stadium.",
+          "published": "2026-12-17T18:30:59Z",
+          "source": "espn"
+        },
+        {
+          "headline": "How to bet 49ers-Chargers: Tips, analysis and our top prop plays",
+          "description": "Odds, analysis and recommended plays to help you bet Thursday's 49ers-Chargers game.",
+          "published": "2026-12-17T15:17:15Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Can Shane Day keep Chargers' offense, Justin Herbert rolling against 49ers?",
+          "description": "After the firing of its offensive coordinator, the Los Angeles offense looked impressive in its first game under Shane Day.",
+          "published": "2026-12-17T11:00:01Z",
+          "source": "espn"
+        },
+        {
+          "headline": "49ers chase a first-round bye as the Chargers try to spring a Thursday night spoiler",
+          "description": "\u2014 The San Francisco 49ers own the No. 1 seed in the NFC with a one-game lead over the Chicago Bears, putting ",
+          "published": "2026-12-16T17:25:32Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "dal",
+      "team_name": "Dallas Cowboys",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Why Stephen A. sees Rams as a bigger disappointment than the Cowboys",
+          "description": "Why Stephen A. sees Rams as a bigger disappointment than the Cowboys",
+          "published": "2026-12-16T16:41:03Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyg",
+      "team_name": "New York Giants",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+          "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
+          "published": "2026-12-16T22:04:08Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "phi",
+      "team_name": "Philadelphia Eagles",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Colts' Gardner placed on IR with fractured vertebra in neck, won't need surgery",
+          "description": "Colts cornerback Sauce Gardner will finish the season on injured reserve after fracturing a vertebra in his neck during the first half of their game at Philadelphia.",
+          "published": "2026-12-16T19:47:15Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injured",
+          "placed on ir",
+          "surgery",
+          "fracture",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "wsh",
+      "team_name": "Washington Commanders",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Jaguars' Parker Washington to return after 3-game absence",
+          "description": "Jaguars receiver Parker Washington will make his return from a shoulder injury on Sunday vs. the Texans as Jacksonville looks to potentially win the AFC South.",
+          "published": "2026-12-16T23:10:18Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out",
+          "shoulder"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "chi",
+      "team_name": "Chicago Bears",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "49ers chase a first-round bye as the Chargers try to spring a Thursday night spoiler",
+          "description": "\u2014 The San Francisco 49ers own the No. 1 seed in the NFC with a one-game lead over the Chicago Bears, putting ",
+          "published": "2026-12-16T17:25:32Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "det",
+      "team_name": "Detroit Lions",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Stephen A.: Lions-Vikings is contingent on Jahmyr Gibbs' availability",
+          "description": "Stephen A.: Lions-Vikings is contingent on Jahmyr Gibbs' availability",
+          "published": "2026-12-17T16:13:39Z",
+          "source": "espn"
+        },
+        {
+          "headline": "The Vikings got Kirk Cousins for games like SNF vs. Lions",
+          "description": "Minnesota hopes he generates more success against good teams than he did in his first stint with the team.",
+          "published": "2026-12-17T15:01:26Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Chuck Clark to miss Lions' game vs. Vikings after suspension upheld on appeal",
+          "description": "Lions safety Chuck Clark's one-game suspension for unsportsmanlike conduct has been upheld by hearing officer Ron Rivera, the NFL announced Wednesday.",
+          "published": "2026-12-17T11:47:49Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "distraction": [
+          "suspension"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": false,
+        "distraction": true,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "gb",
+      "team_name": "Green Bay Packers",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Why Packers want Jordan Love to run -- at least a bit more",
+          "description": "Love has been posting great passing numbers but hasn't let loose with his legs -- yet.",
+          "published": "2026-12-17T13:51:01Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why Cockcroft has the Packers as this week\u2019s streaming defense to get",
+          "description": "Why Cockcroft has the Packers as this week\u2019s streaming defense to get",
+          "published": "2026-12-16T21:31:58Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Matt LaFleur disagrees with Bills player's take that Packers defense quit Sunday",
+          "description": "Packers coach Matt LaFleur does not think his defensive players quit during Sunday's loss to the Bills, as one Buffalo player suggested.",
+          "published": "2026-12-16T19:59:38Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "min",
+      "team_name": "Minnesota Vikings",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 5,
+      "headlines": [
+        {
+          "headline": "Stephen A.: Lions-Vikings is contingent on Jahmyr Gibbs' availability",
+          "description": "Stephen A.: Lions-Vikings is contingent on Jahmyr Gibbs' availability",
+          "published": "2026-12-17T16:13:39Z",
+          "source": "espn"
+        },
+        {
+          "headline": "The Vikings got Kirk Cousins for games like SNF vs. Lions",
+          "description": "Minnesota hopes he generates more success against good teams than he did in his first stint with the team.",
+          "published": "2026-12-17T15:01:26Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Vikings WR Justin Jefferson hosts fashion show for local children's hospital",
+          "description": "Justin Jefferson returned to host the fashion show at the children's hospital for the second consecutive year.",
+          "published": "2026-12-16T23:52:50Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Chuck Clark to miss Lions' game vs. Vikings after suspension upheld on appeal",
+          "description": "Lions safety Chuck Clark's one-game suspension for unsportsmanlike conduct has been upheld by hearing officer Ron Rivera, the NFL announced Wednesday.",
+          "published": "2026-12-17T11:47:49Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
+          "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
+          "published": "2026-12-16T17:12:25Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "distraction": [
+          "suspension"
+        ],
+        "trade": [
+          "cut"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": false,
+        "distraction": true,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "atl",
+      "team_name": "Atlanta Falcons",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "car",
+      "team_name": "Carolina Panthers",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Panthers to face one of biggest challenges yet: Joe Burrow, Bengals",
+          "description": "Carolina's coverage issues on pass defense could spell trouble against Cincinnati's explosive playmakers.",
+          "published": "2026-12-17T17:53:48Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "no",
+      "team_name": "New Orleans Saints",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "tb",
+      "team_name": "Tampa Bay Buccaneers",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Buccaneers say Irving excused for 'personal reasons' amid RB's cryptic IG posts",
+          "description": "Buccaneers running back Bucky Irving has been excused from team activities Wednesday \"for personal reasons,\" coach Todd Bowles said.",
+          "published": "2026-12-16T20:23:33Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ari",
+      "team_name": "Arizona Cardinals",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
+          "description": "Kedon Slovis will start at quarterback for the Cardinals for the second game in a row on Sunday.",
+          "published": "2026-12-16T20:46:54Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Cardinals exec suspended for violating gambling policy to be charged",
+          "description": "In a filing Wednesday, federal prosecutors indicated that they intend to charge former Cardinals executive Ryan Gold with a felony.",
+          "published": "2026-12-16T18:22:16Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "distraction": [
+          "suspended"
+        ],
+        "injury": [
+          "back"
+        ],
+        "trade": [
+          "cut"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": true,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lar",
+      "team_name": "Los Angeles Rams",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Why Mike Clay is very worried about Dak vs. the Rams",
+          "description": "Why Mike Clay is very worried about Dak vs. the Rams",
+          "published": "2026-12-17T16:06:35Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why Stephen A. sees Rams as a bigger disappointment than the Cowboys",
+          "description": "Why Stephen A. sees Rams as a bigger disappointment than the Cowboys",
+          "published": "2026-12-16T16:41:03Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sf",
+      "team_name": "San Francisco 49ers",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
+      "headline_count": 5,
+      "headlines": [
+        {
+          "headline": "Week 15 TNF 49ers at Chargers: Highlights, key plays",
+          "description": "We will have all the biggest plays and highlights from the Chargers versus 49ers at SoFi Stadium.",
+          "published": "2026-12-17T18:30:59Z",
+          "source": "espn"
+        },
+        {
+          "headline": "How to bet 49ers-Chargers: Tips, analysis and our top prop plays",
+          "description": "Odds, analysis and recommended plays to help you bet Thursday's 49ers-Chargers game.",
+          "published": "2026-12-17T15:17:15Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Can Shane Day keep Chargers' offense, Justin Herbert rolling against 49ers?",
+          "description": "After the firing of its offensive coordinator, the Los Angeles offense looked impressive in its first game under Shane Day.",
+          "published": "2026-12-17T11:00:01Z",
+          "source": "espn"
+        },
+        {
+          "headline": "What is Kyle Shanahan's impact on 49ers? 10 stories from his 10 years as coach",
+          "description": "In Shanahan's 10th season as the 49ers' head coach, we asked 10 players and staffers to share top moments from the past decade.",
+          "published": "2026-12-17T18:02:37Z",
+          "source": "espn"
+        },
+        {
+          "headline": "49ers chase a first-round bye as the Chargers try to spring a Thursday night spoiler",
+          "description": "\u2014 The San Francisco 49ers own the No. 1 seed in the NFC with a one-game lead over the Chicago Bears, putting ",
+          "published": "2026-12-16T17:25:32Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sea",
+      "team_name": "Seattle Seahawks",
+      "scanned_at": "2026-12-17 18:53:03 UTC",
       "headline_count": 0,
       "headlines": [],
       "keywords_found": {},
