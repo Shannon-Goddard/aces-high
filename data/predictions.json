@@ -7119,6 +7119,1733 @@
           "has_context": false
         }
       }
+    },
+    {
+      "game_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+      "week": 17,
+      "home_team": "Philadelphia Eagles",
+      "away_team": "Houston Texans",
+      "home_slug": "phi",
+      "away_slug": "hou",
+      "game_time": "2026-12-25T01:15:00Z",
+      "spread": 6.5,
+      "total": 41.0,
+      "pick": "Philadelphia Eagles",
+      "pick_type": "underdog",
+      "confidence": 80,
+      "edge_score": 30.0,
+      "home_score": 17.0,
+      "away_score": 0.0,
+      "home_breakdown": {
+        "composite": 17.0,
+        "raw": 29.3,
+        "body": 78.3,
+        "skill": 68.9,
+        "momentum": 50.0,
+        "adjusted_skill": 58.6,
+        "hunger": 50.4,
+        "compat": 55.7,
+        "compat_mult": 1.0114,
+        "role_fit_mult": 1.0179,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": true,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "rain \u2192 passing \u00d70.85"
+        ],
+        "player_count": 99
+      },
+      "away_breakdown": {
+        "composite": 0.0,
+        "raw": 17.5,
+        "body": 77.1,
+        "skill": 60.1,
+        "momentum": 50.0,
+        "adjusted_skill": 51.1,
+        "hunger": 54.6,
+        "compat": 54.7,
+        "compat_mult": 1.0094,
+        "role_fit_mult": 1.0056,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": false,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "rain \u2192 passing \u00d70.85"
+        ],
+        "player_count": 91
+      },
+      "divisional_game": false,
+      "rematch": false,
+      "divisional_notes": [],
+      "snapshot_type": "opening",
+      "line_movement": null,
+      "status": "open",
+      "result": null,
+      "lesson": null,
+      "predicted_at": "2026-12-18 23:30 UTC",
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 0.85,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": true,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": {
+            "temp_f": 63.5,
+            "wind_mph": 12.8,
+            "precip_in": 0.24,
+            "condition": "rain",
+            "wmo_code": 81
+          },
+          "notes": [
+            "rain \u2192 passing \u00d70.85"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0114,
+          "role_fit_mult": 1.0179
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      }
+    },
+    {
+      "game_id": "2828c07018dfafbe96aba205809cc7ac",
+      "week": 17,
+      "home_team": "Chicago Bears",
+      "away_team": "Green Bay Packers",
+      "home_slug": "chi",
+      "away_slug": "gb",
+      "game_time": "2026-12-25T18:00:00Z",
+      "spread": -4.8,
+      "total": 49.0,
+      "pick": "Green Bay Packers",
+      "pick_type": "underdog",
+      "confidence": 20,
+      "edge_score": -29.7,
+      "home_score": 15.2,
+      "away_score": 19.3,
+      "home_breakdown": {
+        "composite": 15.2,
+        "raw": 28.3,
+        "body": 74.8,
+        "skill": 65.2,
+        "momentum": 50.0,
+        "adjusted_skill": 55.4,
+        "hunger": 53.0,
+        "compat": 54.3,
+        "compat_mult": 1.0086,
+        "role_fit_mult": 1.0177,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": true,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "rain \u2192 passing \u00d70.85",
+          "temp 30\u00b0F \u2192 chronic joint flag active"
+        ],
+        "player_count": 90
+      },
+      "away_breakdown": {
+        "composite": 19.3,
+        "raw": 30.6,
+        "body": 85.2,
+        "skill": 66.4,
+        "momentum": 50.0,
+        "adjusted_skill": 56.4,
+        "hunger": 56.1,
+        "compat": 55.9,
+        "compat_mult": 1.0118,
+        "role_fit_mult": 1.0198,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": true,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "rain \u2192 passing \u00d70.85",
+          "temp 30\u00b0F \u2192 chronic joint flag active"
+        ],
+        "player_count": 93
+      },
+      "divisional_game": true,
+      "rematch": false,
+      "divisional_notes": [],
+      "snapshot_type": "opening",
+      "line_movement": null,
+      "status": "open",
+      "result": null,
+      "lesson": null,
+      "predicted_at": "2026-12-18 23:30 UTC",
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 0.85,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": true,
+          "cold_flag": false,
+          "cold_joint_flag": true,
+          "conditions": {
+            "temp_f": 29.7,
+            "wind_mph": 14.1,
+            "precip_in": 0.02,
+            "condition": "rain",
+            "wmo_code": 53
+          },
+          "notes": [
+            "rain \u2192 passing \u00d70.85",
+            "temp 30\u00b0F \u2192 chronic joint flag active"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0086,
+          "role_fit_mult": 1.0177
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      }
+    },
+    {
+      "game_id": "126f27c71e8130ef87de0d137e833d9b",
+      "week": 17,
+      "home_team": "Denver Broncos",
+      "away_team": "Buffalo Bills",
+      "home_slug": "den",
+      "away_slug": "buf",
+      "game_time": "2026-12-25T21:30:00Z",
+      "spread": 2.7,
+      "total": 47.5,
+      "pick": "Buffalo Bills",
+      "pick_type": "favorite",
+      "confidence": 30,
+      "edge_score": -20.0,
+      "home_score": 8.6,
+      "away_score": 17.3,
+      "home_breakdown": {
+        "composite": 8.6,
+        "raw": 24.7,
+        "body": 81.6,
+        "skill": 64.3,
+        "momentum": 50.0,
+        "adjusted_skill": 64.3,
+        "hunger": 58.6,
+        "compat": 54.4,
+        "compat_mult": 1.0088,
+        "role_fit_mult": 1.0142,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 78.5,
+        "joint_penalty": 0.0,
+        "silence_bonus": false,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "temp 38\u00b0F \u2192 chronic joint flag active"
+        ],
+        "player_count": 83
+      },
+      "away_breakdown": {
+        "composite": 17.3,
+        "raw": 29.5,
+        "body": 74.6,
+        "skill": 61.8,
+        "momentum": 50.0,
+        "adjusted_skill": 61.8,
+        "hunger": 55.5,
+        "compat": 54.0,
+        "compat_mult": 1.008,
+        "role_fit_mult": 1.0071,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": true,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "temp 38\u00b0F \u2192 chronic joint flag active"
+        ],
+        "player_count": 96
+      },
+      "divisional_game": false,
+      "rematch": false,
+      "divisional_notes": [],
+      "snapshot_type": "opening",
+      "line_movement": null,
+      "status": "open",
+      "result": null,
+      "lesson": null,
+      "predicted_at": "2026-12-18 23:30 UTC",
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": true,
+          "conditions": {
+            "temp_f": 38.2,
+            "wind_mph": 4.8,
+            "precip_in": 0.0,
+            "condition": "partly_cloudy",
+            "wmo_code": 3
+          },
+          "notes": [
+            "temp 38\u00b0F \u2192 chronic joint flag active"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0088,
+          "role_fit_mult": 1.0142
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      }
+    },
+    {
+      "game_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+      "week": 17,
+      "home_team": "Seattle Seahawks",
+      "away_team": "Los Angeles Rams",
+      "home_slug": "sea",
+      "away_slug": "lar",
+      "game_time": "2026-12-26T01:15:00Z",
+      "spread": -5.2,
+      "total": 40.5,
+      "pick": "Seattle Seahawks",
+      "pick_type": "favorite",
+      "confidence": 79,
+      "edge_score": 29.1,
+      "home_score": 19.1,
+      "away_score": 0.0,
+      "home_breakdown": {
+        "composite": 19.1,
+        "raw": 30.5,
+        "body": 77.0,
+        "skill": 62.0,
+        "momentum": 50.0,
+        "adjusted_skill": 62.0,
+        "hunger": 54.2,
+        "compat": 56.3,
+        "compat_mult": 1.0126,
+        "role_fit_mult": 1.0248,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": true,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "no significant weather impact"
+        ],
+        "player_count": 112
+      },
+      "away_breakdown": {
+        "composite": 0.0,
+        "raw": 19.5,
+        "body": 76.6,
+        "skill": 56.9,
+        "momentum": 50.0,
+        "adjusted_skill": 56.9,
+        "hunger": 62.5,
+        "compat": 53.5,
+        "compat_mult": 1.007,
+        "role_fit_mult": 1.0131,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": false,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "no significant weather impact"
+        ],
+        "player_count": 95
+      },
+      "divisional_game": true,
+      "rematch": false,
+      "divisional_notes": [
+        "divisional game \u2014 favorite edge trimmed \u00d70.97"
+      ],
+      "snapshot_type": "opening",
+      "line_movement": null,
+      "status": "open",
+      "result": null,
+      "lesson": null,
+      "predicted_at": "2026-12-18 23:30 UTC",
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": {
+            "temp_f": 41.3,
+            "wind_mph": 3.8,
+            "precip_in": 0.0,
+            "condition": "partly_cloudy",
+            "wmo_code": 3
+          },
+          "notes": [
+            "no significant weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0126,
+          "role_fit_mult": 1.0248
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      }
+    },
+    {
+      "game_id": "ca8982dccb6c3ae01525800317287f02",
+      "week": 17,
+      "home_team": "Indianapolis Colts",
+      "away_team": "Cincinnati Bengals",
+      "home_slug": "ind",
+      "away_slug": "cin",
+      "game_time": "2026-12-26T21:30:00Z",
+      "spread": 8.0,
+      "total": 51.5,
+      "pick": "Indianapolis Colts",
+      "pick_type": "underdog",
+      "confidence": 76,
+      "edge_score": 26.3,
+      "home_score": 19.2,
+      "away_score": 19.3,
+      "home_breakdown": {
+        "composite": 19.2,
+        "raw": 30.6,
+        "body": 75.9,
+        "skill": 63.9,
+        "momentum": 50.0,
+        "adjusted_skill": 63.9,
+        "hunger": 55.4,
+        "compat": 54.8,
+        "compat_mult": 1.0096,
+        "role_fit_mult": 1.019,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": true,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "dome \u2014 no weather impact"
+        ],
+        "player_count": 95
+      },
+      "away_breakdown": {
+        "composite": 19.3,
+        "raw": 30.6,
+        "body": 78.1,
+        "skill": 62.3,
+        "momentum": 50.0,
+        "adjusted_skill": 62.3,
+        "hunger": 54.8,
+        "compat": 54.3,
+        "compat_mult": 1.0086,
+        "role_fit_mult": 1.024,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": true,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "dome \u2014 no weather impact"
+        ],
+        "player_count": 100
+      },
+      "divisional_game": false,
+      "rematch": false,
+      "divisional_notes": [],
+      "snapshot_type": "opening",
+      "line_movement": null,
+      "status": "open",
+      "result": null,
+      "lesson": null,
+      "predicted_at": "2026-12-18 23:30 UTC",
+      "modifiers_applied": {
+        "weather": {
+          "dome": true,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": null,
+          "notes": [
+            "dome \u2014 no weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0096,
+          "role_fit_mult": 1.019
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      }
+    },
+    {
+      "game_id": "cf5cefa5556bcd0156bd394171ef6c8e",
+      "week": 17,
+      "home_team": "Minnesota Vikings",
+      "away_team": "Washington Commanders",
+      "home_slug": "min",
+      "away_slug": "wsh",
+      "game_time": "2026-12-27T01:00:00Z",
+      "spread": -6.5,
+      "total": 43.0,
+      "pick": "Minnesota Vikings",
+      "pick_type": "favorite",
+      "confidence": 80,
+      "edge_score": 30.0,
+      "home_score": 17.6,
+      "away_score": 0.0,
+      "home_breakdown": {
+        "composite": 17.6,
+        "raw": 29.7,
+        "body": 77.1,
+        "skill": 62.2,
+        "momentum": 50.0,
+        "adjusted_skill": 62.2,
+        "hunger": 51.9,
+        "compat": 53.2,
+        "compat_mult": 1.0064,
+        "role_fit_mult": 1.0106,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": true,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "dome \u2014 no weather impact"
+        ],
+        "player_count": 91
+      },
+      "away_breakdown": {
+        "composite": 0.0,
+        "raw": 19.4,
+        "body": 67.2,
+        "skill": 67.9,
+        "momentum": 50.0,
+        "adjusted_skill": 67.9,
+        "hunger": 54.3,
+        "compat": 53.7,
+        "compat_mult": 1.0074,
+        "role_fit_mult": 1.0068,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": false,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "dome \u2014 no weather impact"
+        ],
+        "player_count": 99
+      },
+      "divisional_game": false,
+      "rematch": false,
+      "divisional_notes": [],
+      "snapshot_type": "opening",
+      "line_movement": null,
+      "status": "open",
+      "result": null,
+      "lesson": null,
+      "predicted_at": "2026-12-18 23:30 UTC",
+      "modifiers_applied": {
+        "weather": {
+          "dome": true,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": null,
+          "notes": [
+            "dome \u2014 no weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0064,
+          "role_fit_mult": 1.0106
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      }
+    },
+    {
+      "game_id": "8fd00347b6d77ce384d83cba814430d7",
+      "week": 17,
+      "home_team": "New Orleans Saints",
+      "away_team": "Arizona Cardinals",
+      "home_slug": "no",
+      "away_slug": "ari",
+      "game_time": "2026-12-27T18:00:00Z",
+      "spread": -3.2,
+      "total": 44.0,
+      "pick": "Arizona Cardinals",
+      "pick_type": "underdog",
+      "confidence": 20,
+      "edge_score": -30.0,
+      "home_score": 0.0,
+      "away_score": 20.6,
+      "home_breakdown": {
+        "composite": 0.0,
+        "raw": 19.2,
+        "body": 72.6,
+        "skill": 62.0,
+        "momentum": 50.0,
+        "adjusted_skill": 62.0,
+        "hunger": 56.5,
+        "compat": 53.3,
+        "compat_mult": 1.0066,
+        "role_fit_mult": 1.0083,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": false,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "dome \u2014 no weather impact"
+        ],
+        "player_count": 104
+      },
+      "away_breakdown": {
+        "composite": 20.6,
+        "raw": 31.3,
+        "body": 80.9,
+        "skill": 63.3,
+        "momentum": 50.0,
+        "adjusted_skill": 63.3,
+        "hunger": 57.7,
+        "compat": 54.0,
+        "compat_mult": 1.008,
+        "role_fit_mult": 1.0161,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": true,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "dome \u2014 no weather impact"
+        ],
+        "player_count": 99
+      },
+      "divisional_game": false,
+      "rematch": false,
+      "divisional_notes": [],
+      "snapshot_type": "opening",
+      "line_movement": null,
+      "status": "open",
+      "result": null,
+      "lesson": null,
+      "predicted_at": "2026-12-18 23:30 UTC",
+      "modifiers_applied": {
+        "weather": {
+          "dome": true,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": null,
+          "notes": [
+            "dome \u2014 no weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0066,
+          "role_fit_mult": 1.0083
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      }
+    },
+    {
+      "game_id": "bd13d00f06ad222b0a1b6ea4d0add763",
+      "week": 17,
+      "home_team": "Atlanta Falcons",
+      "away_team": "Tampa Bay Buccaneers",
+      "home_slug": "atl",
+      "away_slug": "tb",
+      "game_time": "2026-12-27T18:00:00Z",
+      "spread": 3.5,
+      "total": 43.0,
+      "pick": "Atlanta Falcons",
+      "pick_type": "underdog",
+      "confidence": 60,
+      "edge_score": 10.0,
+      "home_score": 0.9,
+      "away_score": 1.4,
+      "home_breakdown": {
+        "composite": 0.9,
+        "raw": 20.5,
+        "body": 76.7,
+        "skill": 64.7,
+        "momentum": 50.0,
+        "adjusted_skill": 64.7,
+        "hunger": 56.1,
+        "compat": 53.1,
+        "compat_mult": 1.0062,
+        "role_fit_mult": 1.0158,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": false,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "dome \u2014 no weather impact"
+        ],
+        "player_count": 107
+      },
+      "away_breakdown": {
+        "composite": 1.4,
+        "raw": 20.7,
+        "body": 76.7,
+        "skill": 65.9,
+        "momentum": 50.0,
+        "adjusted_skill": 65.9,
+        "hunger": 56.6,
+        "compat": 54.2,
+        "compat_mult": 1.0084,
+        "role_fit_mult": 1.0112,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": false,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "dome \u2014 no weather impact"
+        ],
+        "player_count": 105
+      },
+      "divisional_game": true,
+      "rematch": false,
+      "divisional_notes": [],
+      "snapshot_type": "opening",
+      "line_movement": null,
+      "status": "open",
+      "result": null,
+      "lesson": null,
+      "predicted_at": "2026-12-18 23:30 UTC",
+      "modifiers_applied": {
+        "weather": {
+          "dome": true,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": null,
+          "notes": [
+            "dome \u2014 no weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0062,
+          "role_fit_mult": 1.0158
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      }
+    },
+    {
+      "game_id": "0f23afce92c2f0af28973c0a7533763e",
+      "week": 17,
+      "home_team": "Baltimore Ravens",
+      "away_team": "Cleveland Browns",
+      "home_slug": "bal",
+      "away_slug": "cle",
+      "game_time": "2026-12-27T18:00:00Z",
+      "spread": -2.0,
+      "total": 42.5,
+      "pick": "Baltimore Ravens",
+      "pick_type": "favorite",
+      "confidence": 79,
+      "edge_score": 29.1,
+      "home_score": 20.9,
+      "away_score": 0.0,
+      "home_breakdown": {
+        "composite": 20.9,
+        "raw": 31.5,
+        "body": 74.6,
+        "skill": 72.0,
+        "momentum": 50.0,
+        "adjusted_skill": 72.0,
+        "hunger": 50.8,
+        "compat": 56.2,
+        "compat_mult": 1.0124,
+        "role_fit_mult": 1.0144,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": true,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "no significant weather impact"
+        ],
+        "player_count": 89
+      },
+      "away_breakdown": {
+        "composite": 0.0,
+        "raw": 18.2,
+        "body": 75.4,
+        "skill": 55.7,
+        "momentum": 50.0,
+        "adjusted_skill": 55.7,
+        "hunger": 53.0,
+        "compat": 54.5,
+        "compat_mult": 1.009,
+        "role_fit_mult": 1.0151,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": false,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "no significant weather impact"
+        ],
+        "player_count": 112
+      },
+      "divisional_game": true,
+      "rematch": false,
+      "divisional_notes": [
+        "divisional game \u2014 favorite edge trimmed \u00d70.97"
+      ],
+      "snapshot_type": "opening",
+      "line_movement": null,
+      "status": "open",
+      "result": null,
+      "lesson": null,
+      "predicted_at": "2026-12-18 23:30 UTC",
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": {
+            "temp_f": 48.1,
+            "wind_mph": 10.8,
+            "precip_in": 0.0,
+            "condition": "partly_cloudy",
+            "wmo_code": 3
+          },
+          "notes": [
+            "no significant weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0124,
+          "role_fit_mult": 1.0144
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      }
+    },
+    {
+      "game_id": "74cb0e112d069cdbda1671ae85531f43",
+      "week": 17,
+      "home_team": "Pittsburgh Steelers",
+      "away_team": "Carolina Panthers",
+      "home_slug": "pit",
+      "away_slug": "car",
+      "game_time": "2026-12-27T18:00:00Z",
+      "spread": -2.0,
+      "total": 43.0,
+      "pick": "Carolina Panthers",
+      "pick_type": "underdog",
+      "confidence": 20,
+      "edge_score": -30.0,
+      "home_score": 1.1,
+      "away_score": 14.2,
+      "home_breakdown": {
+        "composite": 1.1,
+        "raw": 20.6,
+        "body": 73.7,
+        "skill": 58.2,
+        "momentum": 50.0,
+        "adjusted_skill": 58.2,
+        "hunger": 55.3,
+        "compat": 55.6,
+        "compat_mult": 1.0112,
+        "role_fit_mult": 1.0185,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 88.1,
+        "joint_penalty": 0.0,
+        "silence_bonus": false,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "temp 40\u00b0F \u2192 chronic joint flag active"
+        ],
+        "player_count": 115
+      },
+      "away_breakdown": {
+        "composite": 14.2,
+        "raw": 27.8,
+        "body": 69.1,
+        "skill": 56.1,
+        "momentum": 50.0,
+        "adjusted_skill": 56.1,
+        "hunger": 58.9,
+        "compat": 52.1,
+        "compat_mult": 1.0042,
+        "role_fit_mult": 1.0078,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": true,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "temp 40\u00b0F \u2192 chronic joint flag active"
+        ],
+        "player_count": 111
+      },
+      "divisional_game": false,
+      "rematch": false,
+      "divisional_notes": [],
+      "snapshot_type": "opening",
+      "line_movement": null,
+      "status": "open",
+      "result": null,
+      "lesson": null,
+      "predicted_at": "2026-12-18 23:30 UTC",
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": true,
+          "conditions": {
+            "temp_f": 39.5,
+            "wind_mph": 7.4,
+            "precip_in": 0.0,
+            "condition": "partly_cloudy",
+            "wmo_code": 3
+          },
+          "notes": [
+            "temp 40\u00b0F \u2192 chronic joint flag active"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0112,
+          "role_fit_mult": 1.0185
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      }
+    },
+    {
+      "game_id": "29425f5c68826d615277cf9be2b82e00",
+      "week": 17,
+      "home_team": "Las Vegas Raiders",
+      "away_team": "Tennessee Titans",
+      "home_slug": "lv",
+      "away_slug": "ten",
+      "game_time": "2026-12-27T18:00:00Z",
+      "spread": -2.5,
+      "total": 49.5,
+      "pick": "Las Vegas Raiders",
+      "pick_type": "favorite",
+      "confidence": 58,
+      "edge_score": 7.7,
+      "home_score": 20.6,
+      "away_score": 15.8,
+      "home_breakdown": {
+        "composite": 20.6,
+        "raw": 31.3,
+        "body": 80.6,
+        "skill": 62.3,
+        "momentum": 50.0,
+        "adjusted_skill": 62.3,
+        "hunger": 58.5,
+        "compat": 56.1,
+        "compat_mult": 1.0122,
+        "role_fit_mult": 1.0175,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": true,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "dome \u2014 no weather impact"
+        ],
+        "player_count": 103
+      },
+      "away_breakdown": {
+        "composite": 15.8,
+        "raw": 28.7,
+        "body": 79.1,
+        "skill": 53.6,
+        "momentum": 50.0,
+        "adjusted_skill": 53.6,
+        "hunger": 57.2,
+        "compat": 53.5,
+        "compat_mult": 1.007,
+        "role_fit_mult": 1.0062,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": true,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "dome \u2014 no weather impact"
+        ],
+        "player_count": 101
+      },
+      "divisional_game": false,
+      "rematch": false,
+      "divisional_notes": [],
+      "snapshot_type": "opening",
+      "line_movement": null,
+      "status": "open",
+      "result": null,
+      "lesson": null,
+      "predicted_at": "2026-12-18 23:30 UTC",
+      "modifiers_applied": {
+        "weather": {
+          "dome": true,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": null,
+          "notes": [
+            "dome \u2014 no weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0122,
+          "role_fit_mult": 1.0175
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      }
+    },
+    {
+      "game_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
+      "week": 17,
+      "home_team": "Miami Dolphins",
+      "away_team": "Los Angeles Chargers",
+      "home_slug": "mia",
+      "away_slug": "lac",
+      "game_time": "2026-12-27T18:00:00Z",
+      "spread": 3.5,
+      "total": 42.0,
+      "pick": "Miami Dolphins",
+      "pick_type": "underdog",
+      "confidence": 80,
+      "edge_score": 30.0,
+      "home_score": 18.5,
+      "away_score": 1.3,
+      "home_breakdown": {
+        "composite": 18.5,
+        "raw": 30.2,
+        "body": 74.9,
+        "skill": 63.1,
+        "momentum": 50.0,
+        "adjusted_skill": 63.1,
+        "hunger": 57.2,
+        "compat": 53.5,
+        "compat_mult": 1.007,
+        "role_fit_mult": 1.0133,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": true,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "no significant weather impact"
+        ],
+        "player_count": 107
+      },
+      "away_breakdown": {
+        "composite": 1.3,
+        "raw": 20.7,
+        "body": 76.2,
+        "skill": 66.8,
+        "momentum": 50.0,
+        "adjusted_skill": 66.8,
+        "hunger": 55.6,
+        "compat": 54.8,
+        "compat_mult": 1.0096,
+        "role_fit_mult": 1.0082,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": false,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "no significant weather impact"
+        ],
+        "player_count": 108
+      },
+      "divisional_game": false,
+      "rematch": false,
+      "divisional_notes": [],
+      "snapshot_type": "opening",
+      "line_movement": null,
+      "status": "open",
+      "result": null,
+      "lesson": null,
+      "predicted_at": "2026-12-18 23:30 UTC",
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": {
+            "temp_f": 71.5,
+            "wind_mph": 16.3,
+            "precip_in": 0.0,
+            "condition": "partly_cloudy",
+            "wmo_code": 3
+          },
+          "notes": [
+            "no significant weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.007,
+          "role_fit_mult": 1.0133
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      }
+    },
+    {
+      "game_id": "669a7b568c2a64f9a136dadb0eda1da8",
+      "week": 17,
+      "home_team": "New York Jets",
+      "away_team": "New England Patriots",
+      "home_slug": "nyj",
+      "away_slug": "ne",
+      "game_time": "2026-12-27T18:00:00Z",
+      "spread": -2.5,
+      "total": 41.5,
+      "pick": "New York Jets",
+      "pick_type": "favorite",
+      "confidence": 55,
+      "edge_score": 5.2,
+      "home_score": 19.1,
+      "away_score": 15.0,
+      "home_breakdown": {
+        "composite": 19.1,
+        "raw": 30.5,
+        "body": 74.2,
+        "skill": 66.3,
+        "momentum": 50.0,
+        "adjusted_skill": 66.3,
+        "hunger": 54.4,
+        "compat": 54.4,
+        "compat_mult": 1.0088,
+        "role_fit_mult": 1.0141,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": true,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "no significant weather impact"
+        ],
+        "player_count": 108
+      },
+      "away_breakdown": {
+        "composite": 15.0,
+        "raw": 28.3,
+        "body": 76.1,
+        "skill": 51.6,
+        "momentum": 50.0,
+        "adjusted_skill": 51.6,
+        "hunger": 57.8,
+        "compat": 53.6,
+        "compat_mult": 1.0072,
+        "role_fit_mult": 1.0199,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": true,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "no significant weather impact"
+        ],
+        "player_count": 95
+      },
+      "divisional_game": true,
+      "rematch": false,
+      "divisional_notes": [
+        "divisional game \u2014 favorite edge trimmed \u00d70.97"
+      ],
+      "snapshot_type": "opening",
+      "line_movement": null,
+      "status": "open",
+      "result": null,
+      "lesson": null,
+      "predicted_at": "2026-12-18 23:30 UTC",
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": {
+            "temp_f": 44.8,
+            "wind_mph": 9.0,
+            "precip_in": 0.0,
+            "condition": "partly_cloudy",
+            "wmo_code": 3
+          },
+          "notes": [
+            "no significant weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0088,
+          "role_fit_mult": 1.0141
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      }
+    },
+    {
+      "game_id": "fc7cce3ae7c73cc7151357829e11b6d5",
+      "week": 17,
+      "home_team": "Kansas City Chiefs",
+      "away_team": "San Francisco 49ers",
+      "home_slug": "kc",
+      "away_slug": "sf",
+      "game_time": "2026-12-27T21:25:00Z",
+      "spread": 2.5,
+      "total": 48.5,
+      "pick": "Kansas City Chiefs",
+      "pick_type": "underdog",
+      "confidence": 80,
+      "edge_score": 30.0,
+      "home_score": 21.5,
+      "away_score": 0.0,
+      "home_breakdown": {
+        "composite": 21.5,
+        "raw": 31.8,
+        "body": 76.2,
+        "skill": 68.6,
+        "momentum": 50.0,
+        "adjusted_skill": 68.6,
+        "hunger": 54.2,
+        "compat": 57.8,
+        "compat_mult": 1.0156,
+        "role_fit_mult": 1.0242,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": true,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "no significant weather impact"
+        ],
+        "player_count": 99
+      },
+      "away_breakdown": {
+        "composite": 0.0,
+        "raw": 19.1,
+        "body": 70.4,
+        "skill": 62.4,
+        "momentum": 50.0,
+        "adjusted_skill": 62.4,
+        "hunger": 57.9,
+        "compat": 53.4,
+        "compat_mult": 1.0068,
+        "role_fit_mult": 1.009,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": false,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "no significant weather impact"
+        ],
+        "player_count": 102
+      },
+      "divisional_game": false,
+      "rematch": false,
+      "divisional_notes": [],
+      "snapshot_type": "opening",
+      "line_movement": null,
+      "status": "open",
+      "result": null,
+      "lesson": null,
+      "predicted_at": "2026-12-18 23:30 UTC",
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": {
+            "temp_f": 54.5,
+            "wind_mph": 10.3,
+            "precip_in": 0.0,
+            "condition": "clear",
+            "wmo_code": 0
+          },
+          "notes": [
+            "no significant weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0156,
+          "role_fit_mult": 1.0242
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      }
+    },
+    {
+      "game_id": "b1c4ec04c3398a9efa25492000858384",
+      "week": 17,
+      "home_team": "Dallas Cowboys",
+      "away_team": "Jacksonville Jaguars",
+      "home_slug": "dal",
+      "away_slug": "jax",
+      "game_time": "2026-12-28T01:20:00Z",
+      "spread": 3.5,
+      "total": 55.0,
+      "pick": "Dallas Cowboys",
+      "pick_type": "underdog",
+      "confidence": 62,
+      "edge_score": 11.7,
+      "home_score": 0.0,
+      "away_score": 0.0,
+      "home_breakdown": {
+        "composite": 0.0,
+        "raw": 19.0,
+        "body": 74.4,
+        "skill": 59.1,
+        "momentum": 50.0,
+        "adjusted_skill": 59.1,
+        "hunger": 56.6,
+        "compat": 54.0,
+        "compat_mult": 1.008,
+        "role_fit_mult": 1.0101,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": false,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "dome \u2014 no weather impact"
+        ],
+        "player_count": 99
+      },
+      "away_breakdown": {
+        "composite": 0.0,
+        "raw": 19.7,
+        "body": 80.7,
+        "skill": 60.9,
+        "momentum": 50.0,
+        "adjusted_skill": 60.9,
+        "hunger": 50.7,
+        "compat": 54.0,
+        "compat_mult": 1.008,
+        "role_fit_mult": 1.0101,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": false,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "dome \u2014 no weather impact"
+        ],
+        "player_count": 95
+      },
+      "divisional_game": false,
+      "rematch": false,
+      "divisional_notes": [],
+      "snapshot_type": "opening",
+      "line_movement": null,
+      "status": "open",
+      "result": null,
+      "lesson": null,
+      "predicted_at": "2026-12-18 23:30 UTC",
+      "modifiers_applied": {
+        "weather": {
+          "dome": true,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": null,
+          "notes": [
+            "dome \u2014 no weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.008,
+          "role_fit_mult": 1.0101
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      }
+    },
+    {
+      "game_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+      "week": 17,
+      "home_team": "Detroit Lions",
+      "away_team": "New York Giants",
+      "home_slug": "det",
+      "away_slug": "nyg",
+      "game_time": "2026-12-29T01:15:00Z",
+      "spread": -6.5,
+      "total": 49.5,
+      "pick": "Detroit Lions",
+      "pick_type": "favorite",
+      "confidence": 80,
+      "edge_score": 30.0,
+      "home_score": 20.3,
+      "away_score": 1.5,
+      "home_breakdown": {
+        "composite": 20.3,
+        "raw": 31.2,
+        "body": 77.1,
+        "skill": 67.1,
+        "momentum": 50.0,
+        "adjusted_skill": 67.1,
+        "hunger": 54.1,
+        "compat": 54.4,
+        "compat_mult": 1.0088,
+        "role_fit_mult": 1.017,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": true,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "dome \u2014 no weather impact"
+        ],
+        "player_count": 108
+      },
+      "away_breakdown": {
+        "composite": 1.5,
+        "raw": 20.8,
+        "body": 83.3,
+        "skill": 60.7,
+        "momentum": 50.0,
+        "adjusted_skill": 60.7,
+        "hunger": 56.7,
+        "compat": 54.4,
+        "compat_mult": 1.0088,
+        "role_fit_mult": 1.0166,
+        "cohesion_mult": 1.0,
+        "hc_market_mult": 1.0,
+        "injury_penalty": 100.0,
+        "joint_penalty": 0.0,
+        "silence_bonus": false,
+        "injury_flag": true,
+        "distraction_flag": false,
+        "scheme_transition_active": false,
+        "weather_notes": [
+          "dome \u2014 no weather impact"
+        ],
+        "player_count": 105
+      },
+      "divisional_game": false,
+      "rematch": false,
+      "divisional_notes": [],
+      "snapshot_type": "opening",
+      "line_movement": null,
+      "status": "open",
+      "result": null,
+      "lesson": null,
+      "predicted_at": "2026-12-18 23:30 UTC",
+      "modifiers_applied": {
+        "weather": {
+          "dome": true,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": null,
+          "notes": [
+            "dome \u2014 no weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0088,
+          "role_fit_mult": 1.017
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      }
     }
   ]
 }
