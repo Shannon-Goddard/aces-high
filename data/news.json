@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 18:53:03 UTC",
+  "last_updated": "2026-12-18 18:42:28 UTC",
   "news": [
     {
       "team_slug": "buf",
@@ -30989,6 +30989,1058 @@
       "keywords_found": {},
       "silence_bonus": true,
       "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "buf",
+      "team_name": "Buffalo Bills",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
+          "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
+          "published": "2026-12-18T13:16:46Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+          "description": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, predictions and more for 15 games this weekend.",
+          "published": "2026-12-18T18:38:59Z",
+          "source": "espn"
+        },
+        {
+          "headline": "A look at Week 15's biggest games through the Next Gen lens",
+          "description": "Here's an advanced metrics look at Browns vs. Giants, Bears vs. Bills and Patriots vs. Chiefs.",
+          "published": "2026-12-18T11:00:24Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+          "description": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
+          "published": "2026-12-18T03:52:43Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "mia",
+      "team_name": "Miami Dolphins",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ne",
+      "team_name": "New England Patriots",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "A look at Week 15's biggest games through the Next Gen lens",
+          "description": "Here's an advanced metrics look at Browns vs. Giants, Bears vs. Bills and Patriots vs. Chiefs.",
+          "published": "2026-12-18T11:00:24Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyj",
+      "team_name": "New York Jets",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "bal",
+      "team_name": "Baltimore Ravens",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cin",
+      "team_name": "Cincinnati Bengals",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Week 15 betting preview: Analysis, best bets, TD predictions for Sunday",
+          "description": "Our experts offer picks for Sunday's games, including bets involving a potentially high-scoring Bengals-Panthers matchup.",
+          "published": "2026-12-18T17:30:27Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cle",
+      "team_name": "Cleveland Browns",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+          "description": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, predictions and more for 15 games this weekend.",
+          "published": "2026-12-18T18:38:59Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Is Browns vs. Giants the biggest game at MetLife Stadium in a decade?",
+          "description": "Sunday's Week 15 game is at least playoff-like for New York, so let's look back at the biggest games at MetLife Stadium.",
+          "published": "2026-12-18T13:40:29Z",
+          "source": "espn"
+        },
+        {
+          "headline": "A look at Week 15's biggest games through the Next Gen lens",
+          "description": "Here's an advanced metrics look at Browns vs. Giants, Bears vs. Bills and Patriots vs. Chiefs.",
+          "published": "2026-12-18T11:00:24Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "pit",
+      "team_name": "Pittsburgh Steelers",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "2027 NFL offseason: 10 players who could be surprise cuts, trade candidates",
+          "description": "Is DK Metcalf's time in Pittsburgh running out? Could the 49ers face salary cap decisions on Nick Bosa? Has Courtland Sutton become dispensable in Denver?",
+          "published": "2026-12-18T11:29:04Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Jaguars hope their rushing success continues with Bhayshul Tuten, J.K. Dobbins",
+          "description": "The Jaguars 1-2 punch at running back was on display vs. the Steelers. But can it continue vs. the Texans on Sunday -- and the rest of the way?",
+          "published": "2026-12-18T11:00:22Z",
+          "source": "espn"
+        },
+        {
+          "headline": "If playoff push falters, Steelers need to test young QBs",
+          "description": "While Mason Rudolph might be the answer for now, Pittsburgh's future rests on the evaluation of its other rostered passers.",
+          "published": "2026-12-18T11:00:10Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ],
+        "trade": [
+          "trade",
+          "cut"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "hou",
+      "team_name": "Houston Texans",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot",
+          "description": "Jaguars quarterback Trevor Lawrence will not play against the Texans as he remains in the concussion protocol, coach Liam Coen told reporters.",
+          "published": "2026-12-18T16:30:03Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Jaguars hope their rushing success continues with Bhayshul Tuten, J.K. Dobbins",
+          "description": "The Jaguars 1-2 punch at running back was on display vs. the Steelers. But can it continue vs. the Texans on Sunday -- and the rest of the way?",
+          "published": "2026-12-18T11:00:22Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Texans' run game has struggled to find its footing for a second straight season",
+          "description": "Houston traded for David Montgomery in the offseason to try to elevate its run, but the rushing attack has been worse.",
+          "published": "2026-12-18T11:00:23Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "concussion",
+          "back"
+        ],
+        "trade": [
+          "traded",
+          "trade"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ind",
+      "team_name": "Indianapolis Colts",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "jax",
+      "team_name": "Jacksonville Jaguars",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot",
+          "description": "Jaguars quarterback Trevor Lawrence will not play against the Texans as he remains in the concussion protocol, coach Liam Coen told reporters.",
+          "published": "2026-12-18T16:30:03Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Jaguars hope their rushing success continues with Bhayshul Tuten, J.K. Dobbins",
+          "description": "The Jaguars 1-2 punch at running back was on display vs. the Steelers. But can it continue vs. the Texans on Sunday -- and the rest of the way?",
+          "published": "2026-12-18T11:00:22Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "concussion",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ten",
+      "team_name": "Tennessee Titans",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "den",
+      "team_name": "Denver Broncos",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "2027 NFL offseason: 10 players who could be surprise cuts, trade candidates",
+          "description": "Is DK Metcalf's time in Pittsburgh running out? Could the 49ers face salary cap decisions on Nick Bosa? Has Courtland Sutton become dispensable in Denver?",
+          "published": "2026-12-18T11:29:04Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
+          "description": "\u2014 The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
+          "published": "2026-12-17T23:44:44Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ],
+        "trade": [
+          "trade",
+          "cut"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "kc",
+      "team_name": "Kansas City Chiefs",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "A look at Week 15's biggest games through the Next Gen lens",
+          "description": "Here's an advanced metrics look at Browns vs. Giants, Bears vs. Bills and Patriots vs. Chiefs.",
+          "published": "2026-12-18T11:00:24Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lv",
+      "team_name": "Las Vegas Raiders",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
+          "description": "\u2014 The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
+          "published": "2026-12-17T23:44:44Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lac",
+      "team_name": "Los Angeles Chargers",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 6,
+      "headlines": [
+        {
+          "headline": "Niners lose Mike Evans to new Achilles injury, Deebo Samuel to shoulder issue",
+          "description": "Niners receivers Mike Evans (Achilles) and Deebo Samuel left with injuries in Thursday night's win over the Chargers as the team closes in on the NFC's No. 1 seed.",
+          "published": "2026-12-18T15:17:48Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+          "description": "\u2014 Even two turnovers by MVP favorite Brock Purdy couldn't derail the NFC West champion ",
+          "published": "2026-12-18T05:40:32Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+          "description": "Take a look back at the biggest plays from Thursday night's game between Los Angeles and San Francisco at SoFi Stadium.",
+          "published": "2026-12-18T05:44:31Z",
+          "source": "espn"
+        },
+        {
+          "headline": "MVP leader Brock Purdy, 49ers deliver jolt to Chargers",
+          "description": "San Francisco cruised to its seventh straight victory as the offense continued to roll vs. Chargers on Thursday.",
+          "published": "2026-12-18T05:30:22Z",
+          "source": "espn"
+        },
+        {
+          "headline": "49ers take down Chargers to improve to 13-1",
+          "description": "49ers take down Chargers to improve to 13-1",
+          "published": "2026-12-18T04:24:11Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 15 Arrivals: Brock Purdy keeps it clean ahead of 49ers-Chargers",
+          "description": "Players in the NFL show us their best fits to set the tone during pregame in Week 15.",
+          "published": "2026-12-18T00:42:11Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "hunger": [
+          "prove"
+        ],
+        "injury": [
+          "injury",
+          "shoulder",
+          "back"
+        ],
+        "positive": [
+          "mvp"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": true,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "dal",
+      "team_name": "Dallas Cowboys",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+          "description": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, predictions and more for 15 games this weekend.",
+          "published": "2026-12-18T18:38:59Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Rams, Cowboys both seek a skid-snapping win late in seasons rife with disappointment",
+          "description": "\u2014 Although the Dallas Cowboys and the Los Angeles Rams are still part of the NFC playoff race, they're currently on the outside looking in \u2014 and...",
+          "published": "2026-12-18T00:05:40Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyg",
+      "team_name": "New York Giants",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+          "description": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, predictions and more for 15 games this weekend.",
+          "published": "2026-12-18T18:38:59Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Is Browns vs. Giants the biggest game at MetLife Stadium in a decade?",
+          "description": "Sunday's Week 15 game is at least playoff-like for New York, so let's look back at the biggest games at MetLife Stadium.",
+          "published": "2026-12-18T13:40:29Z",
+          "source": "espn"
+        },
+        {
+          "headline": "A look at Week 15's biggest games through the Next Gen lens",
+          "description": "Here's an advanced metrics look at Browns vs. Giants, Bears vs. Bills and Patriots vs. Chiefs.",
+          "published": "2026-12-18T11:00:24Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "phi",
+      "team_name": "Philadelphia Eagles",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "wsh",
+      "team_name": "Washington Commanders",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Brandon Aiyuk won't make Commanders debut this week",
+          "description": "Wide receiver Brandon Aiyuk won't make his Commanders debut this week, with coach Dan Quinn saying, \"He's just not there yet.\"",
+          "published": "2026-12-18T18:22:44Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Commanders and standout rookie LB Sonny Styles hope to shut down Falcons' running game",
+          "description": "\u2014 As with any player taken with the seventh pick in the NFL draft, the Washington Commanders had high hopes for linebacker Sonny Styles.",
+          "published": "2026-12-18T00:25:33Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "chi",
+      "team_name": "Chicago Bears",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Fantasy football buzz: Counting on 49ers stars? Maybe they need to start losing.",
+          "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
+          "published": "2026-12-18T16:40:06Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+          "description": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, predictions and more for 15 games this weekend.",
+          "published": "2026-12-18T18:38:59Z",
+          "source": "espn"
+        },
+        {
+          "headline": "A look at Week 15's biggest games through the Next Gen lens",
+          "description": "Here's an advanced metrics look at Browns vs. Giants, Bears vs. Bills and Patriots vs. Chiefs.",
+          "published": "2026-12-18T11:00:24Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "det",
+      "team_name": "Detroit Lions",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+          "description": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, predictions and more for 15 games this weekend.",
+          "published": "2026-12-18T18:38:59Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Inside Lions LB Bobby Wagner's pickup games with ex-NBAers Isaiah Thomas and Jamal Crawford",
+          "description": "Wagner's Seattle runs with former NBA stars Isaiah Thomas and Jamal Crawford helped keep him in shape for his opportunity in Detroit.",
+          "published": "2026-12-18T11:00:35Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "gb",
+      "team_name": "Green Bay Packers",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "min",
+      "team_name": "Minnesota Vikings",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
+          "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
+          "published": "2026-12-18T13:16:46Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+          "description": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, predictions and more for 15 games this weekend.",
+          "published": "2026-12-18T18:38:59Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+          "description": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
+          "published": "2026-12-18T03:52:43Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "atl",
+      "team_name": "Atlanta Falcons",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Commanders and standout rookie LB Sonny Styles hope to shut down Falcons' running game",
+          "description": "\u2014 As with any player taken with the seventh pick in the NFL draft, the Washington Commanders had high hopes for linebacker Sonny Styles.",
+          "published": "2026-12-18T00:25:33Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "car",
+      "team_name": "Carolina Panthers",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Week 15 betting preview: Analysis, best bets, TD predictions for Sunday",
+          "description": "Our experts offer picks for Sunday's games, including bets involving a potentially high-scoring Bengals-Panthers matchup.",
+          "published": "2026-12-18T17:30:27Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "no",
+      "team_name": "New Orleans Saints",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Bucs rule RB Bucky Irving out with his 'safety and well-being' a priority",
+          "description": "Tampa Bay running back Bucky Irving has been ruled out for Sunday's game against the Saints, with the Bucs saying his \"safety and well-being\" are a priority.",
+          "published": "2026-12-18T17:13:26Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "tb",
+      "team_name": "Tampa Bay Buccaneers",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Bucs rule RB Bucky Irving out with his 'safety and well-being' a priority",
+          "description": "Tampa Bay running back Bucky Irving has been ruled out for Sunday's game against the Saints, with the Bucs saying his \"safety and well-being\" are a priority.",
+          "published": "2026-12-18T17:13:26Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ari",
+      "team_name": "Arizona Cardinals",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lar",
+      "team_name": "Los Angeles Rams",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+          "description": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, predictions and more for 15 games this weekend.",
+          "published": "2026-12-18T18:38:59Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Rams, Cowboys both seek a skid-snapping win late in seasons rife with disappointment",
+          "description": "\u2014 Although the Dallas Cowboys and the Los Angeles Rams are still part of the NFC playoff race, they're currently on the outside looking in \u2014 and...",
+          "published": "2026-12-18T00:05:40Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sf",
+      "team_name": "San Francisco 49ers",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 9,
+      "headlines": [
+        {
+          "headline": "Are the 49ers the prohibitive favorites in the NFC?",
+          "description": "Are the 49ers the prohibitive favorites in the NFC?  ",
+          "published": "2026-12-18T15:16:54Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Fantasy football buzz: Counting on 49ers stars? Maybe they need to start losing.",
+          "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
+          "published": "2026-12-18T16:40:06Z",
+          "source": "espn"
+        },
+        {
+          "headline": "2027 NFL offseason: 10 players who could be surprise cuts, trade candidates",
+          "description": "Is DK Metcalf's time in Pittsburgh running out? Could the 49ers face salary cap decisions on Nick Bosa? Has Courtland Sutton become dispensable in Denver?",
+          "published": "2026-12-18T11:29:04Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Niners lose Mike Evans to new Achilles injury, Deebo Samuel to shoulder issue",
+          "description": "Niners receivers Mike Evans (Achilles) and Deebo Samuel left with injuries in Thursday night's win over the Chargers as the team closes in on the NFC's No. 1 seed.",
+          "published": "2026-12-18T15:17:48Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+          "description": "\u2014 Even two turnovers by MVP favorite Brock Purdy couldn't derail the NFC West champion ",
+          "published": "2026-12-18T05:40:32Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+          "description": "Take a look back at the biggest plays from Thursday night's game between Los Angeles and San Francisco at SoFi Stadium.",
+          "published": "2026-12-18T05:44:31Z",
+          "source": "espn"
+        },
+        {
+          "headline": "MVP leader Brock Purdy, 49ers deliver jolt to Chargers",
+          "description": "San Francisco cruised to its seventh straight victory as the offense continued to roll vs. Chargers on Thursday.",
+          "published": "2026-12-18T05:30:22Z",
+          "source": "espn"
+        },
+        {
+          "headline": "49ers take down Chargers to improve to 13-1",
+          "description": "49ers take down Chargers to improve to 13-1",
+          "published": "2026-12-18T04:24:11Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 15 Arrivals: Brock Purdy keeps it clean ahead of 49ers-Chargers",
+          "description": "Players in the NFL show us their best fits to set the tone during pregame in Week 15.",
+          "published": "2026-12-18T00:42:11Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "hunger": [
+          "prove"
+        ],
+        "injury": [
+          "injury",
+          "out",
+          "shoulder",
+          "back"
+        ],
+        "positive": [
+          "mvp"
+        ],
+        "trade": [
+          "trade",
+          "cut"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": true,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "sea",
+      "team_name": "Seattle Seahawks",
+      "scanned_at": "2026-12-18 18:42:28 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Is Saquon Barkley a fantasy starter vs. the Seahawks?",
+          "description": "Is Saquon Barkley a fantasy starter vs. the Seahawks? ",
+          "published": "2026-12-18T15:57:18Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Inside Lions LB Bobby Wagner's pickup games with ex-NBAers Isaiah Thomas and Jamal Crawford",
+          "description": "Wagner's Seattle runs with former NBA stars Isaiah Thomas and Jamal Crawford helped keep him in shape for his opportunity in Detroit.",
+          "published": "2026-12-18T11:00:35Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
       "flags": {
         "injury": false,
         "distraction": false,
