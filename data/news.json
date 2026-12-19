@@ -1,3234 +1,6 @@
 {
-  "last_updated": "2026-12-18 18:42:28 UTC",
+  "last_updated": "2026-12-19 18:10:32 UTC",
   "news": [
-    {
-      "team_slug": "buf",
-      "team_name": "Buffalo Bills",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "mia",
-      "team_name": "Miami Dolphins",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "ne",
-      "team_name": "New England Patriots",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "nyj",
-      "team_name": "New York Jets",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "bal",
-      "team_name": "Baltimore Ravens",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "cin",
-      "team_name": "Cincinnati Bengals",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "cle",
-      "team_name": "Cleveland Browns",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "pit",
-      "team_name": "Pittsburgh Steelers",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "hou",
-      "team_name": "Houston Texans",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "ind",
-      "team_name": "Indianapolis Colts",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "jax",
-      "team_name": "Jacksonville Jaguars",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "ten",
-      "team_name": "Tennessee Titans",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "den",
-      "team_name": "Denver Broncos",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "kc",
-      "team_name": "Kansas City Chiefs",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "lv",
-      "team_name": "Las Vegas Raiders",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "lac",
-      "team_name": "Los Angeles Chargers",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "dal",
-      "team_name": "Dallas Cowboys",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "nyg",
-      "team_name": "New York Giants",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "phi",
-      "team_name": "Philadelphia Eagles",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "wsh",
-      "team_name": "Washington Commanders",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "chi",
-      "team_name": "Chicago Bears",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "det",
-      "team_name": "Detroit Lions",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "gb",
-      "team_name": "Green Bay Packers",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "min",
-      "team_name": "Minnesota Vikings",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "atl",
-      "team_name": "Atlanta Falcons",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "car",
-      "team_name": "Carolina Panthers",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "no",
-      "team_name": "New Orleans Saints",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "tb",
-      "team_name": "Tampa Bay Buccaneers",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "ari",
-      "team_name": "Arizona Cardinals",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "lar",
-      "team_name": "Los Angeles Rams",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "sf",
-      "team_name": "San Francisco 49ers",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "sea",
-      "team_name": "Seattle Seahawks",
-      "scanned_at": "2026-11-18 03:12:59 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "buf",
-      "team_name": "Buffalo Bills",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "mia",
-      "team_name": "Miami Dolphins",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "ne",
-      "team_name": "New England Patriots",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "nyj",
-      "team_name": "New York Jets",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "bal",
-      "team_name": "Baltimore Ravens",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "cin",
-      "team_name": "Cincinnati Bengals",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "cle",
-      "team_name": "Cleveland Browns",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "pit",
-      "team_name": "Pittsburgh Steelers",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "hou",
-      "team_name": "Houston Texans",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "ind",
-      "team_name": "Indianapolis Colts",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "jax",
-      "team_name": "Jacksonville Jaguars",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "ten",
-      "team_name": "Tennessee Titans",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "den",
-      "team_name": "Denver Broncos",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "kc",
-      "team_name": "Kansas City Chiefs",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "lv",
-      "team_name": "Las Vegas Raiders",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "lac",
-      "team_name": "Los Angeles Chargers",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "dal",
-      "team_name": "Dallas Cowboys",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "nyg",
-      "team_name": "New York Giants",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "phi",
-      "team_name": "Philadelphia Eagles",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "wsh",
-      "team_name": "Washington Commanders",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "chi",
-      "team_name": "Chicago Bears",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "det",
-      "team_name": "Detroit Lions",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "gb",
-      "team_name": "Green Bay Packers",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "min",
-      "team_name": "Minnesota Vikings",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "atl",
-      "team_name": "Atlanta Falcons",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "car",
-      "team_name": "Carolina Panthers",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "no",
-      "team_name": "New Orleans Saints",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "tb",
-      "team_name": "Tampa Bay Buccaneers",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "ari",
-      "team_name": "Arizona Cardinals",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "lar",
-      "team_name": "Los Angeles Rams",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "sf",
-      "team_name": "San Francisco 49ers",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "sea",
-      "team_name": "Seattle Seahawks",
-      "scanned_at": "2026-11-18 03:52:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "buf",
-      "team_name": "Buffalo Bills",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Bills, 49ers tied atop Super Bowl odds board, Vikings make a big jump",
-          "description": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
-          "published": "Tue, 17 Nov 2026 13:13:05 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "mia",
-      "team_name": "Miami Dolphins",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 2,
-      "headlines": [
-        {
-          "headline": "Source: Jordan Phillips latest Dolphins DT to suffer season-ending injury",
-          "description": "Dolphins DT Jordan Phillips will miss the rest of the season with torn biceps, a source confirmed to ESPN.",
-          "published": "2026-11-17T22:30:15Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Miami Dolphins backup QB Kyle McCord showed poise in debut vs. Indianapolis Colts",
-          "description": "Miami coach Jeff Hafley praised McCord's poise and the trust he showed in receivers Malik Washington and Caleb Douglas.",
-          "published": "2026-11-17T16:48:42Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "injury",
-          "back"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "ne",
-      "team_name": "New England Patriots",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 2,
-      "headlines": [
-        {
-          "headline": "Concerns for four NFL teams on the playoff bubble: Barnwell on the Cowboys, Patriots, Raiders, Texans",
-          "description": "The Cowboys' defense got lit up, the Patriots lost Drake Maye, the Raiders are adjusting to Fernando Mendoza, and the Texans can't find support for C.J. Stroud.",
-          "published": "Tue, 17 Nov 2026 19:02:57 EST",
-          "source": "espn_rss"
-        },
-        {
-          "headline": "Let's overreact: Cousins changes NFC North? Hardware for Mahomes, Shanahan?",
-          "description": "Will Kirk Cousins be the difference in the NFC North? The Browns are going to the playoffs ... but not the Patriots? Patrick Mahomes for MVP and Kyle Shanahan for COY?",
-          "published": "Tue, 17 Nov 2026 19:02:58 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "positive": [
-          "mvp"
-        ]
-      },
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": true
-      }
-    },
-    {
-      "team_slug": "nyj",
-      "team_name": "New York Jets",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Why Cockcroft likes the Jets D/ST for Week 11",
-          "description": "Why Cockcroft likes the Jets D/ST for Week 11",
-          "published": "2026-11-17T22:29:16Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "bal",
-      "team_name": "Baltimore Ravens",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 3,
-      "headlines": [
-        {
-          "headline": "Minter: Ravens working to jump-start running game, but 'talk is cheap'",
-          "description": "Baltimore Ravens coach Jesse Minter had some strong words when addressing the team's identity on Monday.",
-          "published": "2026-11-18T03:50:18Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Minter: Ravens working to jump-start running game, but 'talk is cheap'",
-          "description": "Baltimore Ravens coach Jesse Minter had some strong words when addressing the team's identity on Monday.",
-          "published": "Tue, 17 Nov 2026 22:47:01 EST",
-          "source": "espn_rss"
-        },
-        {
-          "headline": "Fantasy buzz: Henry has confusing night, Hampton breaks through",
-          "description": "Week 10 closes with Chargers winning their first game as Baltimore's offense adjusts to new QB.",
-          "published": "Tue, 17 Nov 2026 13:41:14 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "cin",
-      "team_name": "Cincinnati Bengals",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Two games, 14 hours, 242 plays: Inside four NFL referees' unprecedented same-day doubleheader",
-          "description": "An inside look at the 14-hour day of four referees who worked an afternoon game in Indianapolis and the Sunday night game in Cincinnati.",
-          "published": "Mon, 16 Nov 2026 13:12:44 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "cle",
-      "team_name": "Cleveland Browns",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 3,
-      "headlines": [
-        {
-          "headline": "NFL flexes Raiders-Browns to replace Pats-Chargers in SNF slot for Week 12",
-          "description": "The NFL has flexed the Raiders-Browns Week 12 game into NBC's \"Sunday Night Football\" slot.",
-          "published": "2026-11-17T19:51:53Z",
-          "source": "espn"
-        },
-        {
-          "headline": "NFL flexes Raiders-Browns to replace Pats-Chargers in SNF slot for Week 12",
-          "description": "The NFL has flexed the Raiders-Browns Week 12 game into NBC's \"Sunday Night Football\" slot.",
-          "published": "Tue, 17 Nov 2026 22:47:01 EST",
-          "source": "espn_rss"
-        },
-        {
-          "headline": "Let's overreact: Cousins changes NFC North? Hardware for Mahomes, Shanahan?",
-          "description": "Will Kirk Cousins be the difference in the NFC North? The Browns are going to the playoffs ... but not the Patriots? Patrick Mahomes for MVP and Kyle Shanahan for COY?",
-          "published": "Tue, 17 Nov 2026 19:02:58 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "positive": [
-          "mvp"
-        ]
-      },
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": true
-      }
-    },
-    {
-      "team_slug": "pit",
-      "team_name": "Pittsburgh Steelers",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 2,
-      "headlines": [
-        {
-          "headline": "Arrest warrants issued for robbery of Steelers' Max Iheanachor",
-          "description": "Arrest warrants have been issued for three individuals in connection with the burglary of the home of Steelers first-round pick Max Iheanachor, police said.",
-          "published": "2026-11-17T23:22:46Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Police issue arrest warrants for L.A. trio for robbery of Steelers' Iheanachor",
-          "description": "Arrest warrants have been issued for three individuals in connection with the burglary of the home of Steelers first-round pick Max Iheanachor, police said.",
-          "published": "Tue, 17 Nov 2026 22:47:01 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "distraction": [
-          "arrest"
-        ],
-        "positive": [
-          "connection"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": false,
-        "distraction": true,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": true
-      }
-    },
-    {
-      "team_slug": "hou",
-      "team_name": "Houston Texans",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 3,
-      "headlines": [
-        {
-          "headline": "Texans place LB Azeez Al-Shaair, team's leading tackler, on IR",
-          "description": "The Texans placed linebacker Azeez Al-Shaair, their leading tackler this season, on injured reserve Tuesday.",
-          "published": "2026-11-17T22:47:20Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Texans place LB Al-Shaair, team's leading tackler, on IR",
-          "description": "The Texans placed linebacker Azeez Al-Shaair, their leading tackler this season, on injured reserve Tuesday.",
-          "published": "Tue, 17 Nov 2026 22:47:01 EST",
-          "source": "espn_rss"
-        },
-        {
-          "headline": "Concerns for four NFL teams on the playoff bubble: Barnwell on the Cowboys, Patriots, Raiders, Texans",
-          "description": "The Cowboys' defense got lit up, the Patriots lost Drake Maye, the Raiders are adjusting to Fernando Mendoza, and the Texans can't find support for C.J. Stroud.",
-          "published": "Tue, 17 Nov 2026 19:02:57 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "injured",
-          "back"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "ind",
-      "team_name": "Indianapolis Colts",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 2,
-      "headlines": [
-        {
-          "headline": "Miami Dolphins backup QB Kyle McCord showed poise in debut vs. Indianapolis Colts",
-          "description": "Miami coach Jeff Hafley praised McCord's poise and the trust he showed in receivers Malik Washington and Caleb Douglas.",
-          "published": "2026-11-17T16:48:42Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Two games, 14 hours, 242 plays: Inside four NFL referees' unprecedented same-day doubleheader",
-          "description": "An inside look at the 14-hour day of four referees who worked an afternoon game in Indianapolis and the Sunday night game in Cincinnati.",
-          "published": "Mon, 16 Nov 2026 13:12:44 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "back"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "jax",
-      "team_name": "Jacksonville Jaguars",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "ten",
-      "team_name": "Tennessee Titans",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 2,
-      "headlines": [
-        {
-          "headline": "Titans put WR Wan'Dale Robinson on IR due to ankle injury",
-          "description": "The Titans placed wide receiver Wan'Dale Robinson on injured reserve Tuesday.",
-          "published": "2026-11-17T23:03:44Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Titans put WR Robinson on IR due to ankle injury suffered vs. Jags",
-          "description": "The Titans placed wide receiver Wan'Dale Robinson on injured reserve Tuesday.",
-          "published": "Tue, 17 Nov 2026 22:47:01 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "injured",
-          "injury",
-          "ankle"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "den",
-      "team_name": "Denver Broncos",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "The next step in Bo Nix's development? Expanding his fourth-quarter success to the entire game",
-          "description": "Nix has a knack for coming through big late in games, but the Broncos want him to play better earlier to lessen the fourth-quarter drama.",
-          "published": "Tue, 17 Nov 2026 13:13:34 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "kc",
-      "team_name": "Kansas City Chiefs",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "lv",
-      "team_name": "Las Vegas Raiders",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 3,
-      "headlines": [
-        {
-          "headline": "NFL flexes Raiders-Browns to replace Pats-Chargers in SNF slot for Week 12",
-          "description": "The NFL has flexed the Raiders-Browns Week 12 game into NBC's \"Sunday Night Football\" slot.",
-          "published": "2026-11-17T19:51:53Z",
-          "source": "espn"
-        },
-        {
-          "headline": "NFL flexes Raiders-Browns to replace Pats-Chargers in SNF slot for Week 12",
-          "description": "The NFL has flexed the Raiders-Browns Week 12 game into NBC's \"Sunday Night Football\" slot.",
-          "published": "Tue, 17 Nov 2026 22:47:01 EST",
-          "source": "espn_rss"
-        },
-        {
-          "headline": "Concerns for four NFL teams on the playoff bubble: Barnwell on the Cowboys, Patriots, Raiders, Texans",
-          "description": "The Cowboys' defense got lit up, the Patriots lost Drake Maye, the Raiders are adjusting to Fernando Mendoza, and the Texans can't find support for C.J. Stroud.",
-          "published": "Tue, 17 Nov 2026 19:02:57 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "lac",
-      "team_name": "Los Angeles Chargers",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 3,
-      "headlines": [
-        {
-          "headline": "NFL flexes Raiders-Browns to replace Pats-Chargers in SNF slot for Week 12",
-          "description": "The NFL has flexed the Raiders-Browns Week 12 game into NBC's \"Sunday Night Football\" slot.",
-          "published": "2026-11-17T19:51:53Z",
-          "source": "espn"
-        },
-        {
-          "headline": "NFL flexes Raiders-Browns to replace Pats-Chargers in SNF slot for Week 12",
-          "description": "The NFL has flexed the Raiders-Browns Week 12 game into NBC's \"Sunday Night Football\" slot.",
-          "published": "Tue, 17 Nov 2026 22:47:01 EST",
-          "source": "espn_rss"
-        },
-        {
-          "headline": "Fantasy buzz: Henry has confusing night, Hampton breaks through",
-          "description": "Week 10 closes with Chargers winning their first game as Baltimore's offense adjusts to new QB.",
-          "published": "Tue, 17 Nov 2026 13:41:14 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "dal",
-      "team_name": "Dallas Cowboys",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 4,
-      "headlines": [
-        {
-          "headline": "Why Jeff Saturday opposes Cowboys making a midseason coordinator change",
-          "description": "Why Jeff Saturday opposes Cowboys making a midseason coordinator change",
-          "published": "2026-11-17T16:58:36Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Cowboys discussing new role for DC Parker, Jones says",
-          "description": "The Cowboys are discussing the possibility of changing Christian Parker's role and responsibilities as defensive coordinator, owner and general manager Jerry Jones said.",
-          "published": "2026-11-17T17:00:40Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Cowboys discussing new role for DC Parker after loss to 49ers, Jones says",
-          "description": "The Cowboys are discussing the possibility of changing Christian Parker's role and responsibilities as defensive coordinator, owner and general manager Jerry Jones said.",
-          "published": "Tue, 17 Nov 2026 22:47:01 EST",
-          "source": "espn_rss"
-        },
-        {
-          "headline": "Concerns for four NFL teams on the playoff bubble: Barnwell on the Cowboys, Patriots, Raiders, Texans",
-          "description": "The Cowboys' defense got lit up, the Patriots lost Drake Maye, the Raiders are adjusting to Fernando Mendoza, and the Texans can't find support for C.J. Stroud.",
-          "published": "Tue, 17 Nov 2026 19:02:57 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "coach": [
-          "coordinator change"
-        ]
-      },
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": true,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "nyg",
-      "team_name": "New York Giants",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "phi",
-      "team_name": "Philadelphia Eagles",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "wsh",
-      "team_name": "Washington Commanders",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Miami Dolphins backup QB Kyle McCord showed poise in debut vs. Indianapolis Colts",
-          "description": "Miami coach Jeff Hafley praised McCord's poise and the trust he showed in receivers Malik Washington and Caleb Douglas.",
-          "published": "2026-11-17T16:48:42Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "back"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "chi",
-      "team_name": "Chicago Bears",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 2,
-      "headlines": [
-        {
-          "headline": "Bears QB Caleb Williams has moved on from 4-INT game, but frustration lingers",
-          "description": "Caleb Williams spent his bye week resting his ailing hamstring, supporting his close friend Pete Crow-Armstrong as the Cubs outfielder was named NL MVP, and putting one of the worst games of his career in the rearview mirror.",
-          "published": "2026-11-18T02:45:43Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Bears' Williams has moved on from career-worst 4-INT game, but frustration lingers",
-          "description": "Caleb Williams spent his bye week resting his ailing hamstring, supporting his close friend Pete Crow-Armstrong as the Cubs outfielder was named NL MVP, and putting one of the worst games of his career in the rearview mirror.",
-          "published": "Tue, 17 Nov 2026 22:47:01 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "out",
-          "hamstring"
-        ],
-        "positive": [
-          "mvp"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": true
-      }
-    },
-    {
-      "team_slug": "det",
-      "team_name": "Detroit Lions",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 2,
-      "headlines": [
-        {
-          "headline": "Lions plan for Kerby Joseph to make season debut Sunday, per Dan Campbell",
-          "description": "The Lions are planning for safety Kerby Joseph to make his season debut Sunday when they face the Buccaneers.",
-          "published": "2026-11-17T16:35:03Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Campbell says Hutchinson injury won't prompt celly ban: 'We're not talking to 8-year-olds'",
-          "description": "Although Aidan Hutchinson's knee injury is a \"gut punch\" to the Lions, Dan Campbell said he won't tell his players to change the way they celebrate.",
-          "published": "Tue, 17 Nov 2026 22:47:01 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "injury",
-          "knee"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "gb",
-      "team_name": "Green Bay Packers",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "min",
-      "team_name": "Minnesota Vikings",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 4,
-      "headlines": [
-        {
-          "headline": "How Vikings got Kirk Cousins ready to win on short notice",
-          "description": "Cousins and coach Kevin O'Connell deferred to each other until they each needed to take control Sunday.",
-          "published": "2026-11-17T17:19:26Z",
-          "source": "espn"
-        },
-        {
-          "headline": "How Stephen A. is looking at Vikings-49ers matchup",
-          "description": "How Stephen A. is looking at Vikings-49ers matchup",
-          "published": "2026-11-17T17:03:10Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Seven things Solak thinks: Burrow for MVP? Vikings-49ers is the game of the year?",
-          "description": "Get ready for Week 11 with what makes Vikings-49ers must-watch football, Joe Burrow's MVP case and more.",
-          "published": "Tue, 17 Nov 2026 18:31:00 EST",
-          "source": "espn_rss"
-        },
-        {
-          "headline": "Bills, 49ers tied atop Super Bowl odds board, Vikings make a big jump",
-          "description": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
-          "published": "Tue, 17 Nov 2026 13:13:05 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "positive": [
-          "mvp"
-        ]
-      },
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": true
-      }
-    },
-    {
-      "team_slug": "atl",
-      "team_name": "Atlanta Falcons",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "car",
-      "team_name": "Carolina Panthers",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Is Chuba Hubbard the biggest X factor to spark a Panthers turnaround?",
-          "description": "Meet Carolina's team captain, a locker room leader and a relentless running back who is \"chasing greatness myself.\"",
-          "published": "2026-11-17T19:29:01Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "back"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "no",
-      "team_name": "New Orleans Saints",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "tb",
-      "team_name": "Tampa Bay Buccaneers",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Lions plan for Kerby Joseph to make season debut Sunday, per Dan Campbell",
-          "description": "The Lions are planning for safety Kerby Joseph to make his season debut Sunday when they face the Buccaneers.",
-          "published": "2026-11-17T16:35:03Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "ari",
-      "team_name": "Arizona Cardinals",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "lar",
-      "team_name": "Los Angeles Rams",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "sf",
-      "team_name": "San Francisco 49ers",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 5,
-      "headlines": [
-        {
-          "headline": "How Stephen A. is looking at Vikings-49ers matchup",
-          "description": "How Stephen A. is looking at Vikings-49ers matchup",
-          "published": "2026-11-17T17:03:10Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Seven things Solak thinks: Burrow for MVP? Vikings-49ers is the game of the year?",
-          "description": "Get ready for Week 11 with what makes Vikings-49ers must-watch football, Joe Burrow's MVP case and more.",
-          "published": "Tue, 17 Nov 2026 18:31:00 EST",
-          "source": "espn_rss"
-        },
-        {
-          "headline": "Cowboys discussing new role for DC Parker after loss to 49ers, Jones says",
-          "description": "The Cowboys are discussing the possibility of changing Christian Parker's role and responsibilities as defensive coordinator, owner and general manager Jerry Jones said.",
-          "published": "Tue, 17 Nov 2026 22:47:01 EST",
-          "source": "espn_rss"
-        },
-        {
-          "headline": "What is Achilles tendinitis? Explaining 49ers WR Mike Evans' injury outlook",
-          "description": "ESPN spoke with a medical professional for a better understanding of Evans' diagnosis. When could he return? And will the injury completely resolve itself?",
-          "published": "Tue, 17 Nov 2026 18:29:26 EST",
-          "source": "espn_rss"
-        },
-        {
-          "headline": "Bills, 49ers tied atop Super Bowl odds board, Vikings make a big jump",
-          "description": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
-          "published": "Tue, 17 Nov 2026 13:13:05 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "injury",
-          "out"
-        ],
-        "positive": [
-          "mvp"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": true
-      }
-    },
-    {
-      "team_slug": "sea",
-      "team_name": "Seattle Seahawks",
-      "scanned_at": "2026-11-18 04:41:24 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "buf",
-      "team_name": "Buffalo Bills",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 2,
-      "headlines": [
-        {
-          "headline": "NFL survivor power rankings: Why this is the week to use the Bills or the Texans",
-          "description": "ESPN NFL survivor pool strategy, predictions and ranking the top six options for Week 11.",
-          "published": "2026-11-18T19:26:57Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Bills, 49ers tied atop Super Bowl odds board, Vikings make a big jump",
-          "description": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
-          "published": "Tue, 17 Nov 2026 13:13:05 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "mia",
-      "team_name": "Miami Dolphins",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 2,
-      "headlines": [
-        {
-          "headline": "2027 NFL draft: Dolphins, Titans, Eagles, Jets, Chargers in race for No. 1 pick",
-          "description": "Five NFL teams have at least 5% odds to land the No. 1 pick in 2027, per ESPN's Football Power Index: the Dolphins, Titans, Eagles, Jets and Chargers.",
-          "published": "2026-11-18T13:32:42Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Source: Jordan Phillips latest Dolphins DT to suffer season-ending injury",
-          "description": "Dolphins DT Jordan Phillips will miss the rest of the season with torn biceps, a source confirmed to ESPN.",
-          "published": "2026-11-17T22:30:15Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "injury"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "ne",
-      "team_name": "New England Patriots",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 4,
-      "headlines": [
-        {
-          "headline": "NFL Week 11 latest intel, buzz questions, news, fantasy tips: What we're hearing",
-          "description": "What are people around the league saying about Fernando Mendoza? Could changes be coming in Dallas? And what now for New England? Here's the latest intel.",
-          "published": "2026-11-18T17:48:56Z",
-          "source": "espn"
-        },
-        {
-          "headline": "What we're hearing on Week 11: Buzz off Mendoza's first start? Concern for the Cowboys, Patriots?",
-          "description": "What are people around the league saying about Fernando Mendoza? Could changes be coming in Dallas? And what now for New England? Here's the latest intel.",
-          "published": "Wed, 18 Nov 2026 07:42:13 EST",
-          "source": "espn_rss"
-        },
-        {
-          "headline": "Concerns for four NFL teams on the playoff bubble: Barnwell on the Cowboys, Patriots, Raiders, Texans",
-          "description": "The Cowboys' defense got lit up, the Patriots lost Drake Maye, the Raiders are adjusting to Fernando Mendoza, and the Texans can't find support for C.J. Stroud.",
-          "published": "Tue, 17 Nov 2026 19:02:57 EST",
-          "source": "espn_rss"
-        },
-        {
-          "headline": "Let's overreact: Cousins changes NFC North? Hardware for Mahomes, Shanahan?",
-          "description": "Will Kirk Cousins be the difference in the NFC North? The Browns are going to the playoffs ... but not the Patriots? Patrick Mahomes for MVP and Kyle Shanahan for COY?",
-          "published": "Tue, 17 Nov 2026 19:02:58 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "out"
-        ],
-        "positive": [
-          "mvp"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": true
-      }
-    },
-    {
-      "team_slug": "nyj",
-      "team_name": "New York Jets",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 2,
-      "headlines": [
-        {
-          "headline": "2027 NFL draft: Dolphins, Titans, Eagles, Jets, Chargers in race for No. 1 pick",
-          "description": "Five NFL teams have at least 5% odds to land the No. 1 pick in 2027, per ESPN's Football Power Index: the Dolphins, Titans, Eagles, Jets and Chargers.",
-          "published": "2026-11-18T13:32:42Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Why Cockcroft likes the Jets D/ST for Week 11",
-          "description": "Why Cockcroft likes the Jets D/ST for Week 11",
-          "published": "2026-11-17T22:29:16Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "bal",
-      "team_name": "Baltimore Ravens",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 3,
-      "headlines": [
-        {
-          "headline": "The NFL's current worst team? Lamar-less Ravens making that case",
-          "description": "The Ravens have gone 38 days without a win. It has been 24 days since they've had a lead.",
-          "published": "2026-11-18T17:40:53Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Minter: Ravens working to jump-start running game, but 'talk is cheap'",
-          "description": "Baltimore Ravens coach Jesse Minter had some strong words when addressing the team's identity on Monday.",
-          "published": "2026-11-18T17:42:12Z",
-          "source": "espn"
-        },
-        {
-          "headline": "The NFL's current worst team? Lamar-less Ravens making that case",
-          "description": "The Ravens have gone 38 days without a win. It has been 24 days since they've had a lead.",
-          "published": "Wed, 18 Nov 2026 12:43:50 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "out"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "cin",
-      "team_name": "Cincinnati Bengals",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Two games, 14 hours, 242 plays: Inside four NFL referees' unprecedented same-day doubleheader",
-          "description": "An inside look at the 14-hour day of four referees who worked an afternoon game in Indianapolis and the Sunday night game in Cincinnati.",
-          "published": "Mon, 16 Nov 2026 13:12:44 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "cle",
-      "team_name": "Cleveland Browns",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Let's overreact: Cousins changes NFC North? Hardware for Mahomes, Shanahan?",
-          "description": "Will Kirk Cousins be the difference in the NFC North? The Browns are going to the playoffs ... but not the Patriots? Patrick Mahomes for MVP and Kyle Shanahan for COY?",
-          "published": "Tue, 17 Nov 2026 19:02:58 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "positive": [
-          "mvp"
-        ]
-      },
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": true
-      }
-    },
-    {
-      "team_slug": "pit",
-      "team_name": "Pittsburgh Steelers",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 5,
-      "headlines": [
-        {
-          "headline": "Eagles' Sirianni sticking with Milton as QB1, Mannion as offensive playcaller",
-          "description": "QB Joe Milton will start again for the Eagles on Sunday and Sean Mannion will remain as the offensive playcaller against the Steelers, coach Nick Sirianni said.",
-          "published": "2026-11-18T18:57:48Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Sources: Steelers G Mason McCormick avoided fracture, won't need ankle surgery",
-          "description": "Steelers guard Mason McCormick does not need surgery after he was carted off the field with an ankle injury, sources told NFL Network.",
-          "published": "2026-11-18T13:14:25Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Arrest warrants issued for robbery of Steelers' Max Iheanachor",
-          "description": "Arrest warrants have been issued for three individuals in connection with the burglary of the home of Steelers first-round pick Max Iheanachor, police said.",
-          "published": "2026-11-17T23:22:46Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Eagles' Sirianni sticking with Milton as QB1, Mannion as offensive playcaller",
-          "description": "QB Joe Milton will start again for the Eagles on Sunday and Sean Mannion will remain as the offensive playcaller against the Steelers, coach Nick Sirianni said.",
-          "published": "Wed, 18 Nov 2026 14:35:24 EST",
-          "source": "espn_rss"
-        },
-        {
-          "headline": "Sources: Steelers G McCormick avoided ankle fracture, could return for playoffs",
-          "description": "Steelers guard Mason McCormick does not need surgery after he was carted off the field with an ankle injury, sources told NFL Network.",
-          "published": "Wed, 18 Nov 2026 14:35:24 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "distraction": [
-          "arrest"
-        ],
-        "injury": [
-          "injury",
-          "surgery",
-          "fracture",
-          "ankle"
-        ],
-        "positive": [
-          "connection"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": true,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": true
-      }
-    },
-    {
-      "team_slug": "hou",
-      "team_name": "Houston Texans",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 3,
-      "headlines": [
-        {
-          "headline": "Stroud: Texans' home skid and 17-point collapse fuel 'scary' urgency vs Colts",
-          "description": "\u2014 C.J. Stroud certainly isn\u2019t thrilled with where his Houston Texans are entering Thursday night\u2019s AFC South matchup with Indianapolis.",
-          "published": "2026-11-18T18:58:35Z",
-          "source": "espn"
-        },
-        {
-          "headline": "NFL survivor power rankings: Why this is the week to use the Bills or the Texans",
-          "description": "ESPN NFL survivor pool strategy, predictions and ranking the top six options for Week 11.",
-          "published": "2026-11-18T19:26:57Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Concerns for four NFL teams on the playoff bubble: Barnwell on the Cowboys, Patriots, Raiders, Texans",
-          "description": "The Cowboys' defense got lit up, the Patriots lost Drake Maye, the Raiders are adjusting to Fernando Mendoza, and the Texans can't find support for C.J. Stroud.",
-          "published": "Tue, 17 Nov 2026 19:02:57 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "out"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "ind",
-      "team_name": "Indianapolis Colts",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 2,
-      "headlines": [
-        {
-          "headline": "Stroud: Texans' home skid and 17-point collapse fuel 'scary' urgency vs Colts",
-          "description": "\u2014 C.J. Stroud certainly isn\u2019t thrilled with where his Houston Texans are entering Thursday night\u2019s AFC South matchup with Indianapolis.",
-          "published": "2026-11-18T18:58:35Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Two games, 14 hours, 242 plays: Inside four NFL referees' unprecedented same-day doubleheader",
-          "description": "An inside look at the 14-hour day of four referees who worked an afternoon game in Indianapolis and the Sunday night game in Cincinnati.",
-          "published": "Mon, 16 Nov 2026 13:12:44 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "out"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "jax",
-      "team_name": "Jacksonville Jaguars",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 2,
-      "headlines": [
-        {
-          "headline": "Jaguars rule starting center Robert Hainsey (knee) out for Giants game",
-          "description": "Jaguars center Robert Hainsey will miss Sunday's game against the Giants because of a knee injury, coach Liam Coen said Wednesday.",
-          "published": "2026-11-18T16:41:39Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Jaguars rule starting center Hainsey (knee) out for Giants game",
-          "description": "Jaguars center Robert Hainsey will miss Sunday's game against the Giants because of a knee injury, coach Liam Coen said Wednesday.",
-          "published": "Wed, 18 Nov 2026 14:35:24 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "injury",
-          "out",
-          "knee"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "ten",
-      "team_name": "Tennessee Titans",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 5,
-      "headlines": [
-        {
-          "headline": "Titans WR Wan'Dale Robinson out for season with ankle injury",
-          "description": "Titans wide receiver Wan'Dale Robinson will miss the rest of the season due to an ankle injury, coach Robert Saleh said Wednesday.",
-          "published": "2026-11-18T19:41:41Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Why Jordan Reid has the Titans taking Jeremiah Smith at No. 1",
-          "description": "Why Jordan Reid has the Titans taking Jeremiah Smith at No. 1",
-          "published": "2026-11-18T17:49:14Z",
-          "source": "espn"
-        },
-        {
-          "headline": "2027 NFL draft: Dolphins, Titans, Eagles, Jets, Chargers in race for No. 1 pick",
-          "description": "Five NFL teams have at least 5% odds to land the No. 1 pick in 2027, per ESPN's Football Power Index: the Dolphins, Titans, Eagles, Jets and Chargers.",
-          "published": "2026-11-18T13:32:42Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Titans put WR Wan'Dale Robinson on IR due to ankle injury",
-          "description": "The Titans placed wide receiver Wan'Dale Robinson on injured reserve Tuesday.",
-          "published": "2026-11-18T11:41:21Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Titans WR Robinson out for season with ankle injury",
-          "description": "Titans wide receiver Wan'Dale Robinson will miss the rest of the season due to an ankle injury, coach Robert Saleh said Wednesday.",
-          "published": "Wed, 18 Nov 2026 14:35:24 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "injured",
-          "injury",
-          "out",
-          "ankle"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "den",
-      "team_name": "Denver Broncos",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Can fantasy managers bench Vikings D/ST for Broncos? Clay and Yates debate",
-          "description": "Can fantasy managers bench Vikings D/ST for Broncos? Clay and Yates debate",
-          "published": "2026-11-18T16:08:18Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "kc",
-      "team_name": "Kansas City Chiefs",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Kansas City Chiefs tight end Travis Kelce's top moments at Arrowhead Stadium",
-          "description": "Kelce's greatest Arrowhead moments include his first catch, lots of playoff magic, and meeting the love of his life, Taylor Swift.",
-          "published": "2026-11-18T11:00:10Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "lv",
-      "team_name": "Las Vegas Raiders",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Concerns for four NFL teams on the playoff bubble: Barnwell on the Cowboys, Patriots, Raiders, Texans",
-          "description": "The Cowboys' defense got lit up, the Patriots lost Drake Maye, the Raiders are adjusting to Fernando Mendoza, and the Texans can't find support for C.J. Stroud.",
-          "published": "Tue, 17 Nov 2026 19:02:57 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "lac",
-      "team_name": "Los Angeles Chargers",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "2027 NFL draft: Dolphins, Titans, Eagles, Jets, Chargers in race for No. 1 pick",
-          "description": "Five NFL teams have at least 5% odds to land the No. 1 pick in 2027, per ESPN's Football Power Index: the Dolphins, Titans, Eagles, Jets and Chargers.",
-          "published": "2026-11-18T13:32:42Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "dal",
-      "team_name": "Dallas Cowboys",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 7,
-      "headlines": [
-        {
-          "headline": "Why Stephen A. can't defend Cowboys DC Christian Parker",
-          "description": "Why Stephen A. can't defend Cowboys DC Christian Parker",
-          "published": "2026-11-18T15:53:56Z",
-          "source": "espn"
-        },
-        {
-          "headline": "'Get Up' crew confused by Cowboys DC losing playcalling duties",
-          "description": "'Get Up' crew confused by Cowboys DC losing playcalling duties",
-          "published": "2026-11-18T15:17:21Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Pettine to take over defensive playcalling for Cowboys; Parker still DC",
-          "description": "Christian Parker will remain as the Cowboys' defensive coordinator, but Mike Pettine will call the defense on game day, coach Brian Schottenhiemer said.",
-          "published": "2026-11-18T18:39:08Z",
-          "source": "espn"
-        },
-        {
-          "headline": "NFL Week 11 latest intel, buzz questions, news, fantasy tips: What we're hearing",
-          "description": "What are people around the league saying about Fernando Mendoza? Could changes be coming in Dallas? And what now for New England? Here's the latest intel.",
-          "published": "2026-11-18T17:48:56Z",
-          "source": "espn"
-        },
-        {
-          "headline": "What we're hearing on Week 11: Buzz off Mendoza's first start? Concern for the Cowboys, Patriots?",
-          "description": "What are people around the league saying about Fernando Mendoza? Could changes be coming in Dallas? And what now for New England? Here's the latest intel.",
-          "published": "Wed, 18 Nov 2026 07:42:13 EST",
-          "source": "espn_rss"
-        },
-        {
-          "headline": "Pettine to take over defensive playcalling for Cowboys; Parker still DC",
-          "description": "Christian Parker will remain as the Cowboys' defensive coordinator, but Mike Pettine will call the defense on game day, coach Brian Schottenhiemer said.",
-          "published": "Wed, 18 Nov 2026 14:35:24 EST",
-          "source": "espn_rss"
-        },
-        {
-          "headline": "Concerns for four NFL teams on the playoff bubble: Barnwell on the Cowboys, Patriots, Raiders, Texans",
-          "description": "The Cowboys' defense got lit up, the Patriots lost Drake Maye, the Raiders are adjusting to Fernando Mendoza, and the Texans can't find support for C.J. Stroud.",
-          "published": "Tue, 17 Nov 2026 19:02:57 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "out"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "nyg",
-      "team_name": "New York Giants",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 3,
-      "headlines": [
-        {
-          "headline": "Jaguars rule starting center Robert Hainsey (knee) out for Giants game",
-          "description": "Jaguars center Robert Hainsey will miss Sunday's game against the Giants because of a knee injury, coach Liam Coen said Wednesday.",
-          "published": "2026-11-18T16:41:39Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Kyle Brandt dismisses notion Jags will blow out Giants on Sunday",
-          "description": "Kyle Brandt dismisses notion Jags will blow out Giants on Sunday",
-          "published": "2026-11-18T14:39:57Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Jaguars rule starting center Hainsey (knee) out for Giants game",
-          "description": "Jaguars center Robert Hainsey will miss Sunday's game against the Giants because of a knee injury, coach Liam Coen said Wednesday.",
-          "published": "Wed, 18 Nov 2026 14:35:24 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "injury",
-          "out",
-          "knee"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "phi",
-      "team_name": "Philadelphia Eagles",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 3,
-      "headlines": [
-        {
-          "headline": "Eagles' Sirianni sticking with Milton as QB1, Mannion as offensive playcaller",
-          "description": "QB Joe Milton will start again for the Eagles on Sunday and Sean Mannion will remain as the offensive playcaller against the Steelers, coach Nick Sirianni said.",
-          "published": "2026-11-18T18:57:48Z",
-          "source": "espn"
-        },
-        {
-          "headline": "2027 NFL draft: Dolphins, Titans, Eagles, Jets, Chargers in race for No. 1 pick",
-          "description": "Five NFL teams have at least 5% odds to land the No. 1 pick in 2027, per ESPN's Football Power Index: the Dolphins, Titans, Eagles, Jets and Chargers.",
-          "published": "2026-11-18T13:32:42Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Eagles' Sirianni sticking with Milton as QB1, Mannion as offensive playcaller",
-          "description": "QB Joe Milton will start again for the Eagles on Sunday and Sean Mannion will remain as the offensive playcaller against the Steelers, coach Nick Sirianni said.",
-          "published": "Wed, 18 Nov 2026 14:35:24 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "wsh",
-      "team_name": "Washington Commanders",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Sources: Aiyuk contacted Daniels to mend friendship with Commanders star QB",
-          "description": "Brandon Aiyuk and Jayden Daniels have patched up their relationship after a falling out earlier this year, sources told ESPN.",
-          "published": "Wed, 18 Nov 2026 14:35:24 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "out"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "chi",
-      "team_name": "Chicago Bears",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 3,
-      "headlines": [
-        {
-          "headline": "Three-win Saints, Kellen Moore face defining stretch of games",
-          "description": "Starting with the Bears on Sunday, the head coach's tenure and the team's season sits at a crucial crossroads.",
-          "published": "2026-11-18T13:39:56Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Bears QB Caleb Williams has moved on from 4-INT game, but frustration lingers",
-          "description": "Caleb Williams spent his bye week resting his ailing hamstring, supporting his close friend Pete Crow-Armstrong as the Cubs outfielder was named NL MVP, and putting one of the worst games of his career in the rearview mirror.",
-          "published": "2026-11-18T02:45:43Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Bears' Williams has moved on from career-worst 4-INT game, but frustration lingers",
-          "description": "Caleb Williams spent his bye week resting his ailing hamstring, supporting his close friend Pete Crow-Armstrong as the Cubs outfielder was named NL MVP, and putting one of the worst games of his career in the rearview mirror.",
-          "published": "Wed, 18 Nov 2026 14:35:24 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "out",
-          "hamstring"
-        ],
-        "positive": [
-          "mvp"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": true
-      }
-    },
-    {
-      "team_slug": "det",
-      "team_name": "Detroit Lions",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Campbell says Hutchinson injury won't prompt celly ban: 'We're not talking to 8-year-olds'",
-          "description": "Although Aidan Hutchinson's knee injury is a \"gut punch\" to the Lions, Dan Campbell said he won't tell his players to change the way they celebrate.",
-          "published": "Wed, 18 Nov 2026 14:35:24 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "injury",
-          "knee"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "gb",
-      "team_name": "Green Bay Packers",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 2,
-      "headlines": [
-        {
-          "headline": "Why Packers can't protect Jordan Love or rush successfully",
-          "description": "The two-year demise of the Packers' offensive line began on March 10, 2025, and has no end in sight.",
-          "published": "2026-11-18T14:21:52Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Why Packers can't protect Jordan Love or rush successfully",
-          "description": "The two-year demise of the Packers' offensive line began on March 10, 2025, and has no end in sight.",
-          "published": "Wed, 18 Nov 2026 12:43:50 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "min",
-      "team_name": "Minnesota Vikings",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 4,
-      "headlines": [
-        {
-          "headline": "Can fantasy managers bench Vikings D/ST for Broncos? Clay and Yates debate",
-          "description": "Can fantasy managers bench Vikings D/ST for Broncos? Clay and Yates debate",
-          "published": "2026-11-18T16:08:18Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Can the Vikings make a Super Bowl run with Kirk Cousins?",
-          "description": "Can the Vikings make a Super Bowl run with Kirk Cousins?",
-          "published": "2026-11-18T14:15:49Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Seven things Solak thinks: Burrow for MVP? Vikings-49ers is the game of the year?",
-          "description": "Get ready for Week 11 with what makes Vikings-49ers must-watch football, Joe Burrow's MVP case and more.",
-          "published": "Tue, 17 Nov 2026 18:31:00 EST",
-          "source": "espn_rss"
-        },
-        {
-          "headline": "Bills, 49ers tied atop Super Bowl odds board, Vikings make a big jump",
-          "description": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
-          "published": "Tue, 17 Nov 2026 13:13:05 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "positive": [
-          "mvp"
-        ]
-      },
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": true
-      }
-    },
-    {
-      "team_slug": "atl",
-      "team_name": "Atlanta Falcons",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "car",
-      "team_name": "Carolina Panthers",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Is Chuba Hubbard the biggest X factor to spark a Panthers turnaround?",
-          "description": "Meet Carolina's team captain, a locker room leader and a relentless running back who is \"chasing greatness myself.\"",
-          "published": "2026-11-17T19:29:01Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "back"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "no",
-      "team_name": "New Orleans Saints",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Three-win Saints, Kellen Moore face defining stretch of games",
-          "description": "Starting with the Bears on Sunday, the head coach's tenure and the team's season sits at a crucial crossroads.",
-          "published": "2026-11-18T13:39:56Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "tb",
-      "team_name": "Tampa Bay Buccaneers",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "ari",
-      "team_name": "Arizona Cardinals",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Source: Cardinals' Gardner Minshew has surgery to repair right UCL",
-          "description": "Cardinals quarterback Gardner Minshew II had surgery on his right ulnar collateral ligament on Monday, a source told ESPN.",
-          "published": "2026-11-18T05:06:06Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "surgery",
-          "back"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "lar",
-      "team_name": "Los Angeles Rams",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "A Rams bye means time for rest and ramping up",
-          "description": "The bye \"represents an opportunity to get recharged,\" but it also allows the team to improve.",
-          "published": "2026-11-18T11:00:14Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "hunger": [
-          "prove"
-        ]
-      },
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": true,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "sf",
-      "team_name": "San Francisco 49ers",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 3,
-      "headlines": [
-        {
-          "headline": "Seven things Solak thinks: Burrow for MVP? Vikings-49ers is the game of the year?",
-          "description": "Get ready for Week 11 with what makes Vikings-49ers must-watch football, Joe Burrow's MVP case and more.",
-          "published": "Tue, 17 Nov 2026 18:31:00 EST",
-          "source": "espn_rss"
-        },
-        {
-          "headline": "What is Achilles tendinitis? Explaining 49ers WR Mike Evans' injury outlook",
-          "description": "ESPN spoke with a medical professional for a better understanding of Evans' diagnosis. When could he return? And will the injury completely resolve itself?",
-          "published": "Tue, 17 Nov 2026 18:29:26 EST",
-          "source": "espn_rss"
-        },
-        {
-          "headline": "Bills, 49ers tied atop Super Bowl odds board, Vikings make a big jump",
-          "description": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
-          "published": "Tue, 17 Nov 2026 13:13:05 EST",
-          "source": "espn_rss"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "injury",
-          "out"
-        ],
-        "positive": [
-          "mvp"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": true
-      }
-    },
-    {
-      "team_slug": "sea",
-      "team_name": "Seattle Seahawks",
-      "scanned_at": "2026-11-18 19:44:21 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
     {
       "team_slug": "buf",
       "team_name": "Buffalo Bills",
@@ -32035,6 +28807,946 @@
           "headline": "Inside Lions LB Bobby Wagner's pickup games with ex-NBAers Isaiah Thomas and Jamal Crawford",
           "description": "Wagner's Seattle runs with former NBA stars Isaiah Thomas and Jamal Crawford helped keep him in shape for his opportunity in Detroit.",
           "published": "2026-12-18T11:00:35Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "buf",
+      "team_name": "Buffalo Bills",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "How to bet Bears-Bills: Tips, analysis and our top prop plays",
+          "description": "Odds, analysis and picks to help you bet Saturday's Bears-Bills game.",
+          "published": "2026-12-19T13:37:26Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why the Bills traded for DJ Moore ahead of the WR's crucial matchup vs. Bears",
+          "description": "Buffalo was able to fulfill its need for a WR1 by trading for Moore after three years in Chicago.",
+          "published": "2026-12-19T11:00:12Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+          "description": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
+          "published": "2026-12-18T19:16:22Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "trade": [
+          "traded",
+          "trade"
+        ]
+      },
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "mia",
+      "team_name": "Miami Dolphins",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
+          "description": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 15.",
+          "published": "2026-12-19T11:53:38Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ne",
+      "team_name": "New England Patriots",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Patriots vs. Chiefs: Where to watch 'Monday Night Football'",
+          "description": "Here's what to know about the Week 15 matchup.",
+          "published": "2026-12-18T19:06:33Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyj",
+      "team_name": "New York Jets",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "bal",
+      "team_name": "Baltimore Ravens",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Ravens' Derrick Henry says slump is on him, but others call it 'collective effort'",
+          "description": "There are other factors in play for why the Baltimore RB is averaging a career-worst 3.9 yards per carry.",
+          "published": "2026-12-19T11:00:13Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Ravens to place Trey Hendrickson (elbow) on IR",
+          "description": "The Ravens are putting edge rusher Trey Hendrickson on IR with an elbow injury, ending a disappointing first season in Baltimore.",
+          "published": "2026-12-19T11:49:26Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cin",
+      "team_name": "Cincinnati Bengals",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Bengals RB Samaje Perine questionable with hip injury",
+          "description": "Bengals running back Samaje Perine is questionable for Sunday's game against the Carolina Panthers because of a hip injury.",
+          "published": "2026-12-18T21:18:27Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Week 15 betting preview: Analysis, best bets, TD predictions for Sunday",
+          "description": "Our experts offer picks for Sunday's games, including bets involving a potentially high-scoring Bengals-Panthers matchup.",
+          "published": "2026-12-18T17:30:27Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "questionable",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cle",
+      "team_name": "Cleveland Browns",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Browns RB Quinshon Judkins again ruled out after concussion",
+          "description": "The Browns ruled out RB Quinshon Judkins for Sunday's game at the Giants as he continues to recover from a concussion, while WR Denzel Boston is questionable.",
+          "published": "2026-12-18T19:16:51Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "questionable",
+          "out",
+          "concussion"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "pit",
+      "team_name": "Pittsburgh Steelers",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "What has gone wrong with the Steelers offense?",
+          "description": "What Brooke Pryor reports on the Steelers failing offense with Mason McCormick and Chris Boswell out on injury.",
+          "published": "2026-12-18T23:03:13Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "hou",
+      "team_name": "Houston Texans",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot",
+          "description": "Jaguars quarterback Trevor Lawrence will not play against the Texans as he remains in the concussion protocol, coach Liam Coen told reporters.",
+          "published": "2026-12-18T21:30:53Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "concussion",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ind",
+      "team_name": "Indianapolis Colts",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "jax",
+      "team_name": "Jacksonville Jaguars",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Jaguars getting help back on special teams",
+          "description": "Mike DiRocco explains the reinforcements the Jaguars are getting on special teams.",
+          "published": "2026-12-19T01:02:42Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot",
+          "description": "Jaguars quarterback Trevor Lawrence will not play against the Texans as he remains in the concussion protocol, coach Liam Coen told reporters.",
+          "published": "2026-12-18T21:30:53Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "concussion",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ten",
+      "team_name": "Tennessee Titans",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
+          "description": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 15.",
+          "published": "2026-12-19T11:53:38Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Water treadmills, weights and workouts: Inside Titans RB Tony Pollard's routine",
+          "description": "The success of Tennessee's 29-year-old featured back is a testament to the sweat equity he puts in leading up to game days.",
+          "published": "2026-12-18T20:09:36Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "den",
+      "team_name": "Denver Broncos",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "kc",
+      "team_name": "Kansas City Chiefs",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Patriots vs. Chiefs: Where to watch 'Monday Night Football'",
+          "description": "Here's what to know about the Week 15 matchup.",
+          "published": "2026-12-18T19:06:33Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lv",
+      "team_name": "Las Vegas Raiders",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Has the Raiders' lack of interior DL improvement haunted them?",
+          "description": "Is the Raiders' lack of improvement along the defensive line costing them? Why it's a glaring issue right now.",
+          "published": "2026-12-19T11:00:03Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Raiders want QB Fernando Mendoza to be 'evergreen tree,' trust the process",
+          "description": "While the Raiders admire rookie Fernando Mendoza's determination to be great, they want him to allow a bit of grace for himself and trust the process. \"Rome wasn't built in a day,\" QB coach Mike Sullivan said. \"It's a process. There's no shortcut.\"",
+          "published": "2026-12-19T00:27:23Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "hunger": [
+          "prove"
+        ],
+        "trade": [
+          "cut"
+        ]
+      },
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": true,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lac",
+      "team_name": "Los Angeles Chargers",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
+          "description": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 15.",
+          "published": "2026-12-19T11:53:38Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "dal",
+      "team_name": "Dallas Cowboys",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyg",
+      "team_name": "New York Giants",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Browns RB Quinshon Judkins again ruled out after concussion",
+          "description": "The Browns ruled out RB Quinshon Judkins for Sunday's game at the Giants as he continues to recover from a concussion, while WR Denzel Boston is questionable.",
+          "published": "2026-12-18T19:16:51Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "questionable",
+          "out",
+          "concussion"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "phi",
+      "team_name": "Philadelphia Eagles",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "How to bet Seahawks-Eagles: Tips, analysis and our top prop plays",
+          "description": "Odds, analysis and picks to help you bet Saturday's Seahawks-Eagles game.",
+          "published": "2026-12-19T13:37:42Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "wsh",
+      "team_name": "Washington Commanders",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "description": "A touchdown for Matthew Golden? Fantasy potential for Cade Otton? And the Commanders taking control of the NFC East? Let's predict 15 things for Week 15.",
+          "published": "2026-12-19T11:46:24Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "chi",
+      "team_name": "Chicago Bears",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "How to bet Bears-Bills: Tips, analysis and our top prop plays",
+          "description": "Odds, analysis and picks to help you bet Saturday's Bears-Bills game.",
+          "published": "2026-12-19T13:37:26Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why the Bills traded for DJ Moore ahead of the WR's crucial matchup vs. Bears",
+          "description": "Buffalo was able to fulfill its need for a WR1 by trading for Moore after three years in Chicago.",
+          "published": "2026-12-19T11:00:12Z",
+          "source": "espn"
+        },
+        {
+          "headline": "The Bears' WR room post-DJ Moore is deep and thriving",
+          "description": "With Rome Odunze and Luther Burden III leading the way, the Bears no longer rely on one alpha WR like DJ Moore.",
+          "published": "2026-12-19T11:49:59Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "trade": [
+          "traded",
+          "trade"
+        ]
+      },
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "det",
+      "team_name": "Detroit Lions",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "gb",
+      "team_name": "Green Bay Packers",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Micah Parsons puts Packers' recent struggles on players, not coaches",
+          "description": "Packers star Micah Parsons says coach Matt LaFleur and his staff are not to blame for team's recent struggles: \"It's not playcalls. It's players.\"",
+          "published": "2026-12-19T11:31:34Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "min",
+      "team_name": "Minnesota Vikings",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+          "description": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
+          "published": "2026-12-18T19:16:22Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "atl",
+      "team_name": "Atlanta Falcons",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "car",
+      "team_name": "Carolina Panthers",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Bengals RB Samaje Perine questionable with hip injury",
+          "description": "Bengals running back Samaje Perine is questionable for Sunday's game against the Carolina Panthers because of a hip injury.",
+          "published": "2026-12-18T21:18:27Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Chuba Hubbard credits Panthers' 'superstar character' for team's success",
+          "description": "Chuba Hubbard credits Panthers' 'superstar character' for team's success",
+          "published": "2026-12-18T19:51:56Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Week 15 betting preview: Analysis, best bets, TD predictions for Sunday",
+          "description": "Our experts offer picks for Sunday's games, including bets involving a potentially high-scoring Bengals-Panthers matchup.",
+          "published": "2026-12-18T17:30:27Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "questionable",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "no",
+      "team_name": "New Orleans Saints",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Healthy and primed, watch out for Saints WR Jordyn Tyson",
+          "description": "Wide receivers coach Keith Williams said the rookie's \"got a chance to be a really good player, great player if he continues on this trajectory.\"",
+          "published": "2026-12-19T11:50:50Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Bucs rule RB Bucky Irving out with his 'safety and well-being' a priority",
+          "description": "Tampa Bay running back Bucky Irving has been ruled out for Sunday's game against the Saints, with the Bucs saying his \"safety and well-being\" are a priority.",
+          "published": "2026-12-18T21:01:07Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ],
+        "positive": [
+          "healthy"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "tb",
+      "team_name": "Tampa Bay Buccaneers",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Bucs rule RB Bucky Irving out with his 'safety and well-being' a priority",
+          "description": "Tampa Bay running back Bucky Irving has been ruled out for Sunday's game against the Saints, with the Bucs saying his \"safety and well-being\" are a priority.",
+          "published": "2026-12-18T21:01:07Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ari",
+      "team_name": "Arizona Cardinals",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Arizona State receiver Reed Harris to enter NFL draft",
+          "description": "Arizona State's Reed Harris, rated as the 18th-best NFL prospect by ESPN's Mel Kiper, will enter the draft after leading the Big 12 with 1,332 receiving yards.",
+          "published": "2026-12-18T23:17:53Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lar",
+      "team_name": "Los Angeles Rams",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Rams' McVay downplays speculation over his future: 'There's no news there'",
+          "description": "Rams head coach Sean McVay downplayed recent speculation about his future in L.A., saying \"there's no news there\" when asked about the matter Friday.",
+          "published": "2026-12-18T21:33:40Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sf",
+      "team_name": "San Francisco 49ers",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
+          "description": "49ers coach Kyle Shanahan said injuries to Mike Evans and Deebo Samuel will be monitored, and he was optimistic that neither player would be out long term.",
+          "published": "2026-12-18T21:34:28Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sea",
+      "team_name": "Seattle Seahawks",
+      "scanned_at": "2026-12-19 18:10:32 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "How to bet Seahawks-Eagles: Tips, analysis and our top prop plays",
+          "description": "Odds, analysis and picks to help you bet Saturday's Seahawks-Eagles game.",
+          "published": "2026-12-19T13:37:42Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Is Saquon Barkley a fantasy starter vs. the Seahawks?",
+          "description": "Is Saquon Barkley a fantasy starter vs. the Seahawks? ",
+          "published": "2026-12-18T15:57:18Z",
           "source": "espn"
         }
       ],
