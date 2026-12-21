@@ -1,922 +1,6 @@
 {
-  "last_updated": "2026-12-20 18:12:09 UTC",
+  "last_updated": "2026-12-21 21:58:27 UTC",
   "news": [
-    {
-      "team_slug": "buf",
-      "team_name": "Buffalo Bills",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Bills TE Dalton Kincaid doubtful to play vs. Dolphins",
-          "description": "Bills starting tight end Dalton Kincaid, their leading receiver, is listed as doubtful for Sunday's game against the Dolphins due to thumb and ankle injuries.",
-          "published": "2026-11-20T21:05:14Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "doubtful",
-          "ankle"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "mia",
-      "team_name": "Miami Dolphins",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Bills TE Dalton Kincaid doubtful to play vs. Dolphins",
-          "description": "Bills starting tight end Dalton Kincaid, their leading receiver, is listed as doubtful for Sunday's game against the Dolphins due to thumb and ankle injuries.",
-          "published": "2026-11-20T21:05:14Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "doubtful",
-          "ankle"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "ne",
-      "team_name": "New England Patriots",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Patriots QB Drake Maye has fractured fibula, sources say",
-          "description": "Patriots quarterback Drake Maye has a fractured right fibula, and receiver A.J. Brown has a hamstring injury, sources told ESPN's Mike Reiss and Adam Schefter.",
-          "published": "2026-11-20T19:36:45Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "injury",
-          "fracture",
-          "hamstring",
-          "back"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "nyj",
-      "team_name": "New York Jets",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "bal",
-      "team_name": "Baltimore Ravens",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 2,
-      "headlines": [
-        {
-          "headline": "Ravens rule out DT Nnamdi Madubuike (hamstring) vs Panthers",
-          "description": "Ravens defensive tackle Nnamdi Madubuike has a hamstring injury and has been ruled out for Sunday's game against the Panthers.",
-          "published": "2026-11-20T20:14:01Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Can Ravens keep the Marlon Humphrey controversy from becoming a distraction?",
-          "description": "While there's more to the cornerback's story, one Baltimore teammate says: \"We have enough things to worry about.\"",
-          "published": "2026-11-20T17:12:30Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "distraction": [
-          "controversy"
-        ],
-        "injury": [
-          "injury",
-          "out",
-          "hamstring",
-          "back"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": true,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "cin",
-      "team_name": "Cincinnati Bengals",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Bengals vs. Commanders: Where to watch 'Monday Night Football'",
-          "description": "Here's what to know about the Week 11 matchup.",
-          "published": "2026-11-20T20:02:03Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "out"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "cle",
-      "team_name": "Cleveland Browns",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "pit",
-      "team_name": "Pittsburgh Steelers",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "hou",
-      "team_name": "Houston Texans",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "ind",
-      "team_name": "Indianapolis Colts",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 5,
-      "headlines": [
-        {
-          "headline": "Fantasy buzz: Does anything change in Indy with Richardson under center?",
-          "description": "Matt Bowen provides fantasy expectations for the Colts' new starter at QB and his supporting cast.",
-          "published": "2026-11-20T21:04:02Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Shane Steichen announces Daniel Jones' release from Colts",
-          "description": "Shane Steichen announces Daniel Jones' release from Colts",
-          "published": "2026-11-20T18:23:47Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Schefter on Daniel Jones\u2019 release: Colts \u2018could\u2019ve and should\u2019ve traded him\u2019",
-          "description": "Schefter on Daniel Jones\u2019 release: Colts \u2018could\u2019ve and should\u2019ve traded him\u2019",
-          "published": "2026-11-20T18:28:58Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Colts cut QB Daniel Jones, turn to Anthony Richardson Sr. for next start",
-          "description": "The Colts have cut quarterback Daniel Jones after a challenging 11-game stint in 2026 and are turning to Anthony Richardson Sr. to start going forward.",
-          "published": "2026-11-20T20:00:49Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Pat McAfee sees no hope for Colts' future",
-          "description": "Pat McAfee sees no hope for Colts' future",
-          "published": "2026-11-20T17:39:23Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "back"
-        ],
-        "trade": [
-          "traded",
-          "trade",
-          "cut"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": true,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "jax",
-      "team_name": "Jacksonville Jaguars",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "ten",
-      "team_name": "Tennessee Titans",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 2,
-      "headlines": [
-        {
-          "headline": "Cowboys' Mike Pettine feels for DC Christian Parker, but focused on Titans",
-          "description": "Mike Pettine, the Cowboys' new defensive playcaller, is focused on preparing for the Titans, not looking in the rearview mirror.",
-          "published": "2026-11-20T20:24:06Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Draft buzz: Interest in Oklahoma State's Drew Mestemaker could spur draft trade",
-          "description": "If the Titans or Chargers wind up with the No. 1 selection and stick with their franchise quarterbacks, interest in Oklahoma State's Drew Mestemaker could lead to a team seeking to trade up for the top overall pick.",
-          "published": "2026-11-20T17:16:10Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "back"
-        ],
-        "positive": [
-          "focused"
-        ],
-        "trade": [
-          "trade"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": true,
-        "coach": false,
-        "hunger": false,
-        "positive": true
-      }
-    },
-    {
-      "team_slug": "den",
-      "team_name": "Denver Broncos",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Can the Broncos continue winning run vs. the Raiders?",
-          "description": "Can the Broncos continue winning run vs. the Raiders?",
-          "published": "2026-11-20T14:18:30Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "kc",
-      "team_name": "Kansas City Chiefs",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 2,
-      "headlines": [
-        {
-          "headline": "Chiefs' Kenneth Walker III, two linemen out vs. Cardinals",
-          "description": "Chiefs RB Kenneth Walker III will not play in Sunday's game against the Cardinals after not participating in practice this week due to a groin injury.",
-          "published": "2026-11-20T20:29:34Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Cardinals QB Carson Beck dealing with back spasms; Josh Johnson may start",
-          "description": "The Cardinals are preparing veteran quarterback Josh Johnson to start Sunday vs. the Chiefs as rookie Carson Beck deals with back spasms, coach Mike LaFleur said Friday.",
-          "published": "2026-11-20T19:59:27Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "injury",
-          "out",
-          "back"
-        ],
-        "trade": [
-          "deal"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": true,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "lv",
-      "team_name": "Las Vegas Raiders",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Can the Broncos continue winning run vs. the Raiders?",
-          "description": "Can the Broncos continue winning run vs. the Raiders?",
-          "published": "2026-11-20T14:18:30Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "lac",
-      "team_name": "Los Angeles Chargers",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Draft buzz: Interest in Oklahoma State's Drew Mestemaker could spur draft trade",
-          "description": "If the Titans or Chargers wind up with the No. 1 selection and stick with their franchise quarterbacks, interest in Oklahoma State's Drew Mestemaker could lead to a team seeking to trade up for the top overall pick.",
-          "published": "2026-11-20T17:16:10Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "back"
-        ],
-        "trade": [
-          "trade"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": true,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "dal",
-      "team_name": "Dallas Cowboys",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 2,
-      "headlines": [
-        {
-          "headline": "Cowboys' Mike Pettine feels for DC Christian Parker, but focused on Titans",
-          "description": "Mike Pettine, the Cowboys' new defensive playcaller, is focused on preparing for the Titans, not looking in the rearview mirror.",
-          "published": "2026-11-20T20:24:06Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Stephen A. can't hide his dismay over Skip's Cowboys optimism",
-          "description": "Stephen A. can't hide his dismay over Skip's Cowboys optimism ",
-          "published": "2026-11-20T16:25:22Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "positive": [
-          "focused"
-        ]
-      },
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": true
-      }
-    },
-    {
-      "team_slug": "nyg",
-      "team_name": "New York Giants",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Fantasy football: Don't be surprised if Likely is TE1, Gainwell finishes strong",
-          "description": "Eric Karabell explains why the Giants' TE could top the position and the Bucs' No. 2 RB will finish strong.",
-          "published": "2026-11-20T13:16:44Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "phi",
-      "team_name": "Philadelphia Eagles",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "wsh",
-      "team_name": "Washington Commanders",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Bengals vs. Commanders: Where to watch 'Monday Night Football'",
-          "description": "Here's what to know about the Week 11 matchup.",
-          "published": "2026-11-20T20:02:03Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "out"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "chi",
-      "team_name": "Chicago Bears",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Bears rule out CB Kyler Gordon; RB Kyle Monangai cleared to return",
-          "description": "The Bears will be without nickel corner Kyler Gordon when they host the Saints, while running back Kyle Monangai, wide receiver Luther Burden III and defensive tackle Jeffery Simmons are expected to play.",
-          "published": "2026-11-20T20:03:03Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "out",
-          "back"
-        ],
-        "positive": [
-          "cleared"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": true
-      }
-    },
-    {
-      "team_slug": "det",
-      "team_name": "Detroit Lions",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "gb",
-      "team_name": "Green Bay Packers",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "min",
-      "team_name": "Minnesota Vikings",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Why Stephen A. is picking the Vikings to beat the 49ers on SNF",
-          "description": "Why Stephen A. is picking the Vikings to beat the 49ers on SNF",
-          "published": "2026-11-20T15:47:43Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "atl",
-      "team_name": "Atlanta Falcons",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "car",
-      "team_name": "Carolina Panthers",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Ravens rule out DT Nnamdi Madubuike (hamstring) vs Panthers",
-          "description": "Ravens defensive tackle Nnamdi Madubuike has a hamstring injury and has been ruled out for Sunday's game against the Panthers.",
-          "published": "2026-11-20T20:14:01Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "injury",
-          "out",
-          "hamstring"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "no",
-      "team_name": "New Orleans Saints",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 2,
-      "headlines": [
-        {
-          "headline": "Justin Reid posts Saints farewell as team works through release",
-          "description": "After safety Justin Reid requested his release earlier this week, Saints coach Kellen Moore said the team was still working through the process but expected a roster move to happen soon.",
-          "published": "2026-11-20T20:39:47Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Bears rule out CB Kyler Gordon; RB Kyle Monangai cleared to return",
-          "description": "The Bears will be without nickel corner Kyler Gordon when they host the Saints, while running back Kyle Monangai, wide receiver Luther Burden III and defensive tackle Jeffery Simmons are expected to play.",
-          "published": "2026-11-20T20:03:03Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "out",
-          "back"
-        ],
-        "positive": [
-          "cleared"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": true
-      }
-    },
-    {
-      "team_slug": "tb",
-      "team_name": "Tampa Bay Buccaneers",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Fantasy football: Don't be surprised if Likely is TE1, Gainwell finishes strong",
-          "description": "Eric Karabell explains why the Giants' TE could top the position and the Bucs' No. 2 RB will finish strong.",
-          "published": "2026-11-20T13:16:44Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "ari",
-      "team_name": "Arizona Cardinals",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 3,
-      "headlines": [
-        {
-          "headline": "Chiefs' Kenneth Walker III, two linemen out vs. Cardinals",
-          "description": "Chiefs RB Kenneth Walker III will not play in Sunday's game against the Cardinals after not participating in practice this week due to a groin injury.",
-          "published": "2026-11-20T20:29:34Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Mike LaFleur: Cardinals proceeding as if Josh Johnson will start",
-          "description": "Mike LaFleur: Cardinals proceeding as if Josh Johnson will start",
-          "published": "2026-11-20T19:59:04Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Cardinals QB Carson Beck dealing with back spasms; Josh Johnson may start",
-          "description": "The Cardinals are preparing veteran quarterback Josh Johnson to start Sunday vs. the Chiefs as rookie Carson Beck deals with back spasms, coach Mike LaFleur said Friday.",
-          "published": "2026-11-20T19:59:27Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "injury": [
-          "injury",
-          "out",
-          "back"
-        ],
-        "trade": [
-          "deal"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": false,
-        "trade": true,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "lar",
-      "team_name": "Los Angeles Rams",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 2,
-      "headlines": [
-        {
-          "headline": "Rapoport: Rams expect Puka to be out for season after knee surgery",
-          "description": "Rapoport: Rams expect Puka to be out for season after knee surgery",
-          "published": "2026-11-20T17:40:42Z",
-          "source": "espn"
-        },
-        {
-          "headline": "Rams' Puka Nacua has MCL surgery, likely done for regular season",
-          "description": "Rams WR Puka Nacua, who is serving a three-game suspension while on IR, had surgery on his MCL and likely will miss at least the rest of the regular season.",
-          "published": "2026-11-20T18:19:07Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {
-        "distraction": [
-          "suspension"
-        ],
-        "injury": [
-          "out",
-          "surgery",
-          "knee"
-        ]
-      },
-      "silence_bonus": false,
-      "silence_reason": null,
-      "flags": {
-        "injury": true,
-        "distraction": true,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "sf",
-      "team_name": "San Francisco 49ers",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Why Stephen A. is picking the Vikings to beat the 49ers on SNF",
-          "description": "Why Stephen A. is picking the Vikings to beat the 49ers on SNF",
-          "published": "2026-11-20T15:47:43Z",
-          "source": "espn"
-        }
-      ],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_negative_keywords",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
-    {
-      "team_slug": "sea",
-      "team_name": "Seattle Seahawks",
-      "scanned_at": "2026-11-20 21:43:48 UTC",
-      "headline_count": 0,
-      "headlines": [],
-      "keywords_found": {},
-      "silence_bonus": true,
-      "silence_reason": "no_headlines",
-      "flags": {
-        "injury": false,
-        "distraction": false,
-        "trade": false,
-        "coach": false,
-        "hunger": false,
-        "positive": false
-      }
-    },
     {
       "team_slug": "buf",
       "team_name": "Buffalo Bills",
@@ -29928,6 +29012,1335 @@
       "silence_reason": null,
       "flags": {
         "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "buf",
+      "team_name": "Buffalo Bills",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
+          "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 16.",
+          "published": "2026-12-21T16:11:48Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Can any NFL team beat the 49ers in the playoffs? Sizing up 12 contenders",
+          "description": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+          "published": "2026-12-21T16:53:00Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Let's stack 12 contenders by hypothetical chances to beat the 49ers, from the Steelers to the Chiefs",
+          "description": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+          "published": "Mon, 21 Dec 2026 10:14:51 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
+          "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 16.",
+          "published": "Mon, 21 Dec 2026 13:10:43 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "mia",
+      "team_name": "Miami Dolphins",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
+          "description": "It looks like Dolphins vs. Chargers for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 15.",
+          "published": "2026-12-21T11:00:17Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Broncos grasp for answers to tackling woes as issue sours close call vs. Raiders",
+          "description": "Against the Raiders, the Broncos missed 10 more tackles, upping their league-worst total to 95, 17 more than the next-worst team, the Dolphins, after Sunday's play.",
+          "published": "2026-12-21T03:55:00Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ne",
+      "team_name": "New England Patriots",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "Patriots place 1st-round pick OT Caleb Lomu (knee) on injured reserve",
+          "description": "The Patriots have placed first-round draft pick Caleb Lomu on injured reserve with a right knee injury, ending the offensive tackle's regular season.",
+          "published": "2026-12-21T21:53:50Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Patriots-Chiefs betting preview: Tips, analysis and our top prop plays",
+          "description": "Odds, analysis and recommended plays to help you bet Monday night's Patriots-Chiefs game.",
+          "published": "2026-12-21T19:58:24Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why the Patriots have struggled to recapture their 2025 success this season",
+          "description": "The Patriots' keys to success in 2025 -- an easy schedule, good health and strong identity -- haven't been there in 2026, leaving them at 7-6.",
+          "published": "2026-12-21T17:09:55Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why the Patriots have struggled to recapture their 2025 success",
+          "description": "The Pats' keys to success -- an easy schedule, lack of injuries and strong identity -- haven't been there in 2026.",
+          "published": "Mon, 21 Dec 2026 14:45:49 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injured",
+          "injury",
+          "knee"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyj",
+      "team_name": "New York Jets",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Judging overreactions to NFL Week 15: Panthers, Packers could get hot?",
+          "description": "Are the Panthers set for a playoff run? Are the Jets a year away from crashing the party? Could the Bucs move on from Baker Mayfield? Let's overreact.",
+          "published": "2026-12-21T02:35:55Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Debating Week 15 overreactions: Playoff win coming for Carolina?",
+          "description": "Are the Panthers set for a playoff run? Are the Jets a year away from crashing the party? Will the Bucs have a new QB? Let's overreact to Week 15.",
+          "published": "Mon, 21 Dec 2026 13:43:09 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "bal",
+      "team_name": "Baltimore Ravens",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Warren says Steelers lacking game plan, culture after tie against Ravens",
+          "description": "Jaylen Warren said the Steelers were missing a game plan and culture after their unsettling tie Sunday against the Ravens.",
+          "published": "2026-12-21T13:35:01Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Ravens take issue with officials' calls in OT as tie cements playoff-less season",
+          "description": "The Ravens questioned some of the officials' calls in OT of their 13-13 tie with the Steelers, which eventually led to their playoff hopes being ended.",
+          "published": "2026-12-21T07:06:16Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cin",
+      "team_name": "Cincinnati Bengals",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Panthers resurface Bengals' Ja'Marr Chase quote, headline NFL Week 15 trolls",
+          "description": "The trolls came out in bunches during Week 15 of the NFL season, led by the Carolina Panthers.",
+          "published": "2026-12-21T01:55:19Z",
+          "source": "espn"
+        },
+        {
+          "headline": "\ud83d\ude3a 'Top Cats': Panthers resurface Ja'Marr Chase quote, troll Bengals multiple times",
+          "description": "The trolls came out in bunches during Week 15 of the NFL season, led by the Carolina Panthers.",
+          "published": "Mon, 21 Dec 2026 15:21:08 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cle",
+      "team_name": "Cleveland Browns",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "pit",
+      "team_name": "Pittsburgh Steelers",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 9,
+      "headlines": [
+        {
+          "headline": "Can Will Howard carry the Steelers past the Panthers?",
+          "description": "Can Will Howard carry the Steelers past the Panthers? ",
+          "published": "2026-12-21T21:43:30Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
+          "description": "The Steelers will start Will Howard at quarterback on Sunday against the Panthers, coach Mike McCarthy announced Monday.",
+          "published": "2026-12-21T21:35:37Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Can any NFL team beat the 49ers in the playoffs? Sizing up 12 contenders",
+          "description": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+          "published": "2026-12-21T16:53:00Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Rex slams Mike McCarthy for OT clock management in Steelers tie",
+          "description": "Rex slams Mike McCarthy for OT clock management in Steelers tie ",
+          "published": "2026-12-21T14:38:26Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Warren says Steelers lacking game plan, culture after tie against Ravens",
+          "description": "Jaylen Warren said the Steelers were missing a game plan and culture after their unsettling tie Sunday against the Ravens.",
+          "published": "2026-12-21T13:35:01Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Ravens take issue with officials' calls in OT as tie cements playoff-less season",
+          "description": "The Ravens questioned some of the officials' calls in OT of their 13-13 tie with the Steelers, which eventually led to their playoff hopes being ended.",
+          "published": "2026-12-21T07:06:16Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Steelers turning to Howard as QB1 with Rudolph out with hamstring injury",
+          "description": "The Steelers will start Will Howard at quarterback on Sunday against the Panthers, coach Mike McCarthy announced Monday.",
+          "published": "Mon, 21 Dec 2026 16:14:19 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Let's stack 12 contenders by hypothetical chances to beat the 49ers, from the Steelers to the Chiefs",
+          "description": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+          "published": "Mon, 21 Dec 2026 10:14:51 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Big wins for Lions, Broncos, Panthers? Questions for the Steelers? Our reporters make sense of Week 15",
+          "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
+          "published": "Mon, 21 Dec 2026 13:43:09 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out",
+          "hamstring",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "hou",
+      "team_name": "Houston Texans",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ind",
+      "team_name": "Indianapolis Colts",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "jax",
+      "team_name": "Jacksonville Jaguars",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 5,
+      "headlines": [
+        {
+          "headline": "Sources: Jaguars lose another OT as Cole Van Lanen has fractured ankle",
+          "description": "Jaguars offensive tackle Cole Van Lanen suffered a fractured ankle Sunday, sources told NFL Network's Ian Rapoport and Mike Garafolo.",
+          "published": "2026-12-21T20:19:45Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Can any NFL team beat the 49ers in the playoffs? Sizing up 12 contenders",
+          "description": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+          "published": "2026-12-21T16:53:00Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Tracking Jaguars CB/WR Travis Hunter's 2026 season: Snaps on offense, defense",
+          "description": "Every week, we will look at how many snaps the two-way corner/receiver plays on offense and defense. Is there a trend in his usage?",
+          "published": "2026-12-21T03:07:53Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Sources: Jags lose another offensive tackle as Van Lanen has fractured ankle",
+          "description": "Jaguars offensive tackle Cole Van Lanen suffered a fractured ankle Sunday, sources told NFL Network's Ian Rapoport and Mike Garafolo.",
+          "published": "Mon, 21 Dec 2026 15:21:08 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Let's stack 12 contenders by hypothetical chances to beat the 49ers, from the Steelers to the Chiefs",
+          "description": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+          "published": "Mon, 21 Dec 2026 10:14:51 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "fracture",
+          "ankle"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ten",
+      "team_name": "Tennessee Titans",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Source: Titans WR Carnell Tate has low-grade ankle sprain, is week-to-week",
+          "description": "Tests on Titans WR Carnell Tate's ankle revealed a low-grade ankle sprain that is expected to leave him week-to-week, a source told ESPN's Adam Schefter.",
+          "published": "2026-12-21T16:15:38Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Source: Titans star rookie WR Tate has low-grade ankle sprain, is week-to-week",
+          "description": "Tests on Titans WR Carnell Tate's ankle revealed a low-grade ankle sprain that is expected to leave him week-to-week, a source told ESPN's Adam Schefter.",
+          "published": "Mon, 21 Dec 2026 15:21:08 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "sprain",
+          "ankle"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "den",
+      "team_name": "Denver Broncos",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 6,
+      "headlines": [
+        {
+          "headline": "What happened to the Raiders' offense in the 4th quarter against Denver?",
+          "description": "Why couldn't the Raiders capitalize on Fernando Mendoza's impressive performance in the fourth quarter?",
+          "published": "2026-12-21T17:00:13Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
+          "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 16.",
+          "published": "2026-12-21T16:11:48Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Broncos grasp for answers to tackling woes as issue sours close call vs. Raiders",
+          "description": "Against the Raiders, the Broncos missed 10 more tackles, upping their league-worst total to 95, 17 more than the next-worst team, the Dolphins, after Sunday's play.",
+          "published": "2026-12-21T03:55:00Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Bo Nix sparks another late stunner, lifting the Broncos past the Raiders 31-30",
+          "description": "\u2014 Even Bo Nix is amazed he and his Denver Broncos teammates keep pulling off these comeback victories, but there seems to be almost an inevitably when they get the ball late and down a possession.",
+          "published": "2026-12-21T03:07:32Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Big wins for Lions, Broncos, Panthers? Questions for the Steelers? Our reporters make sense of Week 15",
+          "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
+          "published": "Mon, 21 Dec 2026 13:43:09 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
+          "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 16.",
+          "published": "Mon, 21 Dec 2026 13:10:43 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "hunger": [
+          "comeback"
+        ],
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": true,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "kc",
+      "team_name": "Kansas City Chiefs",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 5,
+      "headlines": [
+        {
+          "headline": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
+          "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 16.",
+          "published": "2026-12-21T16:11:48Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Patriots-Chiefs betting preview: Tips, analysis and our top prop plays",
+          "description": "Odds, analysis and recommended plays to help you bet Monday night's Patriots-Chiefs game.",
+          "published": "2026-12-21T19:58:24Z",
+          "source": "espn"
+        },
+        {
+          "headline": "How Patrick Mahomes became the Chiefs' best retriever, and why teammates love it",
+          "description": "Over his 10 NFL seasons, Mahomes is known for having developed an innate instinct to collect the ball after the milestone moments of teammates.",
+          "published": "2026-12-21T19:52:39Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Let's stack 12 contenders by hypothetical chances to beat the 49ers, from the Steelers to the Chiefs",
+          "description": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+          "published": "Mon, 21 Dec 2026 10:14:51 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
+          "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 16.",
+          "published": "Mon, 21 Dec 2026 13:10:43 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lv",
+      "team_name": "Las Vegas Raiders",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "What happened to the Raiders' offense in the 4th quarter against Denver?",
+          "description": "Why couldn't the Raiders capitalize on Fernando Mendoza's impressive performance in the fourth quarter?",
+          "published": "2026-12-21T17:00:13Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Broncos grasp for answers to tackling woes as issue sours close call vs. Raiders",
+          "description": "Against the Raiders, the Broncos missed 10 more tackles, upping their league-worst total to 95, 17 more than the next-worst team, the Dolphins, after Sunday's play.",
+          "published": "2026-12-21T03:55:00Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Bo Nix sparks another late stunner, lifting the Broncos past the Raiders 31-30",
+          "description": "\u2014 Even Bo Nix is amazed he and his Denver Broncos teammates keep pulling off these comeback victories, but there seems to be almost an inevitably when they get the ball late and down a possession.",
+          "published": "2026-12-21T03:07:32Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why the Raiders' offense went stagnant despite Fernando Mendoza delivering his best performance",
+          "description": "Why couldn't the Raiders capitalize on Fernando Mendoza's impressive performance in the fourth quarter?",
+          "published": "Mon, 21 Dec 2026 13:50:50 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "hunger": [
+          "comeback"
+        ],
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": true,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lac",
+      "team_name": "Los Angeles Chargers",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
+          "description": "It looks like Dolphins vs. Chargers for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 15.",
+          "published": "2026-12-21T11:00:17Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "dal",
+      "team_name": "Dallas Cowboys",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 5,
+      "headlines": [
+        {
+          "headline": "Stephen A. blasts 'trash' Cowboys for third straight season missing the playoffs",
+          "description": "Stephen A. blasts 'trash' Cowboys for third straight season missing the playoffs",
+          "published": "2026-12-21T15:43:02Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Rex Ryan: Cowboys are the most undisciplined team in the league",
+          "description": "Rex Ryan: Cowboys are the most undisciplined team in the league",
+          "published": "2026-12-21T14:34:49Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Prescott 'frustrated' after Cowboys clinch another losing record",
+          "description": "Dak Prescott reflected on a \"very, very frustrating\" year that began with him putting Super Bowl expectations on the team and ended with a losing record.",
+          "published": "2026-12-21T04:05:13Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Rams' Myles Garrett: Baited Cowboys' Terence Steele into head-butt on 4th down",
+          "description": "Myles Garrett has been around the league long enough to know when it's time to try a veteran move.",
+          "published": "2026-12-21T03:42:31Z",
+          "source": "espn"
+        },
+        {
+          "headline": "'Coach's decision': Cowboys WR Pickens benched for opening series of loss",
+          "description": "Dallas Cowboys receiver George Pickens was disciplined for off-field issues, and was kept off the field for the first series of Sunday's 30-23 loss to the Los Angeles Rams, and after the game, coach Brian Schottenheimer said it was a \"coach's decision.\"",
+          "published": "Mon, 21 Dec 2026 15:21:08 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "positive": [
+          "record"
+        ]
+      },
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "nyg",
+      "team_name": "New York Giants",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Can any NFL team beat the 49ers in the playoffs? Sizing up 12 contenders",
+          "description": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+          "published": "2026-12-21T16:53:00Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Let's stack 12 contenders by hypothetical chances to beat the 49ers, from the Steelers to the Chiefs",
+          "description": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+          "published": "Mon, 21 Dec 2026 10:14:51 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "phi",
+      "team_name": "Philadelphia Eagles",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "wsh",
+      "team_name": "Washington Commanders",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Why fantasy managers should stick with Parker Washington",
+          "description": "Why fantasy managers should stick with Parker Washington",
+          "published": "2026-12-21T00:48:29Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "chi",
+      "team_name": "Chicago Bears",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 3,
+      "headlines": [
+        {
+          "headline": "Can any NFL team beat the 49ers in the playoffs? Sizing up 12 contenders",
+          "description": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+          "published": "2026-12-21T16:53:00Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears",
+          "description": "\u2014 The Detroit Lions got yet another gritty win under coach Dan Campbell.",
+          "published": "2026-12-21T05:58:38Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Let's stack 12 contenders by hypothetical chances to beat the 49ers, from the Steelers to the Chiefs",
+          "description": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+          "published": "Mon, 21 Dec 2026 10:14:51 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "det",
+      "team_name": "Detroit Lions",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 11,
+      "headlines": [
+        {
+          "headline": "Can any NFL team beat the 49ers in the playoffs? Sizing up 12 contenders",
+          "description": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+          "published": "2026-12-21T16:53:00Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Kirk Cousins shoulders blame for interception on Vikings' final offensive play",
+          "description": "Pressured most of the night, Vikings quarterback Kirk Cousins shouldered nearly all the blame for a disastrous final offensive play in Sunday's 27-24 loss to the Lions, an effort that resulted in a game-sealing interception by Detroit safety Andre Cisco.",
+          "published": "2026-12-21T07:08:56Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Lions forge into first-place tie in NFC North, complete season sweep of Vikings",
+          "description": "The Lions used a spirited defensive effort and two touchdowns from Jahmyr Gibbs to grab a key victory over NFC North rival Minnesota.",
+          "published": "2026-12-21T06:19:35Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Detroit Lions vs. Minnesota Vikings: Game Highlights",
+          "description": "Detroit Lions vs. Minnesota Vikings: Game Highlights",
+          "published": "2026-12-21T07:00:38Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears",
+          "description": "\u2014 The Detroit Lions got yet another gritty win under coach Dan Campbell.",
+          "published": "2026-12-21T05:58:38Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Lions' Amon-Ra St. Brown to have rib injury reevaluated Monday",
+          "description": "Lions wide receiver Amon-Ra St. Brown was ruled out of Sunday night's win over the Vikings because of a rib injury.",
+          "published": "2026-12-21T06:43:25Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Lions don't believe WR St. Brown (rib) will be out long term after exiting win",
+          "description": "Lions wide receiver Amon-Ra St. Brown was ruled out of Sunday night's win over the Vikings because of a rib injury.",
+          "published": "Mon, 21 Dec 2026 15:21:08 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Let's stack 12 contenders by hypothetical chances to beat the 49ers, from the Steelers to the Chiefs",
+          "description": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+          "published": "Mon, 21 Dec 2026 10:14:51 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Big wins for Lions, Broncos, Panthers? Questions for the Steelers? Our reporters make sense of Week 15",
+          "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
+          "published": "Mon, 21 Dec 2026 13:43:09 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Pass rush, Jahmyr Gibbs buoy Lions to key NFC North victory over the Vikings",
+          "description": "The Lions used a defensive effort and two touchdowns from Jahmyr Gibbs to grab a victory over the Vikings.",
+          "published": "Mon, 21 Dec 2026 13:50:38 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out",
+          "shoulder",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "gb",
+      "team_name": "Green Bay Packers",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Judging overreactions to NFL Week 15: Panthers, Packers could get hot?",
+          "description": "Are the Panthers set for a playoff run? Are the Jets a year away from crashing the party? Could the Bucs move on from Baker Mayfield? Let's overreact.",
+          "published": "2026-12-21T02:35:55Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "min",
+      "team_name": "Minnesota Vikings",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 8,
+      "headlines": [
+        {
+          "headline": "Are the Vikings Super Bowl contenders or pretenders with Kirk Cousins?",
+          "description": "Are the Vikings Super Bowl contenders or pretenders with Kirk Cousins?",
+          "published": "2026-12-21T15:01:16Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Kirk Cousins shoulders blame for interception on Vikings' final offensive play",
+          "description": "Pressured most of the night, Vikings quarterback Kirk Cousins shouldered nearly all the blame for a disastrous final offensive play in Sunday's 27-24 loss to the Lions, an effort that resulted in a game-sealing interception by Detroit safety Andre Cisco.",
+          "published": "2026-12-21T07:08:56Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Lions forge into first-place tie in NFC North, complete season sweep of Vikings",
+          "description": "The Lions used a spirited defensive effort and two touchdowns from Jahmyr Gibbs to grab a key victory over NFC North rival Minnesota.",
+          "published": "2026-12-21T06:19:35Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Detroit Lions vs. Minnesota Vikings: Game Highlights",
+          "description": "Detroit Lions vs. Minnesota Vikings: Game Highlights",
+          "published": "2026-12-21T07:00:38Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears",
+          "description": "\u2014 The Detroit Lions got yet another gritty win under coach Dan Campbell.",
+          "published": "2026-12-21T05:58:38Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Lions' Amon-Ra St. Brown to have rib injury reevaluated Monday",
+          "description": "Lions wide receiver Amon-Ra St. Brown was ruled out of Sunday night's win over the Vikings because of a rib injury.",
+          "published": "2026-12-21T06:43:25Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Lions don't believe WR St. Brown (rib) will be out long term after exiting win",
+          "description": "Lions wide receiver Amon-Ra St. Brown was ruled out of Sunday night's win over the Vikings because of a rib injury.",
+          "published": "Mon, 21 Dec 2026 15:21:08 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Pass rush, Jahmyr Gibbs buoy Lions to key NFC North victory over the Vikings",
+          "description": "The Lions used a defensive effort and two touchdowns from Jahmyr Gibbs to grab a victory over the Vikings.",
+          "published": "Mon, 21 Dec 2026 13:50:38 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out",
+          "shoulder",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "atl",
+      "team_name": "Atlanta Falcons",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Falcons RB Bijan Robinson has no structural damage in knee",
+          "description": "Falcons running back Bijan Robinson has no structural damage in his knee and is day-to-day. Meanwhile, top wideout Drake London is in the concussion protocol.",
+          "published": "2026-12-21T19:17:22Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Bijan (knee) day-to-day, London in protocol following Falcons win",
+          "description": "Falcons running back Bijan Robinson has no structural damage in his knee and is day-to-day. Meanwhile, top wideout Drake London is in the concussion protocol.",
+          "published": "Mon, 21 Dec 2026 15:21:08 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "concussion",
+          "knee",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "car",
+      "team_name": "Carolina Panthers",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 13,
+      "headlines": [
+        {
+          "headline": "Panthers' Tetairoa McMillan: No way Dave Canales resting me down stretch",
+          "description": "Panthers WR Tetairoa McMillan isn't interested in resting during the final three games of the regular season, even with the Panthers clinching the division.",
+          "published": "2026-12-21T21:54:58Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Can Will Howard carry the Steelers past the Panthers?",
+          "description": "Can Will Howard carry the Steelers past the Panthers? ",
+          "published": "2026-12-21T21:43:30Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
+          "description": "The Steelers will start Will Howard at quarterback on Sunday against the Panthers, coach Mike McCarthy announced Monday.",
+          "published": "2026-12-21T21:35:37Z",
+          "source": "espn"
+        },
+        {
+          "headline": "How dangerous can the Panthers be in the postseason?",
+          "description": "How dangerous can the Panthers be in the postseason?",
+          "published": "2026-12-21T15:01:49Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Can any NFL team beat the 49ers in the playoffs? Sizing up 12 contenders",
+          "description": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+          "published": "2026-12-21T16:53:00Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Fantasy winners and losers: Panthers deliver in big way; Taylor, Warren go quiet",
+          "description": "Tetairoa McMillian, Caleb Williams and Josh Allen propelled fantasy teams in Week 15, while CeeDee Lamb, Jonathan Taylor and Jaylen Warren were among the biggest disappointments.",
+          "published": "2026-12-21T01:46:23Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Judging overreactions to NFL Week 15: Panthers, Packers could get hot?",
+          "description": "Are the Panthers set for a playoff run? Are the Jets a year away from crashing the party? Could the Bucs move on from Baker Mayfield? Let's overreact.",
+          "published": "2026-12-21T02:35:55Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Panthers resurface Bengals' Ja'Marr Chase quote, headline NFL Week 15 trolls",
+          "description": "The trolls came out in bunches during Week 15 of the NFL season, led by the Carolina Panthers.",
+          "published": "2026-12-21T01:55:19Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Steelers turning to Howard as QB1 with Rudolph out with hamstring injury",
+          "description": "The Steelers will start Will Howard at quarterback on Sunday against the Panthers, coach Mike McCarthy announced Monday.",
+          "published": "Mon, 21 Dec 2026 16:14:19 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "\ud83d\ude3a 'Top Cats': Panthers resurface Ja'Marr Chase quote, troll Bengals multiple times",
+          "description": "The trolls came out in bunches during Week 15 of the NFL season, led by the Carolina Panthers.",
+          "published": "Mon, 21 Dec 2026 15:21:08 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury",
+          "out",
+          "hamstring",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "no",
+      "team_name": "New Orleans Saints",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+          "description": "The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
+          "published": "2026-12-21T02:05:30Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+          "description": "The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
+          "published": "Mon, 21 Dec 2026 13:50:50 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "tb",
+      "team_name": "Tampa Bay Buccaneers",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+          "description": "The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
+          "published": "2026-12-21T02:05:30Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Judging overreactions to NFL Week 15: Panthers, Packers could get hot?",
+          "description": "Are the Panthers set for a playoff run? Are the Jets a year away from crashing the party? Could the Bucs move on from Baker Mayfield? Let's overreact.",
+          "published": "2026-12-21T02:35:55Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Debating Week 15 overreactions: Playoff win coming for Carolina?",
+          "description": "Are the Panthers set for a playoff run? Are the Jets a year away from crashing the party? Will the Bucs have a new QB? Let's overreact to Week 15.",
+          "published": "Mon, 21 Dec 2026 13:43:09 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+          "description": "The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
+          "published": "Mon, 21 Dec 2026 13:50:50 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ari",
+      "team_name": "Arizona Cardinals",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lar",
+      "team_name": "Los Angeles Rams",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "WR Davante Adams to return to practice, Rams hopeful he can play vs. Seahawks",
+          "description": "Rams WR Davante Adams will return to practice this week with the \"hope that he's going to maybe be able to play on Friday\" against the Seahawks.",
+          "published": "2026-12-21T17:41:40Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Rams' Myles Garrett: Baited Cowboys' Terence Steele into head-butt on 4th down",
+          "description": "Myles Garrett has been around the league long enough to know when it's time to try a veteran move.",
+          "published": "2026-12-21T03:42:31Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Rams hopeful Adams can play vs. Seahawks with WR returning to practice",
+          "description": "Rams WR Davante Adams will return to practice this week with the \"hope that he's going to maybe be able to play on Friday\" against the Seahawks.",
+          "published": "Mon, 21 Dec 2026 15:21:08 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "'Coach's decision': Cowboys WR Pickens benched for opening series of loss",
+          "description": "Dallas Cowboys receiver George Pickens was disciplined for off-field issues, and was kept off the field for the first series of Sunday's 30-23 loss to the Los Angeles Rams, and after the game, coach Brian Schottenheimer said it was a \"coach's decision.\"",
+          "published": "Mon, 21 Dec 2026 15:21:08 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sf",
+      "team_name": "San Francisco 49ers",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
+          "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 16.",
+          "published": "2026-12-21T16:11:48Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Can any NFL team beat the 49ers in the playoffs? Sizing up 12 contenders",
+          "description": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+          "published": "2026-12-21T16:53:00Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Let's stack 12 contenders by hypothetical chances to beat the 49ers, from the Steelers to the Chiefs",
+          "description": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+          "published": "Mon, 21 Dec 2026 10:14:51 EST",
+          "source": "espn_rss"
+        },
+        {
+          "headline": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
+          "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 16.",
+          "published": "Mon, 21 Dec 2026 13:10:43 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sea",
+      "team_name": "Seattle Seahawks",
+      "scanned_at": "2026-12-21 21:58:27 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "WR Davante Adams to return to practice, Rams hopeful he can play vs. Seahawks",
+          "description": "Rams WR Davante Adams will return to practice this week with the \"hope that he's going to maybe be able to play on Friday\" against the Seahawks.",
+          "published": "2026-12-21T17:41:40Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Rams hopeful Adams can play vs. Seahawks with WR returning to practice",
+          "description": "Rams WR Davante Adams will return to practice this week with the \"hope that he's going to maybe be able to play on Friday\" against the Seahawks.",
+          "published": "Mon, 21 Dec 2026 15:21:08 EST",
+          "source": "espn_rss"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
         "distraction": false,
         "trade": false,
         "coach": false,
