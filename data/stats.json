@@ -47,38 +47,38 @@
   },
   "modifier_accuracy": {
     "practice_trajectory": {
-      "data_points": 26,
-      "correct": 15,
-      "accuracy": 57.7,
-      "status": "validated",
+      "data_points": 35,
+      "correct": 16,
+      "accuracy": 45.7,
+      "status": "weak",
       "note": "Minimum 10 data points before validation"
     },
     "mbti_adjustment": {
-      "data_points": 26,
-      "correct": 15,
-      "accuracy": 57.7,
-      "status": "validated",
+      "data_points": 35,
+      "correct": 16,
+      "accuracy": 45.7,
+      "status": "weak",
       "note": "Minimum 10 data points before validation"
     },
     "coach_compatibility": {
-      "data_points": 26,
-      "correct": 15,
-      "accuracy": 57.7,
-      "status": "validated",
+      "data_points": 35,
+      "correct": 16,
+      "accuracy": 45.7,
+      "status": "weak",
       "note": "Minimum 10 data points before validation"
     },
     "relationship_web": {
-      "data_points": 26,
-      "correct": 15,
-      "accuracy": 57.7,
-      "status": "validated",
+      "data_points": 35,
+      "correct": 16,
+      "accuracy": 45.7,
+      "status": "weak",
       "note": "Minimum 10 data points before validation"
     },
     "weather": {
-      "data_points": 19,
-      "correct": 12,
-      "accuracy": 63.2,
-      "status": "validated",
+      "data_points": 28,
+      "correct": 13,
+      "accuracy": 46.4,
+      "status": "weak",
       "note": "Minimum 10 data points before validation"
     }
   },

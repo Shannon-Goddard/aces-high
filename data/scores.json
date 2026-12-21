@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16 01:47:17 UTC",
+  "fetched_at": "2026-12-21 14:51:10 UTC",
   "games": {
     "wsh@nyg": {
       "home_slug": "nyg",
@@ -649,6 +649,182 @@
       "state": "post",
       "game_time": "2026-12-14T01:20Z",
       "espn_id": "401873122"
+    },
+    "ne@kc": {
+      "home_slug": "kc",
+      "away_slug": "ne",
+      "home_team": "Kansas City Chiefs",
+      "away_team": "New England Patriots",
+      "home_score": 0,
+      "away_score": 0,
+      "state": "pre",
+      "game_time": "2026-12-22T01:15Z",
+      "espn_id": "401873139"
+    },
+    "sf@lac": {
+      "home_slug": "lac",
+      "away_slug": "sf",
+      "home_team": "Los Angeles Chargers",
+      "away_team": "San Francisco 49ers",
+      "home_score": 21,
+      "away_score": 31,
+      "state": "post",
+      "game_time": "2026-12-18T01:15Z",
+      "espn_id": "401873124"
+    },
+    "sea@phi": {
+      "home_slug": "phi",
+      "away_slug": "sea",
+      "home_team": "Philadelphia Eagles",
+      "away_team": "Seattle Seahawks",
+      "home_score": 17,
+      "away_score": 25,
+      "state": "post",
+      "game_time": "2026-12-19T22:00Z",
+      "espn_id": "401873125"
+    },
+    "chi@buf": {
+      "home_slug": "buf",
+      "away_slug": "chi",
+      "home_team": "Buffalo Bills",
+      "away_team": "Chicago Bears",
+      "home_score": 34,
+      "away_score": 28,
+      "state": "post",
+      "game_time": "2026-12-20T01:20Z",
+      "espn_id": "401873126"
+    },
+    "mia@gb": {
+      "home_slug": "gb",
+      "away_slug": "mia",
+      "home_team": "Green Bay Packers",
+      "away_team": "Miami Dolphins",
+      "home_score": 28,
+      "away_score": 7,
+      "state": "post",
+      "game_time": "2026-12-20T18:00Z",
+      "espn_id": "401873133"
+    },
+    "ind@ten": {
+      "home_slug": "ten",
+      "away_slug": "ind",
+      "home_team": "Tennessee Titans",
+      "away_team": "Indianapolis Colts",
+      "home_score": 20,
+      "away_score": 14,
+      "state": "post",
+      "game_time": "2026-12-20T18:00Z",
+      "espn_id": "401873131"
+    },
+    "cle@nyg": {
+      "home_slug": "nyg",
+      "away_slug": "cle",
+      "home_team": "New York Giants",
+      "away_team": "Cleveland Browns",
+      "home_score": 21,
+      "away_score": 13,
+      "state": "post",
+      "game_time": "2026-12-20T18:00Z",
+      "espn_id": "401873130"
+    },
+    "bal@pit": {
+      "home_slug": "pit",
+      "away_slug": "bal",
+      "home_team": "Pittsburgh Steelers",
+      "away_team": "Baltimore Ravens",
+      "home_score": 13,
+      "away_score": 13,
+      "state": "post",
+      "game_time": "2026-12-20T18:00Z",
+      "espn_id": "401873128"
+    },
+    "no@tb": {
+      "home_slug": "tb",
+      "away_slug": "no",
+      "home_team": "Tampa Bay Buccaneers",
+      "away_team": "New Orleans Saints",
+      "home_score": 20,
+      "away_score": 32,
+      "state": "post",
+      "game_time": "2026-12-20T18:00Z",
+      "espn_id": "401873134"
+    },
+    "atl@wsh": {
+      "home_slug": "wsh",
+      "away_slug": "atl",
+      "home_team": "Washington Commanders",
+      "away_team": "Atlanta Falcons",
+      "home_score": 21,
+      "away_score": 22,
+      "state": "post",
+      "game_time": "2026-12-20T18:00Z",
+      "espn_id": "401873127"
+    },
+    "cin@car": {
+      "home_slug": "car",
+      "away_slug": "cin",
+      "home_team": "Carolina Panthers",
+      "away_team": "Cincinnati Bengals",
+      "home_score": 45,
+      "away_score": 20,
+      "state": "post",
+      "game_time": "2026-12-20T18:00Z",
+      "espn_id": "401873129"
+    },
+    "jax@hou": {
+      "home_slug": "hou",
+      "away_slug": "jax",
+      "home_team": "Houston Texans",
+      "away_team": "Jacksonville Jaguars",
+      "home_score": 10,
+      "away_score": 16,
+      "state": "post",
+      "game_time": "2026-12-20T18:00Z",
+      "espn_id": "401873132"
+    },
+    "nyj@ari": {
+      "home_slug": "ari",
+      "away_slug": "nyj",
+      "home_team": "Arizona Cardinals",
+      "away_team": "New York Jets",
+      "home_score": 14,
+      "away_score": 35,
+      "state": "post",
+      "game_time": "2026-12-20T21:05Z",
+      "espn_id": "401873135"
+    },
+    "den@lv": {
+      "home_slug": "lv",
+      "away_slug": "den",
+      "home_team": "Las Vegas Raiders",
+      "away_team": "Denver Broncos",
+      "home_score": 30,
+      "away_score": 31,
+      "state": "post",
+      "game_time": "2026-12-20T21:25Z",
+      "espn_id": "401873137"
+    },
+    "dal@lar": {
+      "home_slug": "lar",
+      "away_slug": "dal",
+      "home_team": "Los Angeles Rams",
+      "away_team": "Dallas Cowboys",
+      "home_score": 30,
+      "away_score": 23,
+      "state": "post",
+      "game_time": "2026-12-20T21:25Z",
+      "espn_id": "401873136"
+    },
+    "det@min": {
+      "home_slug": "min",
+      "away_slug": "det",
+      "home_team": "Minnesota Vikings",
+      "away_team": "Detroit Lions",
+      "home_score": 24,
+      "away_score": 27,
+      "state": "post",
+      "game_time": "2026-12-21T01:20Z",
+      "espn_id": "401873138"
     }
   }
 }
