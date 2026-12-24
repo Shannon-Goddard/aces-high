@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 19:50:45 UTC",
+  "last_updated": "2026-12-24 19:51:41 UTC",
   "news": [
     {
       "team_slug": "buf",
@@ -30014,6 +30014,1023 @@
       "silence_reason": "no_negative_keywords",
       "flags": {
         "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "buf",
+      "team_name": "Buffalo Bills",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 5,
+      "headlines": [
+        {
+          "headline": "Best bets and top prop plays for Bills-Broncos on Christmas Day",
+          "description": "Odds, analysis and picks to help you bet Bills-Broncos on Friday afternoon.",
+          "published": "2026-12-24T19:20:46Z",
+          "source": "espn"
+        },
+        {
+          "headline": "A year after wild OT playoff finish, Broncos' Bo Nix and Bills' Josh Allen hit their stride again",
+          "description": "\u2014 Heading into the Christmas Day showdown with Josh Allen and the Buffalo Bills, Denver Broncos quarterback Bo Nix finally looks like he's all the...",
+          "published": "2026-12-24T17:06:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why Louis Riddick expects Bills to represent AFC in the Super Bowl",
+          "description": "Why Louis Riddick expects Bills to represent AFC in the Super Bowl",
+          "published": "2026-12-24T15:05:40Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
+          "description": "Get ready for Bills-Broncos, 49ers-Chiefs and more. We have picks, predictions and more for the 16 games this week -- including three Christmas Day matchups.",
+          "published": "2026-12-24T11:35:19Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+          "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+          "published": "2026-12-24T14:05:09Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back",
+          "illness"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "mia",
+      "team_name": "Miami Dolphins",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Packers' Ty'Ron Hopper gets new teeth, vows to use mouthguard",
+          "description": "Packers linebacker Ty'Ron Hopper, who had his front teeth knocked out in Sunday's win over the Dolphins, said he'll never play without a mouthguard again.",
+          "published": "2026-12-24T02:29:38Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ne",
+      "team_name": "New England Patriots",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Chiefs workers reportedly receive holiday bonus from Taylor Swift",
+          "description": "The pop superstar was in attendance for the Kansas City Chiefs' loss to the New England Patriots on \"Monday Night Football.\"",
+          "published": "2026-12-23T22:02:09Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyj",
+      "team_name": "New York Jets",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Jerome Barkum, whose TD ended Jets' playoff drought in 1981, dies at 76",
+          "description": "Jerome Barkum, who played his entire 12-year career with the Jets and scored one of the most memorable TDs in franchise history, has died at the age of 76.",
+          "published": "2026-12-24T16:02:11Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "bal",
+      "team_name": "Baltimore Ravens",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cin",
+      "team_name": "Cincinnati Bengals",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Bengals see Week 16 matchup against Colts as the start of their playoff drive",
+          "description": "\u2014 The Cincinnati Bengals certainly understand how critical this week's game at Indianapolis could be.",
+          "published": "2026-12-24T19:01:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Joe Burrow gives Christmas gift to offensive linemen centuries in the making",
+          "description": "The Cincinnati Bengals QB had previously given samurai swords and fossils to his protectors.",
+          "published": "2026-12-24T00:01:00Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "cle",
+      "team_name": "Cleveland Browns",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "How Shedeur Sanders can secure Browns' QB job moving forward",
+          "description": "How Shedeur Sanders can secure Browns' QB job moving forward",
+          "published": "2026-12-24T14:30:01Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "pit",
+      "team_name": "Pittsburgh Steelers",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
+          "description": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
+          "published": "2026-12-24T01:30:08Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
+          "description": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard.",
+          "published": "2026-12-23T21:39:48Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ],
+        "positive": [
+          "signed",
+          "focused"
+        ],
+        "trade": [
+          "signed"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": true
+      }
+    },
+    {
+      "team_slug": "hou",
+      "team_name": "Houston Texans",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "Best bets for Texans-Eagles on Christmas Eve: Tips, analysis and prop plays",
+          "description": "Odds, analysis and recommended plays to help you bet Thursday night's game between the Texans and Eagles.",
+          "published": "2026-12-24T16:29:32Z",
+          "source": "espn"
+        },
+        {
+          "headline": "What awaits Nick Sirianni after most tumultuous season under his watch?",
+          "description": "The coach's fate hangs in the balance as the Eagles sit at 4-10 ahead of Thursday's game against the Texans.",
+          "published": "2026-12-24T11:00:09Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Losses continue to pile up for Texans' inexplicable season",
+          "description": "Houston has been eliminated from the playoffs and will have its first losing season under coach DeMeco Ryans.",
+          "published": "2026-12-24T11:00:29Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Eagles host Texans in Christmas Eve matchup of teams eliminated from playoff race",
+          "description": "\u2014 The Philadelphia Eagles' final home game of the regular season is usually one of coronation, celebration and the anticipation of the playoffs ahead.",
+          "published": "2026-12-23T23:35:45Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ind",
+      "team_name": "Indianapolis Colts",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Bengals see Week 16 matchup against Colts as the start of their playoff drive",
+          "description": "\u2014 The Cincinnati Bengals certainly understand how critical this week's game at Indianapolis could be.",
+          "published": "2026-12-24T19:01:33Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "jax",
+      "team_name": "Jacksonville Jaguars",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ten",
+      "team_name": "Tennessee Titans",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Packers-Bears rivalry has a different look for the second meeting of the season",
+          "description": "\u2014 Micah Parsons missed Green Bay's first game of the season against Chicago. Same for Caleb Williams and Kyle Monangai of the Bears. Jeffery Simmons was playing for Tennessee the last time the teams faced each other.",
+          "published": "2026-12-24T19:03:33Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "den",
+      "team_name": "Denver Broncos",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "Best bets and top prop plays for Bills-Broncos on Christmas Day",
+          "description": "Odds, analysis and picks to help you bet Bills-Broncos on Friday afternoon.",
+          "published": "2026-12-24T19:20:46Z",
+          "source": "espn"
+        },
+        {
+          "headline": "A year after wild OT playoff finish, Broncos' Bo Nix and Bills' Josh Allen hit their stride again",
+          "description": "\u2014 Heading into the Christmas Day showdown with Josh Allen and the Buffalo Bills, Denver Broncos quarterback Bo Nix finally looks like he's all the...",
+          "published": "2026-12-24T17:06:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
+          "description": "Get ready for Bills-Broncos, 49ers-Chiefs and more. We have picks, predictions and more for the 16 games this week -- including three Christmas Day matchups.",
+          "published": "2026-12-24T11:35:19Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+          "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+          "published": "2026-12-24T14:05:09Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back",
+          "illness"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "kc",
+      "team_name": "Kansas City Chiefs",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
+          "description": "Get ready for Bills-Broncos, 49ers-Chiefs and more. We have picks, predictions and more for the 16 games this week -- including three Christmas Day matchups.",
+          "published": "2026-12-24T11:35:19Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Chiefs workers reportedly receive holiday bonus from Taylor Swift",
+          "description": "The pop superstar was in attendance for the Kansas City Chiefs' loss to the New England Patriots on \"Monday Night Football.\"",
+          "published": "2026-12-23T22:02:09Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lv",
+      "team_name": "Las Vegas Raiders",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lac",
+      "team_name": "Los Angeles Chargers",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Shane Day says Chargers 'need to fix' turnover issue",
+          "description": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+          "published": "2026-12-24T02:43:16Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "coach": [
+          "interim"
+        ]
+      },
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": true,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "dal",
+      "team_name": "Dallas Cowboys",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Cowboys' Jerry Jones laments 'bum rap' about spending on coaches",
+          "description": "Cowboys owner Jerry Jones said he has a \"bum rap\" about not spending money on coaching and that nobody in the NFL has spent more than he has.",
+          "published": "2026-12-24T19:48:55Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Cowboys' CeeDee Lamb upset he has been fined 'well over' $200K",
+          "description": "Cowboys wide receiver CeeDee Lamb voiced his frustration about continually being fined by the NFL this season, saying, \"If you don't want me here just say dat.\"",
+          "published": "2026-12-24T18:26:58Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "distraction": [
+          "fined"
+        ],
+        "injury": [
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": true,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "nyg",
+      "team_name": "New York Giants",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "'Mr. Irrelevant': John Tuggle's story delivers as a Giants tear-jerker",
+          "description": "Onetime New York Giants fullback and special-teamer John Tuggle is the subject of a new movie being released in theaters nationwide on Christmas Day.",
+          "published": "2026-12-24T15:06:29Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Giants' Dart works on side with trainers, but return unlikely",
+          "description": "Giants quarterback Jaxson Dart worked on the side with trainers Wednesday during his first practice since injuring his knee in Week 2 in his latest step in rehab.",
+          "published": "2026-12-23T22:45:59Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "knee",
+          "back"
+        ],
+        "trade": [
+          "released"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "phi",
+      "team_name": "Philadelphia Eagles",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 4,
+      "headlines": [
+        {
+          "headline": "Best bets for Texans-Eagles on Christmas Eve: Tips, analysis and prop plays",
+          "description": "Odds, analysis and recommended plays to help you bet Thursday night's game between the Texans and Eagles.",
+          "published": "2026-12-24T16:29:32Z",
+          "source": "espn"
+        },
+        {
+          "headline": "What awaits Nick Sirianni after most tumultuous season under his watch?",
+          "description": "The coach's fate hangs in the balance as the Eagles sit at 4-10 ahead of Thursday's game against the Texans.",
+          "published": "2026-12-24T11:00:09Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Eagles host Texans in Christmas Eve matchup of teams eliminated from playoff race",
+          "description": "\u2014 The Philadelphia Eagles' final home game of the regular season is usually one of coronation, celebration and the anticipation of the playoffs ahead.",
+          "published": "2026-12-23T23:35:45Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
+          "description": "The Eagles placed Saquon Barkley on IR, bringing the star RB's injury-plagued season to an end.",
+          "published": "2026-12-23T22:33:21Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injury"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "wsh",
+      "team_name": "Washington Commanders",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Cousins and the Vikings have a turnover problem that will be tested by the ball-hawking Commanders",
+          "description": "\u2014 The 15th-year veteran version of Kirk Cousins the Minnesota Vikings welcomed back in an emergency midseason trade has revived their foundational downfield passing attack with more outward...",
+          "published": "2026-12-24T18:22:39Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ],
+        "trade": [
+          "trade"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "chi",
+      "team_name": "Chicago Bears",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 5,
+      "headlines": [
+        {
+          "headline": "Packers-Bears rivalry has a different look for the second meeting of the season",
+          "description": "\u2014 Micah Parsons missed Green Bay's first game of the season against Chicago. Same for Caleb Williams and Kyle Monangai of the Bears. Jeffery Simmons was playing for Tennessee the last time the teams faced each other.",
+          "published": "2026-12-24T19:03:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Best bets and top prop plays for Packers-Bears on Christmas Day",
+          "description": "Odds, analysis and picks to help you bet Friday's Packers-Bears tilt.",
+          "published": "2026-12-24T16:29:30Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why Peter Schrager expects Bears to 'throttle' the Packers",
+          "description": "Why Peter Schrager expects Bears to 'throttle' the Packers",
+          "published": "2026-12-24T16:24:49Z",
+          "source": "espn"
+        },
+        {
+          "headline": "What's happened to the Bears' running game?",
+          "description": "What was once the NFL's top rushing attack, led by D'Andre Swift and Kyle Monangai, has fallen into mediocrity.",
+          "published": "2026-12-24T14:10:34Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
+          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
+          "published": "2026-12-24T03:26:36Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "det",
+      "team_name": "Detroit Lions",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "gb",
+      "team_name": "Green Bay Packers",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 5,
+      "headlines": [
+        {
+          "headline": "Packers-Bears rivalry has a different look for the second meeting of the season",
+          "description": "\u2014 Micah Parsons missed Green Bay's first game of the season against Chicago. Same for Caleb Williams and Kyle Monangai of the Bears. Jeffery Simmons was playing for Tennessee the last time the teams faced each other.",
+          "published": "2026-12-24T19:03:33Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Best bets and top prop plays for Packers-Bears on Christmas Day",
+          "description": "Odds, analysis and picks to help you bet Friday's Packers-Bears tilt.",
+          "published": "2026-12-24T16:29:30Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Why Peter Schrager expects Bears to 'throttle' the Packers",
+          "description": "Why Peter Schrager expects Bears to 'throttle' the Packers",
+          "published": "2026-12-24T16:24:49Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
+          "description": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
+          "published": "2026-12-24T03:26:36Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Packers' Ty'Ron Hopper gets new teeth, vows to use mouthguard",
+          "description": "Packers linebacker Ty'Ron Hopper, who had his front teeth knocked out in Sunday's win over the Dolphins, said he'll never play without a mouthguard again.",
+          "published": "2026-12-24T02:29:38Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "min",
+      "team_name": "Minnesota Vikings",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Cousins and the Vikings have a turnover problem that will be tested by the ball-hawking Commanders",
+          "description": "\u2014 The 15th-year veteran version of Kirk Cousins the Minnesota Vikings welcomed back in an emergency midseason trade has revived their foundational downfield passing attack with more outward...",
+          "published": "2026-12-24T18:22:39Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "out",
+          "back"
+        ],
+        "trade": [
+          "trade"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": true,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "atl",
+      "team_name": "Atlanta Falcons",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Daniel Jones takes reins as Falcons' QB1 with focus on Sunday vs. Bucs, future",
+          "description": "Daniel Jones will make his debut as the starting quarterback of the Falcons on Sunday with an eye toward the future.",
+          "published": "2026-12-23T22:48:46Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "car",
+      "team_name": "Carolina Panthers",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "no",
+      "team_name": "New Orleans Saints",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "tb",
+      "team_name": "Tampa Bay Buccaneers",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Daniel Jones takes reins as Falcons' QB1 with focus on Sunday vs. Bucs, future",
+          "description": "Daniel Jones will make his debut as the starting quarterback of the Falcons on Sunday with an eye toward the future.",
+          "published": "2026-12-23T22:48:46Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "back"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "ari",
+      "team_name": "Arizona Cardinals",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 0,
+      "headlines": [],
+      "keywords_found": {},
+      "silence_bonus": true,
+      "silence_reason": "no_headlines",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "lar",
+      "team_name": "Los Angeles Rams",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Best bets and top prop plays for Rams-Seahawks on Christmas Day",
+          "description": "Odds, analysis and picks to help you bet Rams-Seahawks on Friday night.",
+          "published": "2026-12-24T18:03:04Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks",
+          "description": "Rams wide receiver Davante Adams will not be activated from injured reserve this week, sidelining him for Friday's game against the Seahawks.",
+          "published": "2026-12-24T00:49:27Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injured",
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
+        "distraction": false,
+        "trade": false,
+        "coach": false,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sf",
+      "team_name": "San Francisco 49ers",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
+          "description": "Get ready for Bills-Broncos, 49ers-Chiefs and more. We have picks, predictions and more for the 16 games this week -- including three Christmas Day matchups.",
+          "published": "2026-12-24T11:35:19Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Shane Day says Chargers 'need to fix' turnover issue",
+          "description": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+          "published": "2026-12-24T02:43:16Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "coach": [
+          "interim"
+        ]
+      },
+      "silence_bonus": true,
+      "silence_reason": "no_negative_keywords",
+      "flags": {
+        "injury": false,
+        "distraction": false,
+        "trade": false,
+        "coach": true,
+        "hunger": false,
+        "positive": false
+      }
+    },
+    {
+      "team_slug": "sea",
+      "team_name": "Seattle Seahawks",
+      "scanned_at": "2026-12-24 19:51:41 UTC",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Best bets and top prop plays for Rams-Seahawks on Christmas Day",
+          "description": "Odds, analysis and picks to help you bet Rams-Seahawks on Friday night.",
+          "published": "2026-12-24T18:03:04Z",
+          "source": "espn"
+        },
+        {
+          "headline": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks",
+          "description": "Rams wide receiver Davante Adams will not be activated from injured reserve this week, sidelining him for Friday's game against the Seahawks.",
+          "published": "2026-12-24T00:49:27Z",
+          "source": "espn"
+        }
+      ],
+      "keywords_found": {
+        "injury": [
+          "injured",
+          "out"
+        ]
+      },
+      "silence_bonus": false,
+      "silence_reason": null,
+      "flags": {
+        "injury": true,
         "distraction": false,
         "trade": false,
         "coach": false,
