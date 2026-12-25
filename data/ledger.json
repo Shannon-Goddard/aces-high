@@ -3759,6 +3759,484 @@
       "actual_spread": null,
       "actual_total": null,
       "lesson": null
+    },
+    {
+      "bet_id": "e5dd9cc3fd5452d55c250949e946743d",
+      "game_id": "e5dd9cc3fd5452d55c250949e946743d",
+      "week": 18,
+      "game_date": "2027-01-03",
+      "home_team": "Atlanta Falcons",
+      "away_team": "New Orleans Saints",
+      "home_slug": "atl",
+      "away_slug": "no",
+      "confidence": 48,
+      "edge_score": -2.0,
+      "pick_team": "New Orleans Saints",
+      "pick_side": "away",
+      "pick_type": "underdog",
+      "spread_pick": "away",
+      "spread_value": 1.5,
+      "spread_odds": -110,
+      "spread_result": null,
+      "moneyline_pick": "away",
+      "moneyline_value": null,
+      "moneyline_odds": -110,
+      "moneyline_result": null,
+      "over_under_pick": null,
+      "over_under_value": null,
+      "over_under_odds": null,
+      "over_under_result": null,
+      "modifiers_applied": {
+        "weather": {
+          "dome": true,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": null,
+          "notes": [
+            "dome \u2014 no weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0062,
+          "role_fit_mult": 1.0158
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      },
+      "status": "open",
+      "opened_at": "2026-12-25 23:50 UTC",
+      "closed_at": null,
+      "actual_score": null,
+      "actual_spread": null,
+      "actual_total": null,
+      "lesson": null
+    },
+    {
+      "bet_id": "b009f04b4f61b264a5163157c3439dc1",
+      "game_id": "b009f04b4f61b264a5163157c3439dc1",
+      "week": 18,
+      "game_date": "2027-01-03",
+      "home_team": "Carolina Panthers",
+      "away_team": "Seattle Seahawks",
+      "home_slug": "car",
+      "away_slug": "sea",
+      "confidence": 61,
+      "edge_score": 11.0,
+      "pick_team": "Carolina Panthers",
+      "pick_side": "home",
+      "pick_type": "underdog",
+      "spread_pick": "home",
+      "spread_value": 3.5,
+      "spread_odds": -110,
+      "spread_result": null,
+      "moneyline_pick": "home",
+      "moneyline_value": null,
+      "moneyline_odds": -110,
+      "moneyline_result": null,
+      "over_under_pick": null,
+      "over_under_value": null,
+      "over_under_odds": null,
+      "over_under_result": null,
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": {
+            "temp_f": 47.5,
+            "wind_mph": 5.3,
+            "precip_in": 0.0,
+            "condition": "partly_cloudy",
+            "wmo_code": 3
+          },
+          "notes": [
+            "no significant weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0042,
+          "role_fit_mult": 1.0078
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      },
+      "status": "open",
+      "opened_at": "2026-12-25 23:50 UTC",
+      "closed_at": null,
+      "actual_score": null,
+      "actual_spread": null,
+      "actual_total": null,
+      "lesson": null
+    },
+    {
+      "bet_id": "419106b9bcc9f7ef39cfc2d1ee9a3f87",
+      "game_id": "419106b9bcc9f7ef39cfc2d1ee9a3f87",
+      "week": 18,
+      "game_date": "2027-01-03",
+      "home_team": "Tampa Bay Buccaneers",
+      "away_team": "Los Angeles Rams",
+      "home_slug": "tb",
+      "away_slug": "lar",
+      "confidence": 70,
+      "edge_score": 19.7,
+      "pick_team": "Tampa Bay Buccaneers",
+      "pick_side": "home",
+      "pick_type": "underdog",
+      "spread_pick": "home",
+      "spread_value": 4.5,
+      "spread_odds": -110,
+      "spread_result": null,
+      "moneyline_pick": "home",
+      "moneyline_value": null,
+      "moneyline_odds": -110,
+      "moneyline_result": null,
+      "over_under_pick": null,
+      "over_under_value": null,
+      "over_under_odds": null,
+      "over_under_result": null,
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": {
+            "temp_f": 70.4,
+            "wind_mph": 10.1,
+            "precip_in": 0.0,
+            "condition": "partly_cloudy",
+            "wmo_code": 3
+          },
+          "notes": [
+            "no significant weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0084,
+          "role_fit_mult": 1.0112
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      },
+      "status": "open",
+      "opened_at": "2026-12-25 23:50 UTC",
+      "closed_at": null,
+      "actual_score": null,
+      "actual_spread": null,
+      "actual_total": null,
+      "lesson": null
+    },
+    {
+      "bet_id": "bfe51fa0034c9d22a69ffd80e2d717f5",
+      "game_id": "bfe51fa0034c9d22a69ffd80e2d717f5",
+      "week": 18,
+      "game_date": "2027-01-03",
+      "home_team": "New York Jets",
+      "away_team": "Minnesota Vikings",
+      "home_slug": "nyj",
+      "away_slug": "min",
+      "confidence": 63,
+      "edge_score": 13.3,
+      "pick_team": "New York Jets",
+      "pick_side": "home",
+      "pick_type": "underdog",
+      "spread_pick": "home",
+      "spread_value": 3.5,
+      "spread_odds": -110,
+      "spread_result": null,
+      "moneyline_pick": "home",
+      "moneyline_value": null,
+      "moneyline_odds": -110,
+      "moneyline_result": null,
+      "over_under_pick": null,
+      "over_under_value": null,
+      "over_under_odds": null,
+      "over_under_result": null,
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": {
+            "temp_f": 40.2,
+            "wind_mph": 8.6,
+            "precip_in": 0.0,
+            "condition": "clear",
+            "wmo_code": 0
+          },
+          "notes": [
+            "no significant weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0088,
+          "role_fit_mult": 1.0141
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      },
+      "status": "open",
+      "opened_at": "2026-12-25 23:50 UTC",
+      "closed_at": null,
+      "actual_score": null,
+      "actual_spread": null,
+      "actual_total": null,
+      "lesson": null
+    },
+    {
+      "bet_id": "d0ffa5ed13cbd7610f9176041464404a",
+      "game_id": "d0ffa5ed13cbd7610f9176041464404a",
+      "week": 18,
+      "game_date": "2027-01-03",
+      "home_team": "Tennessee Titans",
+      "away_team": "Pittsburgh Steelers",
+      "home_slug": "ten",
+      "away_slug": "pit",
+      "confidence": 57,
+      "edge_score": 6.7,
+      "pick_team": "Tennessee Titans",
+      "pick_side": "home",
+      "pick_type": "underdog",
+      "spread_pick": "home",
+      "spread_value": 2.0,
+      "spread_odds": -110,
+      "spread_result": null,
+      "moneyline_pick": "home",
+      "moneyline_value": null,
+      "moneyline_odds": -110,
+      "moneyline_result": null,
+      "over_under_pick": null,
+      "over_under_value": null,
+      "over_under_odds": null,
+      "over_under_result": null,
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": {
+            "temp_f": 63.3,
+            "wind_mph": 10.7,
+            "precip_in": 0.0,
+            "condition": "partly_cloudy",
+            "wmo_code": 3
+          },
+          "notes": [
+            "no significant weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.007,
+          "role_fit_mult": 1.0062
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      },
+      "status": "open",
+      "opened_at": "2026-12-25 23:50 UTC",
+      "closed_at": null,
+      "actual_score": null,
+      "actual_spread": null,
+      "actual_total": null,
+      "lesson": null
+    },
+    {
+      "bet_id": "08abdb683fcb6d77f66baed136f47283",
+      "game_id": "08abdb683fcb6d77f66baed136f47283",
+      "week": 18,
+      "game_date": "2027-01-03",
+      "home_team": "Arizona Cardinals",
+      "away_team": "Las Vegas Raiders",
+      "home_slug": "ari",
+      "away_slug": "lv",
+      "confidence": 60,
+      "edge_score": 10.3,
+      "pick_team": "Arizona Cardinals",
+      "pick_side": "home",
+      "pick_type": "underdog",
+      "spread_pick": "home",
+      "spread_value": 3.0,
+      "spread_odds": -110,
+      "spread_result": null,
+      "moneyline_pick": "home",
+      "moneyline_value": null,
+      "moneyline_odds": -110,
+      "moneyline_result": null,
+      "over_under_pick": null,
+      "over_under_value": null,
+      "over_under_odds": null,
+      "over_under_result": null,
+      "modifiers_applied": {
+        "weather": {
+          "dome": true,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": null,
+          "notes": [
+            "dome \u2014 no weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.008,
+          "role_fit_mult": 1.0161
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      },
+      "status": "open",
+      "opened_at": "2026-12-25 23:50 UTC",
+      "closed_at": null,
+      "actual_score": null,
+      "actual_spread": null,
+      "actual_total": null,
+      "lesson": null
+    },
+    {
+      "bet_id": "e7820b1226edbb1ef1fddce6b20f963d",
+      "game_id": "e7820b1226edbb1ef1fddce6b20f963d",
+      "week": 18,
+      "game_date": "2027-01-03",
+      "home_team": "San Francisco 49ers",
+      "away_team": "Philadelphia Eagles",
+      "home_slug": "sf",
+      "away_slug": "phi",
+      "confidence": 43,
+      "edge_score": -7.3,
+      "pick_team": "San Francisco 49ers",
+      "pick_side": "home",
+      "pick_type": "favorite",
+      "spread_pick": "home",
+      "spread_value": -17.0,
+      "spread_odds": -110,
+      "spread_result": null,
+      "moneyline_pick": "home",
+      "moneyline_value": null,
+      "moneyline_odds": -110,
+      "moneyline_result": null,
+      "over_under_pick": null,
+      "over_under_value": null,
+      "over_under_odds": null,
+      "over_under_result": null,
+      "modifiers_applied": {
+        "weather": {
+          "dome": false,
+          "passing_mult": 1.0,
+          "kicker_mult": 1.0,
+          "wind_flag": false,
+          "precip_flag": false,
+          "cold_flag": false,
+          "cold_joint_flag": false,
+          "conditions": {
+            "temp_f": 55.4,
+            "wind_mph": 2.8,
+            "precip_in": 0.0,
+            "condition": "clear",
+            "wmo_code": 0
+          },
+          "notes": [
+            "no significant weather impact"
+          ]
+        },
+        "practice_trajectory": {
+          "home": null,
+          "away": null
+        },
+        "mbti_adjustment": {
+          "compat_mult": 1.0068,
+          "role_fit_mult": 1.009
+        },
+        "coach_compatibility": null,
+        "relationship_web": {
+          "cross_team_edges": [],
+          "facing_former_team": [],
+          "edge_count": 0,
+          "has_context": false
+        }
+      },
+      "status": "open",
+      "opened_at": "2026-12-25 23:50 UTC",
+      "closed_at": null,
+      "actual_score": null,
+      "actual_spread": null,
+      "actual_total": null,
+      "lesson": null
     }
   ]
 }

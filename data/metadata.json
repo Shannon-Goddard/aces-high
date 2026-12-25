@@ -3,10 +3,10 @@
   "version": "1.0",
   "last_news_scan": "2026-12-25 19:39:09 UTC",
   "last_ratings_update": "2026-11-18 03:18:41 UTC",
-  "last_prediction": "2026-12-25 23:22 UTC",
+  "last_prediction": "2026-12-25 23:50 UTC",
   "last_outcome_recorded": "2026-12-21 14:51:10 UTC",
   "season": 2026,
-  "week": 17,
+  "week": 18,
   "news_scan_summary": {
     "date": "2026-12-25",
     "teams_scanned": 32,
@@ -75,9 +75,9 @@
     "layer1_complete": true,
     "layer2_complete": true
   },
-  "last_odds_fetch": "2026-12-20 19:45:22 UTC",
-  "odds_snapshot": "closing",
-  "api_remaining": "482",
+  "last_odds_fetch": "2026-12-25 23:50:23 UTC",
+  "odds_snapshot": "opening",
+  "api_remaining": "479",
   "last_coaches_fetch": "2026-11-18 20:34:02 UTC",
   "last_personality_inference": "2026-11-18 21:42:59 UTC",
   "personality_summary": {
