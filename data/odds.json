@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-27 20:18:52 UTC",
-  "api_remaining": "476",
+  "last_updated": "2027-01-02 01:09:27 UTC",
+  "api_remaining": "497",
   "games": [
     {
       "game_id": "66f9e83cf025d58acee12bce18661fb3",
@@ -30998,6 +30998,1986 @@
               "name": "Under",
               "price": -108,
               "point": 50.0
+            }
+          ]
+        }
+      },
+      "line_movement": null
+    },
+    {
+      "game_id": "c96a3e9e40569b4ed5a546dff131c61d",
+      "home_team": "Jacksonville Jaguars",
+      "away_team": "Washington Commanders",
+      "commence_time": "2027-01-02T21:31:00Z",
+      "snapshot_type": "opening",
+      "fetched_at": "2027-01-02 01:09:27 UTC",
+      "consensus": {
+        "spread": -6.5,
+        "spread_juice": -110.0,
+        "total": 43.5,
+        "total_juice": -108.3,
+        "home_ml": -305.3
+      },
+      "bookmakers": {
+        "draftkings": {
+          "h2h": [
+            {
+              "name": "Jacksonville Jaguars",
+              "price": -316,
+              "point": null
+            },
+            {
+              "name": "Washington Commanders",
+              "price": 256,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Jacksonville Jaguars",
+              "price": -110,
+              "point": -6.5
+            },
+            {
+              "name": "Washington Commanders",
+              "price": -109,
+              "point": 6.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -107,
+              "point": 43.5
+            },
+            {
+              "name": "Under",
+              "price": -112,
+              "point": 43.5
+            }
+          ]
+        },
+        "fanduel": {
+          "h2h": [
+            {
+              "name": "Jacksonville Jaguars",
+              "price": -300,
+              "point": null
+            },
+            {
+              "name": "Washington Commanders",
+              "price": 245,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Jacksonville Jaguars",
+              "price": -110,
+              "point": -6.5
+            },
+            {
+              "name": "Washington Commanders",
+              "price": -110,
+              "point": 6.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -110,
+              "point": 43.5
+            },
+            {
+              "name": "Under",
+              "price": -110,
+              "point": 43.5
+            }
+          ]
+        },
+        "betmgm": {
+          "h2h": [
+            {
+              "name": "Jacksonville Jaguars",
+              "price": -300,
+              "point": null
+            },
+            {
+              "name": "Washington Commanders",
+              "price": 250,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Jacksonville Jaguars",
+              "price": -110,
+              "point": -6.5
+            },
+            {
+              "name": "Washington Commanders",
+              "price": -108,
+              "point": 6.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -108,
+              "point": 43.5
+            },
+            {
+              "name": "Under",
+              "price": -110,
+              "point": 43.5
+            }
+          ]
+        }
+      },
+      "line_movement": null
+    },
+    {
+      "game_id": "67d842cb73300ef923959105698b63bb",
+      "home_team": "Los Angeles Chargers",
+      "away_team": "Kansas City Chiefs",
+      "commence_time": "2027-01-03T01:01:00Z",
+      "snapshot_type": "opening",
+      "fetched_at": "2027-01-02 01:09:27 UTC",
+      "consensus": {
+        "spread": 7.2,
+        "spread_juice": -107.3,
+        "total": 44.0,
+        "total_juice": -111.3,
+        "home_ml": 310.3
+      },
+      "bookmakers": {
+        "draftkings": {
+          "h2h": [
+            {
+              "name": "Kansas City Chiefs",
+              "price": -392,
+              "point": null
+            },
+            {
+              "name": "Los Angeles Chargers",
+              "price": 311,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Kansas City Chiefs",
+              "price": -115,
+              "point": -7.0
+            },
+            {
+              "name": "Los Angeles Chargers",
+              "price": -105,
+              "point": 7.0
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -122,
+              "point": 43.5
+            },
+            {
+              "name": "Under",
+              "price": 102,
+              "point": 43.5
+            }
+          ]
+        },
+        "fanduel": {
+          "h2h": [
+            {
+              "name": "Kansas City Chiefs",
+              "price": -405,
+              "point": null
+            },
+            {
+              "name": "Los Angeles Chargers",
+              "price": 320,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Kansas City Chiefs",
+              "price": -105,
+              "point": -7.5
+            },
+            {
+              "name": "Los Angeles Chargers",
+              "price": -115,
+              "point": 7.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -104,
+              "point": 44.5
+            },
+            {
+              "name": "Under",
+              "price": -116,
+              "point": 44.5
+            }
+          ]
+        },
+        "betmgm": {
+          "h2h": [
+            {
+              "name": "Kansas City Chiefs",
+              "price": -375,
+              "point": null
+            },
+            {
+              "name": "Los Angeles Chargers",
+              "price": 300,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Kansas City Chiefs",
+              "price": -118,
+              "point": -7.0
+            },
+            {
+              "name": "Los Angeles Chargers",
+              "price": -102,
+              "point": 7.0
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -108,
+              "point": 44.0
+            },
+            {
+              "name": "Under",
+              "price": -110,
+              "point": 44.0
+            }
+          ]
+        }
+      },
+      "line_movement": null
+    },
+    {
+      "game_id": "e5dd9cc3fd5452d55c250949e946743d",
+      "home_team": "Atlanta Falcons",
+      "away_team": "New Orleans Saints",
+      "commence_time": "2027-01-03T18:01:00Z",
+      "snapshot_type": "opening",
+      "fetched_at": "2027-01-02 01:09:27 UTC",
+      "consensus": {
+        "spread": 2.5,
+        "spread_juice": -111.7,
+        "total": 45.0,
+        "total_juice": -110.3,
+        "home_ml": 111.7
+      },
+      "bookmakers": {
+        "draftkings": {
+          "h2h": [
+            {
+              "name": "Atlanta Falcons",
+              "price": 111,
+              "point": null
+            },
+            {
+              "name": "New Orleans Saints",
+              "price": -131,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Atlanta Falcons",
+              "price": -115,
+              "point": 2.5
+            },
+            {
+              "name": "New Orleans Saints",
+              "price": -104,
+              "point": -2.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -106,
+              "point": 45.5
+            },
+            {
+              "name": "Under",
+              "price": -113,
+              "point": 45.5
+            }
+          ]
+        },
+        "fanduel": {
+          "h2h": [
+            {
+              "name": "Atlanta Falcons",
+              "price": 114,
+              "point": null
+            },
+            {
+              "name": "New Orleans Saints",
+              "price": -134,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Atlanta Falcons",
+              "price": -110,
+              "point": 2.5
+            },
+            {
+              "name": "New Orleans Saints",
+              "price": -110,
+              "point": -2.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -115,
+              "point": 44.5
+            },
+            {
+              "name": "Under",
+              "price": -105,
+              "point": 44.5
+            }
+          ]
+        },
+        "betmgm": {
+          "h2h": [
+            {
+              "name": "Atlanta Falcons",
+              "price": 110,
+              "point": null
+            },
+            {
+              "name": "New Orleans Saints",
+              "price": -130,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Atlanta Falcons",
+              "price": -110,
+              "point": 2.5
+            },
+            {
+              "name": "New Orleans Saints",
+              "price": -108,
+              "point": -2.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -110,
+              "point": 45.0
+            },
+            {
+              "name": "Under",
+              "price": -108,
+              "point": 45.0
+            }
+          ]
+        }
+      },
+      "line_movement": null
+    },
+    {
+      "game_id": "d9a186d988a3ede2a33e504f4890fe52",
+      "home_team": "Miami Dolphins",
+      "away_team": "Buffalo Bills",
+      "commence_time": "2027-01-03T18:01:00Z",
+      "snapshot_type": "opening",
+      "fetched_at": "2027-01-02 01:09:27 UTC",
+      "consensus": {
+        "spread": 16.0,
+        "spread_juice": -106.3,
+        "total": 44.2,
+        "total_juice": -110.0,
+        "home_ml": 996.7
+      },
+      "bookmakers": {
+        "draftkings": {
+          "h2h": [
+            {
+              "name": "Buffalo Bills",
+              "price": -1740,
+              "point": null
+            },
+            {
+              "name": "Miami Dolphins",
+              "price": 950,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Buffalo Bills",
+              "price": -113,
+              "point": -15.5
+            },
+            {
+              "name": "Miami Dolphins",
+              "price": -106,
+              "point": 15.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -105,
+              "point": 44.5
+            },
+            {
+              "name": "Under",
+              "price": -114,
+              "point": 44.5
+            }
+          ]
+        },
+        "fanduel": {
+          "h2h": [
+            {
+              "name": "Buffalo Bills",
+              "price": -2000,
+              "point": null
+            },
+            {
+              "name": "Miami Dolphins",
+              "price": 1040,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Buffalo Bills",
+              "price": -115,
+              "point": -16.5
+            },
+            {
+              "name": "Miami Dolphins",
+              "price": -105,
+              "point": 16.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -120,
+              "point": 43.5
+            },
+            {
+              "name": "Under",
+              "price": 100,
+              "point": 43.5
+            }
+          ]
+        },
+        "betmgm": {
+          "h2h": [
+            {
+              "name": "Buffalo Bills",
+              "price": -1600,
+              "point": null
+            },
+            {
+              "name": "Miami Dolphins",
+              "price": 1000,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Buffalo Bills",
+              "price": -110,
+              "point": -16.0
+            },
+            {
+              "name": "Miami Dolphins",
+              "price": -108,
+              "point": 16.0
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -105,
+              "point": 44.5
+            },
+            {
+              "name": "Under",
+              "price": -112,
+              "point": 44.5
+            }
+          ]
+        }
+      },
+      "line_movement": null
+    },
+    {
+      "game_id": "b009f04b4f61b264a5163157c3439dc1",
+      "home_team": "Carolina Panthers",
+      "away_team": "Seattle Seahawks",
+      "commence_time": "2027-01-03T18:01:00Z",
+      "snapshot_type": "opening",
+      "fetched_at": "2027-01-02 01:09:27 UTC",
+      "consensus": {
+        "spread": 3.7,
+        "spread_juice": -108.3,
+        "total": 45.5,
+        "total_juice": -108.3,
+        "home_ml": 170.7
+      },
+      "bookmakers": {
+        "draftkings": {
+          "h2h": [
+            {
+              "name": "Carolina Panthers",
+              "price": 166,
+              "point": null
+            },
+            {
+              "name": "Seattle Seahawks",
+              "price": -198,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Carolina Panthers",
+              "price": -108,
+              "point": 3.5
+            },
+            {
+              "name": "Seattle Seahawks",
+              "price": -111,
+              "point": -3.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -109,
+              "point": 45.5
+            },
+            {
+              "name": "Under",
+              "price": -110,
+              "point": 45.5
+            }
+          ]
+        },
+        "fanduel": {
+          "h2h": [
+            {
+              "name": "Carolina Panthers",
+              "price": 176,
+              "point": null
+            },
+            {
+              "name": "Seattle Seahawks",
+              "price": -210,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Carolina Panthers",
+              "price": -105,
+              "point": 3.5
+            },
+            {
+              "name": "Seattle Seahawks",
+              "price": -115,
+              "point": -3.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -108,
+              "point": 45.5
+            },
+            {
+              "name": "Under",
+              "price": -112,
+              "point": 45.5
+            }
+          ]
+        },
+        "betmgm": {
+          "h2h": [
+            {
+              "name": "Carolina Panthers",
+              "price": 170,
+              "point": null
+            },
+            {
+              "name": "Seattle Seahawks",
+              "price": -210,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Carolina Panthers",
+              "price": -112,
+              "point": 4.0
+            },
+            {
+              "name": "Seattle Seahawks",
+              "price": -108,
+              "point": -4.0
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -108,
+              "point": 45.5
+            },
+            {
+              "name": "Under",
+              "price": -110,
+              "point": 45.5
+            }
+          ]
+        }
+      },
+      "line_movement": null
+    },
+    {
+      "game_id": "f2e03f9b857485bb13211ee0f5eb5935",
+      "home_team": "Cleveland Browns",
+      "away_team": "Indianapolis Colts",
+      "commence_time": "2027-01-03T18:01:00Z",
+      "snapshot_type": "opening",
+      "fetched_at": "2027-01-02 01:09:27 UTC",
+      "consensus": {
+        "spread": -6.5,
+        "spread_juice": -109.7,
+        "total": 41.5,
+        "total_juice": -110.0,
+        "home_ml": -299.0
+      },
+      "bookmakers": {
+        "draftkings": {
+          "h2h": [
+            {
+              "name": "Cleveland Browns",
+              "price": -292,
+              "point": null
+            },
+            {
+              "name": "Indianapolis Colts",
+              "price": 238,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Cleveland Browns",
+              "price": -109,
+              "point": -6.5
+            },
+            {
+              "name": "Indianapolis Colts",
+              "price": -110,
+              "point": 6.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -110,
+              "point": 41.5
+            },
+            {
+              "name": "Under",
+              "price": -109,
+              "point": 41.5
+            }
+          ]
+        },
+        "fanduel": {
+          "h2h": [
+            {
+              "name": "Cleveland Browns",
+              "price": -310,
+              "point": null
+            },
+            {
+              "name": "Indianapolis Colts",
+              "price": 250,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Cleveland Browns",
+              "price": -110,
+              "point": -6.5
+            },
+            {
+              "name": "Indianapolis Colts",
+              "price": -110,
+              "point": 6.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -110,
+              "point": 41.5
+            },
+            {
+              "name": "Under",
+              "price": -110,
+              "point": 41.5
+            }
+          ]
+        },
+        "betmgm": {
+          "h2h": [
+            {
+              "name": "Cleveland Browns",
+              "price": -295,
+              "point": null
+            },
+            {
+              "name": "Indianapolis Colts",
+              "price": 240,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Cleveland Browns",
+              "price": -110,
+              "point": -6.5
+            },
+            {
+              "name": "Indianapolis Colts",
+              "price": -108,
+              "point": 6.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -110,
+              "point": 41.5
+            },
+            {
+              "name": "Under",
+              "price": -108,
+              "point": 41.5
+            }
+          ]
+        }
+      },
+      "line_movement": null
+    },
+    {
+      "game_id": "c8945d476449633912cf51a346ac98ca",
+      "home_team": "Dallas Cowboys",
+      "away_team": "New York Giants",
+      "commence_time": "2027-01-03T18:01:00Z",
+      "snapshot_type": "opening",
+      "fetched_at": "2027-01-02 01:09:27 UTC",
+      "consensus": {
+        "spread": -2.8,
+        "spread_juice": -108.3,
+        "total": 53.3,
+        "total_juice": 30.0,
+        "home_ml": -153.3
+      },
+      "bookmakers": {
+        "draftkings": {
+          "h2h": [
+            {
+              "name": "Dallas Cowboys",
+              "price": -156,
+              "point": null
+            },
+            {
+              "name": "New York Giants",
+              "price": 131,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Dallas Cowboys",
+              "price": -103,
+              "point": -3.0
+            },
+            {
+              "name": "New York Giants",
+              "price": -116,
+              "point": 3.0
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": 100,
+              "point": 53.5
+            },
+            {
+              "name": "Under",
+              "price": -120,
+              "point": 53.5
+            }
+          ]
+        },
+        "fanduel": {
+          "h2h": [
+            {
+              "name": "Dallas Cowboys",
+              "price": -154,
+              "point": null
+            },
+            {
+              "name": "New York Giants",
+              "price": 130,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Dallas Cowboys",
+              "price": -120,
+              "point": -2.5
+            },
+            {
+              "name": "New York Giants",
+              "price": 100,
+              "point": 2.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": 100,
+              "point": 53.5
+            },
+            {
+              "name": "Under",
+              "price": -120,
+              "point": 53.5
+            }
+          ]
+        },
+        "betmgm": {
+          "h2h": [
+            {
+              "name": "Dallas Cowboys",
+              "price": -150,
+              "point": null
+            },
+            {
+              "name": "New York Giants",
+              "price": 125,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Dallas Cowboys",
+              "price": -102,
+              "point": -3.0
+            },
+            {
+              "name": "New York Giants",
+              "price": -118,
+              "point": 3.0
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -110,
+              "point": 53.0
+            },
+            {
+              "name": "Under",
+              "price": -108,
+              "point": 53.0
+            }
+          ]
+        }
+      },
+      "line_movement": null
+    },
+    {
+      "game_id": "419106b9bcc9f7ef39cfc2d1ee9a3f87",
+      "home_team": "Tampa Bay Buccaneers",
+      "away_team": "Los Angeles Rams",
+      "commence_time": "2027-01-03T18:01:00Z",
+      "snapshot_type": "opening",
+      "fetched_at": "2027-01-02 01:09:27 UTC",
+      "consensus": {
+        "spread": 3.7,
+        "spread_juice": -107.7,
+        "total": 40.3,
+        "total_juice": -108.3,
+        "home_ml": 162.3
+      },
+      "bookmakers": {
+        "draftkings": {
+          "h2h": [
+            {
+              "name": "Los Angeles Rams",
+              "price": -188,
+              "point": null
+            },
+            {
+              "name": "Tampa Bay Buccaneers",
+              "price": 158,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Los Angeles Rams",
+              "price": -117,
+              "point": -3.5
+            },
+            {
+              "name": "Tampa Bay Buccaneers",
+              "price": -103,
+              "point": 3.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -105,
+              "point": 40.5
+            },
+            {
+              "name": "Under",
+              "price": -115,
+              "point": 40.5
+            }
+          ]
+        },
+        "fanduel": {
+          "h2h": [
+            {
+              "name": "Los Angeles Rams",
+              "price": -196,
+              "point": null
+            },
+            {
+              "name": "Tampa Bay Buccaneers",
+              "price": 164,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Los Angeles Rams",
+              "price": -112,
+              "point": -3.5
+            },
+            {
+              "name": "Tampa Bay Buccaneers",
+              "price": -108,
+              "point": 3.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -110,
+              "point": 40.5
+            },
+            {
+              "name": "Under",
+              "price": -110,
+              "point": 40.5
+            }
+          ]
+        },
+        "betmgm": {
+          "h2h": [
+            {
+              "name": "Los Angeles Rams",
+              "price": -200,
+              "point": null
+            },
+            {
+              "name": "Tampa Bay Buccaneers",
+              "price": 165,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Los Angeles Rams",
+              "price": -108,
+              "point": -4.0
+            },
+            {
+              "name": "Tampa Bay Buccaneers",
+              "price": -112,
+              "point": 4.0
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -110,
+              "point": 40.0
+            },
+            {
+              "name": "Under",
+              "price": -108,
+              "point": 40.0
+            }
+          ]
+        }
+      },
+      "line_movement": null
+    },
+    {
+      "game_id": "bfe51fa0034c9d22a69ffd80e2d717f5",
+      "home_team": "New York Jets",
+      "away_team": "Minnesota Vikings",
+      "commence_time": "2027-01-03T18:01:00Z",
+      "snapshot_type": "opening",
+      "fetched_at": "2027-01-02 01:09:27 UTC",
+      "consensus": {
+        "spread": 3.8,
+        "spread_juice": -111.7,
+        "total": 38.5,
+        "total_juice": -106.3,
+        "home_ml": 160.0
+      },
+      "bookmakers": {
+        "draftkings": {
+          "h2h": [
+            {
+              "name": "Minnesota Vikings",
+              "price": -184,
+              "point": null
+            },
+            {
+              "name": "New York Jets",
+              "price": 154,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Minnesota Vikings",
+              "price": -112,
+              "point": -3.5
+            },
+            {
+              "name": "New York Jets",
+              "price": -107,
+              "point": 3.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -106,
+              "point": 38.5
+            },
+            {
+              "name": "Under",
+              "price": -113,
+              "point": 38.5
+            }
+          ]
+        },
+        "fanduel": {
+          "h2h": [
+            {
+              "name": "Minnesota Vikings",
+              "price": -198,
+              "point": null
+            },
+            {
+              "name": "New York Jets",
+              "price": 166,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Minnesota Vikings",
+              "price": 100,
+              "point": -4.5
+            },
+            {
+              "name": "New York Jets",
+              "price": -120,
+              "point": 4.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -105,
+              "point": 38.5
+            },
+            {
+              "name": "Under",
+              "price": -115,
+              "point": 38.5
+            }
+          ]
+        },
+        "betmgm": {
+          "h2h": [
+            {
+              "name": "Minnesota Vikings",
+              "price": -190,
+              "point": null
+            },
+            {
+              "name": "New York Jets",
+              "price": 160,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Minnesota Vikings",
+              "price": -110,
+              "point": -3.5
+            },
+            {
+              "name": "New York Jets",
+              "price": -108,
+              "point": 3.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -108,
+              "point": 38.5
+            },
+            {
+              "name": "Under",
+              "price": -110,
+              "point": 38.5
+            }
+          ]
+        }
+      },
+      "line_movement": null
+    },
+    {
+      "game_id": "d0ffa5ed13cbd7610f9176041464404a",
+      "home_team": "Tennessee Titans",
+      "away_team": "Pittsburgh Steelers",
+      "commence_time": "2027-01-03T18:01:00Z",
+      "snapshot_type": "opening",
+      "fetched_at": "2027-01-02 01:09:27 UTC",
+      "consensus": {
+        "spread": 2.5,
+        "spread_juice": -104.0,
+        "total": 38.3,
+        "total_juice": -108.0,
+        "home_ml": 126.7
+      },
+      "bookmakers": {
+        "draftkings": {
+          "h2h": [
+            {
+              "name": "Pittsburgh Steelers",
+              "price": -147,
+              "point": null
+            },
+            {
+              "name": "Tennessee Titans",
+              "price": 125,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Pittsburgh Steelers",
+              "price": -118,
+              "point": -2.5
+            },
+            {
+              "name": "Tennessee Titans",
+              "price": -102,
+              "point": 2.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -106,
+              "point": 38.5
+            },
+            {
+              "name": "Under",
+              "price": -113,
+              "point": 38.5
+            }
+          ]
+        },
+        "fanduel": {
+          "h2h": [
+            {
+              "name": "Pittsburgh Steelers",
+              "price": -154,
+              "point": null
+            },
+            {
+              "name": "Tennessee Titans",
+              "price": 130,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Pittsburgh Steelers",
+              "price": -115,
+              "point": -2.5
+            },
+            {
+              "name": "Tennessee Titans",
+              "price": -105,
+              "point": 2.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -108,
+              "point": 38.5
+            },
+            {
+              "name": "Under",
+              "price": -112,
+              "point": 38.5
+            }
+          ]
+        },
+        "betmgm": {
+          "h2h": [
+            {
+              "name": "Pittsburgh Steelers",
+              "price": -145,
+              "point": null
+            },
+            {
+              "name": "Tennessee Titans",
+              "price": 125,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Pittsburgh Steelers",
+              "price": -115,
+              "point": -2.5
+            },
+            {
+              "name": "Tennessee Titans",
+              "price": -105,
+              "point": 2.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -110,
+              "point": 38.0
+            },
+            {
+              "name": "Under",
+              "price": -108,
+              "point": 38.0
+            }
+          ]
+        }
+      },
+      "line_movement": null
+    },
+    {
+      "game_id": "08abdb683fcb6d77f66baed136f47283",
+      "home_team": "Arizona Cardinals",
+      "away_team": "Las Vegas Raiders",
+      "commence_time": "2027-01-03T21:06:00Z",
+      "snapshot_type": "opening",
+      "fetched_at": "2027-01-02 01:09:27 UTC",
+      "consensus": {
+        "spread": 4.8,
+        "spread_juice": -111.0,
+        "total": 46.5,
+        "total_juice": -110.0,
+        "home_ml": 197.3
+      },
+      "bookmakers": {
+        "draftkings": {
+          "h2h": [
+            {
+              "name": "Arizona Cardinals",
+              "price": 194,
+              "point": null
+            },
+            {
+              "name": "Las Vegas Raiders",
+              "price": -234,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Arizona Cardinals",
+              "price": -105,
+              "point": 4.5
+            },
+            {
+              "name": "Las Vegas Raiders",
+              "price": -114,
+              "point": -4.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -110,
+              "point": 46.5
+            },
+            {
+              "name": "Under",
+              "price": -109,
+              "point": 46.5
+            }
+          ]
+        },
+        "fanduel": {
+          "h2h": [
+            {
+              "name": "Arizona Cardinals",
+              "price": 198,
+              "point": null
+            },
+            {
+              "name": "Las Vegas Raiders",
+              "price": -240,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Arizona Cardinals",
+              "price": -120,
+              "point": 5.5
+            },
+            {
+              "name": "Las Vegas Raiders",
+              "price": 100,
+              "point": -5.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -112,
+              "point": 46.5
+            },
+            {
+              "name": "Under",
+              "price": -108,
+              "point": 46.5
+            }
+          ]
+        },
+        "betmgm": {
+          "h2h": [
+            {
+              "name": "Arizona Cardinals",
+              "price": 200,
+              "point": null
+            },
+            {
+              "name": "Las Vegas Raiders",
+              "price": -235,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Arizona Cardinals",
+              "price": -108,
+              "point": 4.5
+            },
+            {
+              "name": "Las Vegas Raiders",
+              "price": -110,
+              "point": -4.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -108,
+              "point": 46.5
+            },
+            {
+              "name": "Under",
+              "price": -110,
+              "point": 46.5
+            }
+          ]
+        }
+      },
+      "line_movement": null
+    },
+    {
+      "game_id": "12089441cea51add4694cdde98b4a5b7",
+      "home_team": "Chicago Bears",
+      "away_team": "Detroit Lions",
+      "commence_time": "2027-01-03T21:26:00Z",
+      "snapshot_type": "opening",
+      "fetched_at": "2027-01-02 01:09:27 UTC",
+      "consensus": {
+        "spread": -5.7,
+        "spread_juice": -111.7,
+        "total": 49.3,
+        "total_juice": -106.0,
+        "home_ml": -240.3
+      },
+      "bookmakers": {
+        "draftkings": {
+          "h2h": [
+            {
+              "name": "Chicago Bears",
+              "price": -226,
+              "point": null
+            },
+            {
+              "name": "Detroit Lions",
+              "price": 188,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Chicago Bears",
+              "price": -114,
+              "point": -5.5
+            },
+            {
+              "name": "Detroit Lions",
+              "price": -105,
+              "point": 5.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -105,
+              "point": 49.5
+            },
+            {
+              "name": "Under",
+              "price": -115,
+              "point": 49.5
+            }
+          ]
+        },
+        "fanduel": {
+          "h2h": [
+            {
+              "name": "Chicago Bears",
+              "price": -260,
+              "point": null
+            },
+            {
+              "name": "Detroit Lions",
+              "price": 215,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Chicago Bears",
+              "price": -116,
+              "point": -5.5
+            },
+            {
+              "name": "Detroit Lions",
+              "price": -104,
+              "point": 5.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -105,
+              "point": 49.5
+            },
+            {
+              "name": "Under",
+              "price": -115,
+              "point": 49.5
+            }
+          ]
+        },
+        "betmgm": {
+          "h2h": [
+            {
+              "name": "Chicago Bears",
+              "price": -235,
+              "point": null
+            },
+            {
+              "name": "Detroit Lions",
+              "price": 200,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Chicago Bears",
+              "price": -105,
+              "point": -6.0
+            },
+            {
+              "name": "Detroit Lions",
+              "price": -112,
+              "point": 6.0
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -108,
+              "point": 49.0
+            },
+            {
+              "name": "Under",
+              "price": -110,
+              "point": 49.0
+            }
+          ]
+        }
+      },
+      "line_movement": null
+    },
+    {
+      "game_id": "e7820b1226edbb1ef1fddce6b20f963d",
+      "home_team": "San Francisco 49ers",
+      "away_team": "Philadelphia Eagles",
+      "commence_time": "2027-01-03T21:26:00Z",
+      "snapshot_type": "opening",
+      "fetched_at": "2027-01-02 01:09:27 UTC",
+      "consensus": {
+        "spread": -16.3,
+        "spread_juice": -105.7,
+        "total": 38.3,
+        "total_juice": -108.3,
+        "home_ml": -1706.7
+      },
+      "bookmakers": {
+        "draftkings": {
+          "h2h": [
+            {
+              "name": "Philadelphia Eagles",
+              "price": 800,
+              "point": null
+            },
+            {
+              "name": "San Francisco 49ers",
+              "price": -1320,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Philadelphia Eagles",
+              "price": -116,
+              "point": 16.5
+            },
+            {
+              "name": "San Francisco 49ers",
+              "price": -104,
+              "point": -16.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -105,
+              "point": 38.5
+            },
+            {
+              "name": "Under",
+              "price": -115,
+              "point": 38.5
+            }
+          ]
+        },
+        "fanduel": {
+          "h2h": [
+            {
+              "name": "Philadelphia Eagles",
+              "price": 1100,
+              "point": null
+            },
+            {
+              "name": "San Francisco 49ers",
+              "price": -2200,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Philadelphia Eagles",
+              "price": -115,
+              "point": 16.5
+            },
+            {
+              "name": "San Francisco 49ers",
+              "price": -105,
+              "point": -16.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -110,
+              "point": 38.5
+            },
+            {
+              "name": "Under",
+              "price": -110,
+              "point": 38.5
+            }
+          ]
+        },
+        "betmgm": {
+          "h2h": [
+            {
+              "name": "Philadelphia Eagles",
+              "price": 1000,
+              "point": null
+            },
+            {
+              "name": "San Francisco 49ers",
+              "price": -1600,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Philadelphia Eagles",
+              "price": -110,
+              "point": 16.0
+            },
+            {
+              "name": "San Francisco 49ers",
+              "price": -108,
+              "point": -16.0
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -110,
+              "point": 38.0
+            },
+            {
+              "name": "Under",
+              "price": -108,
+              "point": 38.0
+            }
+          ]
+        }
+      },
+      "line_movement": null
+    },
+    {
+      "game_id": "f62dba1e231083f489c391271a1f171c",
+      "home_team": "New England Patriots",
+      "away_team": "Denver Broncos",
+      "commence_time": "2027-01-04T01:21:00Z",
+      "snapshot_type": "opening",
+      "fetched_at": "2027-01-02 01:09:27 UTC",
+      "consensus": {
+        "spread": 2.5,
+        "spread_juice": -104.0,
+        "total": 38.7,
+        "total_juice": -112.7,
+        "home_ml": 123.0
+      },
+      "bookmakers": {
+        "draftkings": {
+          "h2h": [
+            {
+              "name": "Denver Broncos",
+              "price": -147,
+              "point": null
+            },
+            {
+              "name": "New England Patriots",
+              "price": 125,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Denver Broncos",
+              "price": -117,
+              "point": -2.5
+            },
+            {
+              "name": "New England Patriots",
+              "price": -102,
+              "point": 2.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -115,
+              "point": 38.5
+            },
+            {
+              "name": "Under",
+              "price": -104,
+              "point": 38.5
+            }
+          ]
+        },
+        "fanduel": {
+          "h2h": [
+            {
+              "name": "Denver Broncos",
+              "price": -146,
+              "point": null
+            },
+            {
+              "name": "New England Patriots",
+              "price": 124,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Denver Broncos",
+              "price": -115,
+              "point": -2.5
+            },
+            {
+              "name": "New England Patriots",
+              "price": -105,
+              "point": 2.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -115,
+              "point": 38.5
+            },
+            {
+              "name": "Under",
+              "price": -105,
+              "point": 38.5
+            }
+          ]
+        },
+        "betmgm": {
+          "h2h": [
+            {
+              "name": "Denver Broncos",
+              "price": -145,
+              "point": null
+            },
+            {
+              "name": "New England Patriots",
+              "price": 120,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Denver Broncos",
+              "price": -115,
+              "point": -2.5
+            },
+            {
+              "name": "New England Patriots",
+              "price": -105,
+              "point": 2.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -108,
+              "point": 39.0
+            },
+            {
+              "name": "Under",
+              "price": -110,
+              "point": 39.0
+            }
+          ]
+        }
+      },
+      "line_movement": null
+    },
+    {
+      "game_id": "37bc346543da471e067b695b862ccfe9",
+      "home_team": "Green Bay Packers",
+      "away_team": "Houston Texans",
+      "commence_time": "2027-01-05T01:16:00Z",
+      "snapshot_type": "opening",
+      "fetched_at": "2027-01-02 01:09:27 UTC",
+      "consensus": {
+        "spread": -3.5,
+        "spread_juice": -108.3,
+        "total": 41.3,
+        "total_juice": -108.3,
+        "home_ml": -185.0
+      },
+      "bookmakers": {
+        "draftkings": {
+          "h2h": [
+            {
+              "name": "Green Bay Packers",
+              "price": -175,
+              "point": null
+            },
+            {
+              "name": "Houston Texans",
+              "price": 147,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Green Bay Packers",
+              "price": -107,
+              "point": -3.5
+            },
+            {
+              "name": "Houston Texans",
+              "price": -112,
+              "point": 3.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -105,
+              "point": 41.5
+            },
+            {
+              "name": "Under",
+              "price": -115,
+              "point": 41.5
+            }
+          ]
+        },
+        "fanduel": {
+          "h2h": [
+            {
+              "name": "Green Bay Packers",
+              "price": -190,
+              "point": null
+            },
+            {
+              "name": "Houston Texans",
+              "price": 160,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Green Bay Packers",
+              "price": -110,
+              "point": -3.5
+            },
+            {
+              "name": "Houston Texans",
+              "price": -110,
+              "point": 3.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -110,
+              "point": 41.5
+            },
+            {
+              "name": "Under",
+              "price": -110,
+              "point": 41.5
+            }
+          ]
+        },
+        "betmgm": {
+          "h2h": [
+            {
+              "name": "Green Bay Packers",
+              "price": -190,
+              "point": null
+            },
+            {
+              "name": "Houston Texans",
+              "price": 155,
+              "point": null
+            }
+          ],
+          "spreads": [
+            {
+              "name": "Green Bay Packers",
+              "price": -108,
+              "point": -3.5
+            },
+            {
+              "name": "Houston Texans",
+              "price": -110,
+              "point": 3.5
+            }
+          ],
+          "totals": [
+            {
+              "name": "Over",
+              "price": -110,
+              "point": 41.0
+            },
+            {
+              "name": "Under",
+              "price": -108,
+              "point": 41.0
             }
           ]
         }
